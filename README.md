@@ -9,6 +9,9 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 | `data/gris_export.bib` | BibTeX-Export aus GRIS (Stand 2026-12-09, 269 Einträge) |
 | `data/gris_2026_stand.yaml` | Alle 14 Einträge mit Jahr 2026, die **schon** in GRIS sind (inkl. Ressourcentyp, Flags, Webanzeige) |
 | `data/neu_2026.yaml` | Sammlung der **noch fehlenden** 2026er Einträge |
+| `data/gris_alle.json` | Alle 269 GRIS-Einträge strukturiert (Typ, Jahr, Flags, Access, DOI) |
+| `docs/index.html` | Filterbare Übersicht (Jahr, Typ, Flag, Access, DOI, Volltext, Matrix Jahr x Typ, CSV-Export) |
+| `py/build_overview.py` | Baut JSON und HTML neu: `pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py` |
 
 ## Ablauf
 

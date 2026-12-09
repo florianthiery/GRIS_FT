@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRIS Übersicht – Florian Thiery</title>
+<style>
+  :root { --accent:#1f2f63; --line:#d9dde6; --bg:#f6f7fa; --new:#fff4cc; }
+  * { box-sizing:border-box; }
+  body { font:13px/1.4 system-ui,Segoe UI,Arial,sans-serif; margin:0; background:var(--bg); color:#1b1f2a; }
+  header { background:var(--accent); color:#fff; padding:10px 18px; }
+  header h1 { margin:0; font-size:17px; font-weight:600; }
+  header small { opacity:.8; }
+  main { padding:14px 18px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:#fff; border:1px solid var(--line); padding:10px; border-radius:6px; margin-bottom:10px; }
+  .bar label { font-size:12px; color:#555; display:flex; flex-direction:column; gap:2px; }
+  select, input[type=search] { padding:5px 6px; border:1px solid #b9c0cf; border-radius:4px; font-size:13px; min-width:130px; }
+  input[type=search] { min-width:260px; }
+  button { padding:6px 10px; border:1px solid #b9c0cf; background:#fff; border-radius:4px; cursor:pointer; }
+  button:hover { background:#eef1f8; }
+  .count { margin-left:auto; font-weight:600; }
+  details { background:#fff; border:1px solid var(--line); border-radius:6px; margin-bottom:10px; }
+  summary { padding:8px 10px; cursor:pointer; font-weight:600; }
+  table.matrix { border-collapse:collapse; margin:6px 10px 10px; font-size:12px; }
+  table.matrix th, table.matrix td { border:1px solid var(--line); padding:3px 7px; text-align:right; }
+  table.matrix th:first-child { text-align:left; }
+  table.matrix td.n { cursor:pointer; }
+  table.matrix td.n:hover { background:#dfe6fa; }
+  table.matrix td.zero { color:#bbb; cursor:default; }
+  table.matrix tr.y2026 td, table.matrix tr.y2026 th { background:var(--new); }
+  table.list { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+  table.list th { position:sticky; top:0; background:#e9edf6; text-align:left; padding:6px 8px; cursor:pointer; user-select:none; border-bottom:1px solid var(--line); }
+  table.list td { padding:6px 8px; border-bottom:1px solid #eceff5; vertical-align:top; }
+  table.list tr.y2026 td { background:var(--new); }
+  .typ { white-space:nowrap; font-weight:600; color:var(--accent); }
+  .chip { display:inline-block; font-size:11px; padding:1px 6px; border-radius:9px; background:#e6eaf4; margin:0 3px 2px 0; white-space:nowrap; }
+  .chip.gold { background:#fde68a; } .chip.green { background:#bbf7d0; } .chip.diamond { background:#bae6fd; } .chip.closed { background:#e5e7eb; }
+  .doi a { color:#1d4ed8; text-decoration:none; }
+  mark { background:#ffe58a; }
+  .warn { color:#9a3412; font-size:11px; }
+</style>
+</head>
+<body>
+<header><h1>Research Information System – Florian Thiery <small id="sub"></small></h1></header>
+<main>
+  <div class="bar">
+    <label>Jahr <select id="fJahr"><option value="">alle</option></select></label>
+    <label>Ressourcentyp <select id="fTyp"><option value="">alle</option></select></label>
+    <label>Flag <select id="fFlag"><option value="">alle</option><option>peer-reviewed</option><option>invited</option><option>international</option><option>WoS</option></select></label>
+    <label>Access <select id="fAcc"><option value="">alle</option></select></label>
+    <label>Mit DOI <select id="fDoi"><option value="">egal</option><option value="1">ja</option><option value="0">nein</option></select></label>
+    <label>Suche <input type="search" id="q" placeholder="Titel, Autor*in, Ort, DOI …"></label>
+    <button id="reset">Zurücksetzen</button>
+    <button id="csv">CSV</button>
+    <span class="count" id="count"></span>
+  </div>
+
+  <details open>
+    <summary>Matrix Jahr × Ressourcentyp (Klick auf Zahl filtert)</summary>
+    <div id="matrixWrap" style="overflow:auto"></div>
+  </details>
+
+  <table class="list" id="tbl">
+    <thead><tr>
+      <th data-k="jahr" style="width:52px">Jahr ⇅</th>
+      <th data-k="typ" style="width:150px">Typ ⇅</th>
+      <th data-k="zitation">Zitation ⇅</th>
+      <th style="width:190px">Flags / Access</th>
+      <th style="width:130px">DOI</th>
+      <th data-k="webanzeige" style="width:44px">Web</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+</main>
+<script>
+const DATA = /*DATA*/[];
+const MATRIX = /*MATRIX*/{};
+const YEARS = /*YEARS*/[];
+const TYPES = /*TYPES*/[];
+const ACCESS = /*ACCESS*/[];
+const $ = id => document.getElementById(id);
+let sortK = "jahr", sortDir = -1;
+
+YEARS.forEach(y => $("fJahr").add(new Option(y, y)));
+TYPES.forEach(t => $("fTyp").add(new Option(t, t)));
+ACCESS.forEach(a => $("fAcc").add(new Option(a, a)));
+$("sub").textContent = " · " + DATA.length + " Einträge · Stand Export 2026-12-09";
+
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function buildMatrix(){
+  let h = "<table class='matrix'><tr><th>Jahr</th>" + TYPES.map(t => "<th>"+esc(t)+"</th>").join("") + "<th>Σ</th></tr>";
+  YEARS.forEach(y => {
+    let sum = 0;
+    h += "<tr class='" + (y===2026?"y2026":"") + "'><th>"+y+"</th>";
+    TYPES.forEach(t => {
+      const n = MATRIX[y+"|"+t] || 0; sum += n;
+      h += n ? "<td class='n' data-y='"+y+"' data-t='"+esc(t)+"'>"+n+"</td>" : "<td class='zero'>·</td>";
+    });
+    h += "<td><b>"+sum+"</b></td></tr>";
+  });
+  $("matrixWrap").innerHTML = h + "</table>";
+  $("matrixWrap").querySelectorAll("td.n").forEach(td => td.onclick = () => {
+    $("fJahr").value = td.dataset.y; $("fTyp").value = td.dataset.t; render();
+  });
+}
+
+function filtered(){
+  const y = $("fJahr").value, t = $("fTyp").value, f = $("fFlag").value, a = $("fAcc").value, d = $("fDoi").value;
+  const q = $("q").value.trim().toLowerCase();
+  let rows = DATA.filter(e =>
+    (!y || String(e.jahr) === y) && (!t || e.typ === t) &&
+    (!f || e.flags.includes(f)) && (!a || e.access === a) &&
+    (!d || (d === "1") === !!e.doi) &&
+    (!q || (e.zitation + " " + e.typ).toLowerCase().includes(q)));
+  rows.sort((p, r) => {
+    const A = p[sortK] ?? "", B = r[sortK] ?? "";
+    const c = (typeof A === "number" && typeof B === "number") ? A - B : String(A).localeCompare(String(B), "de");
+    return (c || (r.jahr - p.jahr) || (p.nr - r.nr)) * (typeof A === "number" ? sortDir : sortDir);
+  });
+  return rows;
+}
+
+function hl(text, q){
+  const s = esc(text);
+  if (!q) return s;
+  const re = new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig");
+  return s.replace(re, "<mark>$1</mark>");
+}
+
+function render(){
+  const rows = filtered();
+  const q = $("q").value.trim();
+  $("count").textContent = rows.length + " von " + DATA.length;
+  $("tbl").tBodies[0].innerHTML = rows.map(e => {
+    const chips = e.flags.map(f => "<span class='chip'>"+f+"</span>").join("") +
+      (e.access ? "<span class='chip "+e.access.split(" ")[0]+"'>"+esc(e.access)+"</span>" : "") +
+      (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "");
+    const doi = e.doi ? "<a href='https://doi.org/"+esc(e.doi)+"' target='_blank'>"+esc(e.doi)+"</a>" : "";
+    const warn = e.titel_korrigiert ? "<div class='warn'>PDF-Titel weicht ab (Ligatur): " + esc(e.titel_korrigiert) + "</div>" : "";
+    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td class='typ'>"+esc(e.typ)+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td><td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td></tr>";
+  }).join("");
+}
+
+["fJahr","fTyp","fFlag","fAcc","fDoi"].forEach(id => $(id).onchange = render);
+$("q").oninput = render;
+$("reset").onclick = () => { ["fJahr","fTyp","fFlag","fAcc","fDoi"].forEach(id => $(id).value=""); $("q").value=""; render(); };
+document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
+  const k = th.dataset.k; sortDir = (sortK === k) ? -sortDir : 1; sortK = k; render();
+});
+$("csv").onclick = () => {
+  const rows = filtered();
+  const cols = ["jahr","typ","zitation","access","doi","webanzeige"];
+  const csv = [cols.join(";")].concat(rows.map(e => cols.map(c => '"' + String(e[c] ?? "").replace(/"/g,'""') + '"').join(";"))).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["﻿" + csv], {type:"text/csv"}));
+  a.download = "gris_auswahl.csv"; a.click();
+};
+buildMatrix(); render();
+</script>
+</body>
+</html>
