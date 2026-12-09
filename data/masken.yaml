@@ -1,0 +1,72 @@
+# GRIS-Masken pro Ressourcentyp (aus Screenshots vom 2026-12-09), Felder in Maskenreihenfolge.
+# pflicht: true = mit * markiert. quelle: screenshot | vermutet
+# Tabs laut Maske: Basisdaten | Abstracts | "DOI, URN, URL, ISBN…" | Zitationsvorschau
+# Noch NICHT gesehen: Inhalt der Tabs Abstracts, DOI/URN/URL/ISBN, Zitationsvorschau (Felder unten als "vermutet").
+
+feldkatalog:
+  autoren:             {label: "Autor*innen", hinweis: "Autocomplete verwenden; ggf. Neue(r) Autor*in"}
+  herausgeber:         {label: "Herausgeber", hinweis: "Autocomplete; Neue(r) Herausgeber*in"}
+  institute:           {label: "Herausgebende Institute", hinweis: "Neues Herausgebendes Institut"}
+  titel:               {label: "Titel", pflicht: true}
+  untertitel:          {label: "Untertitel"}
+  jahr:                {label: "Jahr", pflicht: true}
+  embargo:             {label: "Embargofrist für Volltext", hinweis: "tt.mm.jjjj"}
+  access:              {label: "Access-Typ", optionen: ["Open: Gold", "Open: Grün", "Open: Diamond", "Closed"], hinweis: "Optionen nach PDF-Export (gold/green/diamond/closed/type unclear) - Wortlaut im Dropdown prüfen"}
+  peer_review:         {label: "Peer review", kind: checkbox}
+  proceedings:         {label: "Proceedings", hinweis: 'Dropdown, z. B. "Nein, anderes Sammelwerk"'}
+  sammelwerk:          {label: "Sammelwerkstitel"}
+  sammelwerk_untertitel: {label: "Sammelwerksuntertitel"}
+  auflage:             {label: "Auflage"}
+  verlag:              {label: "Verlag", hinweis: "mit Verlagsort (Neuer Ort)"}
+  verlagsort:          {label: "Verlagsort"}
+  reihe:               {label: "Reihe", hinweis: 'z. B. "Squirrel Papers"'}
+  band:                {label: "Band-, Heftnummer", hinweis: 'z. B. "3,1"'}
+  seiten:              {label: "Seite(n)", hinweis: 'z. B. "4-13"'}
+  ausrichtung:         {label: "Ausrichtung", default: "wissenschaftlich"}
+  notiz:               {label: "Notizen"}
+  abstract:            {label: "Abstract", tab: "Abstracts", quelle: vermutet}
+  doi:                 {label: "DOI", tab: "DOI, URN, URL, ISBN…", quelle: vermutet}
+  url:                 {label: "URL", tab: "DOI, URN, URL, ISBN…", quelle: vermutet}
+  kategorien:          {label: "Kategorien", hinweis: "Baum rechts in der Maske (siehe kategorien_baum)"}
+
+masken:
+  "Daten/Software":          # Screenshot ArNO v0.1 (Ressourcentyp-Kategorie Daten/Software)
+    felder: [autoren, institute, titel, jahr, embargo, verlag, ausrichtung, notiz]
+    tabs: [abstract, doi, url]
+    rechts: [kategorien]
+  "Arbeits- und Diskussionspapier":   # Screenshot "Nomisma Uncertainty and AMT Vagueness Modelling Approaches"
+    felder: [autoren, herausgeber, institute, titel, untertitel, jahr, embargo, access, peer_review, proceedings, sammelwerk, sammelwerk_untertitel, auflage, verlag, verlagsort, reihe, band, seiten, ausrichtung, notiz]
+    tabs: [abstract, doi, url]
+    rechts: [kategorien]
+
+# Ressourcentyp-Baum rechts in der Maske (Gruppen; Untertypen erscheinen nach Aufklappen)
+ressourcentyp_gruppen: [Daten/Software, Gutachten, Lehre, Organisation / Durchführung, Publikation, Sonstiges, Vortrag]
+# Arbeits- und Diskussionspapier ist ein Untertyp von Publikation (im Screenshot als gewählter Typ hervorgehoben)
+
+# Kategorien-Baum (sichtbarer Ausschnitt; [x] = in den beiden Screenshots angehakt)
+kategorien_baum:
+  Forschung:
+    - Ohne Zuordnung zu FF oder DaFG
+    - FF 1 Menschwerdung
+    - FF 2 Zusammenleben
+    - FF 3 Wechselwirkungen
+    - DaFG 1 Explorative Forschung und Methodenentwicklung:
+        - Archäometrielabor
+        - IMPALA
+        - Methodenentwicklung Archäoinf.:
+            - Dating Mechanisms
+            - NFDI4Objects
+        - PyroSEr
+        - ARS3D
+        - Challenges
+        - Nutzungsspektrum keramischer Rohstoffe
+        - PCR Châteaubleau
+        - Resilienzfaktoren
+        - Semantische Modellierung und Knowledge Graphs
+        - TRACer
+    - DaFG 2 Sammlungs- und Konservierungsforschung
+  Forschungsinfrastrukturen: []
+  Transfer: []
+beispiele_angehakt:
+  "ArNO v0.1 (Daten/Software)": ["Forschung", "DaFG 1 Explorative Forschung und Methodenentwicklung", "Methodenentwicklung Archäoinf.", "NFDI4Objects"]
+  "Nomisma Uncertainty and AMT Vagueness (Arbeitspapier)": ["Forschung", "DaFG 1 Explorative Forschung und Methodenentwicklung", "Semantische Modellierung und Knowledge Graphs"]

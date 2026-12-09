@@ -59,6 +59,7 @@
     <div id="cmds"></div>
   </details>
 
+  <details><summary>Kategorien-Baum aus der GRIS-Maske (Referenz)</summary><div id="baum" style="font-size:12px"></div></details>
   <div id="out"></div>
 </main>
 <div class="toast" id="toast">kopiert</div>
@@ -66,6 +67,7 @@
 const DATA = /*DATA*/[];
 const KATS = /*KATS*/[];
 const CMDS = /*CMDS*/[];
+const MASKEN = /*MASKEN*/{};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let view = "tile", onlyOpen = false;
@@ -83,23 +85,24 @@ $("cmds").innerHTML = CMDS.map(([l, c]) =>
   "<div class='lbl'>" + esc(l) + "</div><div class='cmd'><code>" + esc(c) + "</code><button onclick='cp(" + reg(c) + ")'>kopieren</button></div>").join("");
 
 function fields(e){
-  const rows = [
-    ["Typ", e.typ], ["Autor*innen", (e.autoren || []).join("; ")], ["Titel", e.titel], ["Jahr", e.jahr],
-    ["Version", e.version], ["DOI", e.doi], ["URL", e.url], ["Lizenz", e.lizenz],
-    ["Beschreibung", e.beschreibung], ["Gehört zu", e.gehoert_zu], ["Notiz", e.notiz],
-  ];
-  if (e.veranstaltung) rows.splice(4, 0, ["Veranstaltung", e.veranstaltung], ["Ort", e.ort], ["Datum", e.datum]);
-  return rows.filter(([k, v]) => v || ["DOI","Version","Lizenz"].includes(k) && e.kategorie === "Daten/Software");
+  // Felder in der Reihenfolge der GRIS-Maske (Basisdaten, dann Tabs, dann rechte Spalte)
+  const mk = MASKEN.masken[e.typ] || MASKEN.masken[e.kategorie] || MASKEN.masken["Daten/Software"];
+  const rows = [["Ressourcentyp", e.typ, ""]];
+  mk.felder.concat(mk.tabs, mk.rechts).forEach(k => {
+    const def = MASKEN.felder[k];
+    rows.push([def.label + (def.pflicht ? " *" : ""), e.gris[k], def.tab ? "Tab: " + def.tab : ""]);
+  });
+  return rows;
 }
-function fieldRow(k, v){
+function fieldRow(k, v, tab){
   const miss = !v;
-  return "<div class='f'><span class='k'>" + esc(k) + "</span><span class='v" + (miss ? " miss" : "") + "'>" + (miss ? "offen" : esc(v)) + "</span>" +
+  return "<div class='f'><span class='k'>" + esc(k) + (tab ? "<br><small>" + esc(tab) + "</small>" : "") + "</span><span class='v" + (miss ? " miss" : "") + "'>" + (miss ? "leer / offen" : esc(v)) + "</span>" +
     (miss ? "<span></span>" : "<button class='cp' onclick='cp(" + reg(String(v)) + ")'>⧉</button>") + "</div>";
 }
 function tile(e){
   const chips = e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>offen: " + esc(f) + "</span>").join("") : "<span class='chip ok'>vollständig</span>";
-  return "<div class='tile" + (e.fehlt.length ? " warn" : "") + "'><h3>" + esc(e.titel) + "</h3>" +
-    fields(e).map(([k, v]) => fieldRow(k, v)).join("") +
+  return "<div class='tile" + (e.fehlt.length ? " warn" : "") + "'><h3>" + esc(e.gris.titel) + "</h3>" +
+    fields(e).map(([k, v, t]) => fieldRow(k, v, t)).join("") +
     "<div class='f'><span class='k'>Zitat (GRIS)</span><span class='v'>" + esc(e.zitat) + "</span><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>⧉</button></div>" +
     "<div style='margin-top:6px'>" + chips + "</div></div>";
 }
@@ -130,6 +133,9 @@ function render(){
 $("vTile").onclick = () => { view = "tile"; $("vTile").classList.add("on"); $("vTab").classList.remove("on"); render(); };
 $("vTab").onclick = () => { view = "tab"; $("vTab").classList.add("on"); $("vTile").classList.remove("on"); render(); };
 $("onlyOpen").onclick = () => { onlyOpen = !onlyOpen; $("onlyOpen").classList.toggle("on", onlyOpen); render(); };
+function baum(n, d){ if (Array.isArray(n)) return n.map(x => typeof x === "string" ? "<div style='margin-left:"+d*14+"px'>▫ "+esc(x)+"</div>" : baum(x, d)).join("");
+  return Object.entries(n).map(([k, v]) => "<div style='margin-left:"+d*14+"px'><b>"+esc(k)+"</b></div>" + baum(v, d+1)).join(""); }
+$("baum").innerHTML = baum(MASKEN.baum, 0) + "<div style='margin-top:8px'><b>Beispiele angehakt:</b>" + Object.entries(MASKEN.beispiele).map(([k,v]) => "<div>" + esc(k) + ": " + esc(v.join(' › ')) + "</div>").join("") + "</div>";
 render();
 </script>
 </body>

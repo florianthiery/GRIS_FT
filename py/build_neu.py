@@ -19,8 +19,6 @@ UNTERTYP = {
     "Arbeits- und Diskussionspapier": "Publikation", "Herausgeberschaft": "Publikation",
     "Veranstaltung": "Organisation/Durchführung", "Vorlesung": "Lehre",
 }
-PFLICHT = {"Daten/Software": ["titel", "autoren", "jahr", "doi_oder_url"]}
-DEFAULT_PFLICHT = ["titel", "autoren", "jahr"]
 
 CMDS = [
     ("Neuesten Stand holen", "cd /d C:\\git\\GRIS_FT && git pull"),
@@ -61,7 +59,40 @@ def zitat(e):
     return " ".join(p for p in parts if p)
 
 
+def gris_werte(e, maske_def):
+    """Werte so, wie sie in die GRIS-Maske eingetragen werden (Schlüssel = Feldkatalog)."""
+    g = {}
+    g["autoren"] = "; ".join(e.get("autoren", []))
+    titel = e.get("titel", "")
+    if e.get("kategorie") == "Daten/Software" and e.get("version"):
+        titel = f"{titel} (Version {str(e['version']).lstrip('v')})"
+    g["titel"] = titel
+    g["untertitel"] = e.get("untertitel", "")
+    g["jahr"] = str(e.get("jahr", ""))
+    for k in ("herausgeber", "institute", "embargo", "access", "proceedings", "sammelwerk", "sammelwerk_untertitel",
+              "auflage", "verlag", "verlagsort", "reihe", "band", "seiten"):
+        v = e.get(k, "")
+        g[k] = "; ".join(v) if isinstance(v, list) else str(v or "")
+    g["peer_review"] = "ja" if e.get("peer_review") else ""
+    g["ausrichtung"] = e.get("ausrichtung") or maske_def["feldkatalog"]["ausrichtung"].get("default", "")
+    notiz = e.get("notiz", "")
+    if not notiz and e.get("kategorie") == "Daten/Software":
+        teile = []
+        if e.get("lizenz"):
+            teile.append(f"Lizenz: {e['lizenz']}.")
+        if e.get("gehoert_zu"):
+            teile.append(f"Teil von: {e['gehoert_zu']}.")
+        notiz = " ".join(teile)
+    g["notiz"] = notiz
+    g["abstract"] = e.get("beschreibung", "") or e.get("abstract", "")
+    g["doi"] = f"https://doi.org/{e['doi']}" if e.get("doi") else ""
+    g["url"] = e.get("url", "")
+    g["kategorien"] = " | ".join(" › ".join(k) if isinstance(k, list) else str(k) for k in e.get("kategorien", []) or [])
+    return g
+
+
 def main():
+    masken = yaml.safe_load((ROOT / "data" / "masken.yaml").read_text(encoding="utf-8"))
     eintraege = yaml.safe_load((ROOT / "data" / "neu_2026.yaml").read_text(encoding="utf-8"))["eintraege"] or []
     meta_p = ROOT / "data" / "repo_meta.json"
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
@@ -77,22 +108,24 @@ def main():
                 e["doi"] = m["zenodo_dois_im_readme"][0]
             e["beschreibung"] = e.get("beschreibung") or m.get("beschreibung") or ""
             e["contributors"] = m.get("contributors", [])
-        fehlt = []
-        for f in PFLICHT.get(e["kategorie"], DEFAULT_PFLICHT):
-            if f == "doi_oder_url":
-                if not (e.get("doi") or e.get("url")):
-                    fehlt.append("DOI/URL")
-            elif not e.get(f):
-                fehlt.append(f)
-        for f in ("doi", "version", "lizenz"):
-            if e["kategorie"] == "Daten/Software" and not e.get(f):
-                fehlt.append(f)
+        e["gris"] = gris_werte(e, masken)
+        mk = masken["masken"].get(e["typ"]) or masken["masken"].get(e["kategorie"]) or masken["masken"]["Daten/Software"]
+        e["maske_felder"] = mk["felder"] + mk["tabs"] + mk["rechts"]
+        fehlt = [masken["feldkatalog"][f]["label"] for f in e["maske_felder"]
+                 if masken["feldkatalog"][f].get("pflicht") and not e["gris"].get(f)]
+        if e["kategorie"] == "Daten/Software" and not (e["gris"]["doi"] or e["gris"]["url"]):
+            fehlt.append("DOI/URL")
+        if not e["gris"]["kategorien"]:
+            fehlt.append("Kategorien")
         e["fehlt"] = fehlt
         e["zitat"] = zitat(e)
     tpl = (ROOT / "py" / "neu_template.html").read_text(encoding="utf-8")
     html = (tpl.replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
                .replace("/*KATS*/[]", json.dumps(KATEGORIEN, ensure_ascii=False))
-               .replace("/*CMDS*/[]", json.dumps(CMDS, ensure_ascii=False)))
+               .replace("/*CMDS*/[]", json.dumps(CMDS, ensure_ascii=False))
+               .replace("/*MASKEN*/{}", json.dumps({"felder": masken["feldkatalog"], "masken": masken["masken"],
+                                                    "baum": masken["kategorien_baum"],
+                                                    "beispiele": masken["beispiele_angehakt"]}, ensure_ascii=False)))
     out = ROOT / "docs" / "neu.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(html, encoding="utf-8")
