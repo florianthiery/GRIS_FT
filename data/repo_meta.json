@@ -1,0 +1,142 @@
+{
+ "alpaca2026-alligator-engine": {
+  "repo": "alpaca-fair-framework/alligator-engine",
+  "beschreibung": null,
+  "lizenz": "MIT",
+  "erstellt": "2026-08-28T13:02:09Z",
+  "letzter_push": "2026-12-07T19:37:10Z",
+  "sprache": "Python",
+  "topics": [],
+  "releases": [
+   {
+    "tag": "v0.16.0",
+    "datum": "2026-12-07T19:34:16Z"
+   }
+  ],
+  "contributors": [
+   "florianthiery"
+  ],
+  "citation_cff": "cff-version: 1.2.0\nmessage: \"If you use this software, please cite it using the metadata below.\"\ntitle: \"alligator-engine: Allen Transformer\"\nabstract: >-\n  Python port of the alligator Allen Transformer. Reads an Alligator file\n  (*.agt) holding correspondence-analysis coordinates and partly unknown\n  absolute dates, dates the floating intervals from their nearest fixed\n  neighbours in CA space, derives the Allen interval relations between all\n  events and exports them as RDF/Turtle, Academic Meta Tool Turtle, Neo4j\n  Cypher and interactive views.\ntype: software\nauthors:\n  - family-names: Thiery\n    given-names: Florian\n    orcid: \"https://orcid.org/0000-0002-3246-3531\"\n  - family-names: Mees\n    given-names: Allard W.\n    orcid: \"https://orcid.org/0000-0002-7634-5342\"\nlicense: MIT\nversion: \"0.16.0\"\ndate-released: \"2026-12-07\"\nrepository-code: \"https://github.com/alpaca-fair-framework/alligator-engine\"\ndoi: \"10.5281/zenodo.24950492\"\nidentifiers:\n  - type: doi\n    value: \"10.5281/zenodo.24950493\"\n    description: \"Version 0.16.0\"\nkeywords:\n  - Linked Open Data\n  - Allen Interval Algebra\n  - Relative Chronology\n  - Correspondence Analysis\nreferences:\n  - type: software\n    title: \"alligator - Allen Transformer\"\n    abstract: \"The Java implementation this repository is ported from.\"\n    authors:\n      - family-names: Thiery\n        given-names: Florian\n        orcid: \"https://orcid.org/0000-0002-3246-3531\"\n      - family-names: Mees\n        given-names: Allard W.\n        orcid: \"https://orcid.org/0000-0002-7634-5342\"\n    doi: \"10.5281/zenodo.2540709\"\n    repository-code: \"https://github.com/leiza-rse/alligator\"\n    license: MIT\n",
+  "zenodo_dois_im_readme": [
+   "10.5281/zenodo.24950492",
+   "10.5281/zenodo.24950493"
+  ]
+ },
+ "alpaca2026-alligator-ca": {
+  "repo": "alpaca-fair-framework/alligator-ca",
+  "beschreibung": null,
+  "lizenz": "MIT",
+  "erstellt": "2021-05-11T14:39:56Z",
+  "letzter_push": "2026-12-07T19:36:38Z",
+  "sprache": "R",
+  "topics": [
+   "alligator"
+  ],
+  "releases": [
+   {
+    "tag": "v0.1.0",
+    "datum": "2026-12-07T19:33:29Z"
+   }
+  ],
+  "contributors": [
+   "florianthiery",
+   "SCSchmidt"
+  ],
+  "citation_cff": "cff-version: 1.2.0\nmessage: \"If you use this software, please cite it as below.\"\ntitle: \"alligator-ca: correspondence analysis for the Alligator (step 1)\"\nversion: 0.1.0\ndate-released: 2026-12-07\ntype: software\nlicense: MIT\nrepository-code: \"https://github.com/alpaca-fair-framework/alligator-ca\"\ndoi: \"10.5281/zenodo.24950475\"\nidentifiers:\n  - type: doi\n    value: \"10.5281/zenodo.24950476\"\n    description: \"Version 0.1.0\"\nauthors:\n  - family-names: Thiery\n    given-names: Florian\n    affiliation: \"LEIZA - Leibniz-Zentrum für Archäologie\"\n  - family-names: Schmidt\n    given-names: Sophie C.\n    affiliation: \"Research Squirrel Engineers Network\"\n  - family-names: Mees\n    given-names: Allard\n    affiliation: \"LEIZA - Leibniz-Zentrum für Archäologie\"\nabstract: \"Correspondence analysis of archaeological count tables, written as an AGT file for the Alligator. R, Python and JavaScript, tested against shared golden files.\"\nkeywords: [\"correspondence analysis\", \"seriation\", \"archaeology\", \"alligator\", \"AMT\"]\n",
+  "zenodo_dois_im_readme": [
+   "10.5281/zenodo.24950475",
+   "10.5281/zenodo.24950476"
+  ]
+ },
+ "alpaca2026-amt-runner": {
+  "repo": "alpaca-fair-framework/amt-runner",
+  "beschreibung": "Academic Meta Tool - Reasoning Engine Runner",
+  "lizenz": "MIT",
+  "erstellt": "2026-05-05T08:38:25Z",
+  "letzter_push": "2026-11-05T06:27:59Z",
+  "sprache": "Python",
+  "topics": [
+   "amt"
+  ],
+  "releases": [
+   {
+    "tag": "v0.6.0",
+    "datum": "2026-11-05T06:25:13Z"
+   },
+   {
+    "tag": "v0.5.0",
+    "datum": "2026-10-30T14:46:07Z"
+   },
+   {
+    "tag": "v0.4.0",
+    "datum": "2026-10-27T15:36:03Z"
+   },
+   {
+    "tag": "v0.3.0",
+    "datum": "2026-10-27T10:50:21Z"
+   },
+   {
+    "tag": "v0.2.1",
+    "datum": "2026-10-26T15:30:44Z"
+   }
+  ],
+  "contributors": [
+   "florianthiery"
+  ],
+  "citation_cff": "cff-version: 1.2.0\nmessage: \"If you use this software, please cite it using the metadata below.\"\ntitle: \"amt-runner: run the AMT.engine pipeline on a Turtle file\"\nabstract: >-\n  amt-runner is a small wrapper script around AMT.engine. It clones the engine\n  into a local cache, installs its dependencies once and runs the full\n  pipeline (SHACL validation, fuzzy-logic reasoning, consistency check, export\n  to Turtle, Cypher, CSV and an interactive HTML graph, plus a run report) on a\n  single Turtle file, writing every run into its own folder.\ntype: software\nauthors:\n  - family-names: Thiery\n    given-names: Florian\n    orcid: \"https://orcid.org/0000-0002-3246-3531\"\n    affiliation: \"Leibniz-Zentrum für Archäologie (LEIZA)\"\n  - family-names: Mees\n    given-names: Allard W.\n    orcid: \"https://orcid.org/0000-0002-7634-5342\"\n    affiliation: \"Leibniz-Zentrum für Archäologie (LEIZA)\"\nlicense: MIT\nversion: \"0.6.0\"\ndate-released: \"2026-11-05\"\nrepository-code: \"https://github.com/alpaca-fair-framework/amt-runner\"\ndoi: \"10.5281/zenodo.23669557\"  # concept DOI: stands for all versions and resolves to the latest\nkeywords:\n  - Academic Meta Tool\n  - fuzzy logic\n  - Linked Data\n  - RDF\n  - knowledge graph\n  - NFDI4Objects\n",
+  "zenodo_dois_im_readme": [
+   "10.5281/zenodo.23669557",
+   "10.5281/zenodo.23669558",
+   "10.5281/zenodo.23688616",
+   "10.5281/zenodo.23695549",
+   "10.5281/zenodo.23809732",
+   "10.5281/zenodo.23971157"
+  ]
+ },
+ "alpaca2026-amt-engine": {
+  "repo": "alpaca-fair-framework/amt-engine",
+  "beschreibung": "Academic Meta Tool - Reasoning Engine",
+  "lizenz": "MIT",
+  "erstellt": "2026-04-28T21:33:55Z",
+  "letzter_push": "2026-11-04T22:45:44Z",
+  "sprache": "Python",
+  "topics": [
+   "amt"
+  ],
+  "releases": [
+   {
+    "tag": "v0.7.0",
+    "datum": "2026-11-04T22:42:36Z"
+   },
+   {
+    "tag": "v0.6.0",
+    "datum": "2026-10-30T14:45:17Z"
+   },
+   {
+    "tag": "v0.5.0",
+    "datum": "2026-10-27T13:00:21Z"
+   },
+   {
+    "tag": "v0.4.0",
+    "datum": "2026-10-27T10:44:08Z"
+   },
+   {
+    "tag": "v0.3.1",
+    "datum": "2026-10-26T15:26:29Z"
+   }
+  ],
+  "contributors": [
+   "florianthiery",
+   "github-actions[bot]"
+  ],
+  "citation_cff": "cff-version: 1.2.0\nmessage: \"If you use this software, please cite it using the metadata below.\"\ntitle: \"AMT.engine: Academic Meta Tool reasoning engine\"\nabstract: >-\n  AMT.engine is a pure-Python reasoner for the Academic Meta Tool ontology.\n  It reads a Turtle file with concepts, roles and weighted assertions, applies\n  n-ary role-chain inference with six fuzzy-logic operators and role\n  subsumption, validates the input with SHACL and exports the result as\n  RDF/Turtle, Neo4J Cypher, CSV and an interactive HTML graph.\ntype: software\nauthors:\n  - family-names: Thiery\n    given-names: Florian\n    orcid: \"https://orcid.org/0000-0002-3246-3531\"\n    affiliation: \"Leibniz-Zentrum für Archäologie (LEIZA)\"\n  - family-names: Mees\n    given-names: Allard W.\n    orcid: \"https://orcid.org/0000-0002-7634-5342\"\n    affiliation: \"Leibniz-Zentrum für Archäologie (LEIZA)\"\nlicense: MIT\nversion: \"0.7.0\"\ndate-released: \"2026-11-04\"\nrepository-code: \"https://github.com/alpaca-fair-framework/amt-engine\"\ndoi: \"10.5281/zenodo.23669466\"  # concept DOI: stands for all versions and resolves to the latest\npreferred-citation:\n  type: article\n  title: \"Academic Meta Tool. Ein Web-Tool zur Modellierung von Vagheit\"\n  authors:\n    - family-names: Unold\n      given-names: Martin\n    - family-names: Thiery\n      given-names: Florian\n      orcid: \"https://orcid.org/0000-0002-3246-3531\"\n    - family-names: Mees\n      given-names: Allard W.\n      orcid: \"https://orcid.org/0000-0002-7634-5342\"\n  journal: \"ZfdG - Zeitschrift für digitale Geisteswissenschaften\"\n  issue: \"Sonderband 4\"\n  year: 2019\n  doi: \"10.17175/SB004_004\"\n  notes: \"The method paper. The software itself is cited with the DOI above.\"\nreferences:\n  - type: software\n    title: \"Academic Meta Tool (AMT)\"\n    authors:\n      - family-names: Unold\n        given-names: Martin\n      - family-names: Thiery\n        given-names: Florian\n    year: 2017\n    url: \"http://academic-meta-tool.xyz/\"\n    notes: \"The original Academic Meta Tool and its web viewer, from which the data model and the browser interface descend.\"\nkeywords:\n  - Academic Meta Tool\n  - fuzzy logic\n  - Linked Data\n  - RDF\n  - SHACL\n  - knowledge graph\n  - NFDI4Objects\n",
+  "zenodo_dois_im_readme": [
+   "10.5281/zenodo.23669466",
+   "10.5281/zenodo.23669467",
+   "10.5281/zenodo.23688518",
+   "10.5281/zenodo.23691499",
+   "10.5281/zenodo.23809706",
+   "10.5281/zenodo.23965455"
+  ]
+ }
+}
