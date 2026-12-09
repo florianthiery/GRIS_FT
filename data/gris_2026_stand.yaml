@@ -1,0 +1,184 @@
+# Stand GRIS (Export vom 2026-12-09): alle Einträge mit Jahr 2026.
+# Quelle: data/gris_export.bib + Research_Information_System.pdf (Ressourcentyp, Flags, Webanzeige).
+# Felder: typ = GRIS-Ressourcentyp, webanzeige = zweistelliger Code der Spalte "Webanzeige".
+# status: erfasst  -> bereits in GRIS
+#         pruefen  -> in GRIS, aber mit Auffälligkeit (siehe hinweis)
+eintraege:
+
+  # --- Beitrag im Sammelwerk -------------------------------------------------
+  - id: thiery2026-dhd-abstract
+    typ: Beitrag im Sammelwerk
+    autoren: [Florian Thiery, Anja Gerber, Kristina Fischer, Lasse Mempel-Länger]
+    titel: "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem"
+    jahr: 2026
+    sammelwerk: "Book of Abstracts - DHd 2026: Nicht nur Text, nicht nur Daten"
+    herausgeber: [Silke Schwandt, Gabriel Viehhauser, Tara Andrews, Thomas Wallnig]
+    seiten: "668 - 671"
+    doi: 10.5281/zenodo.18591948
+    flags: [peer-reviewed]
+    access: diamond
+    webanzeige: "03"
+    status: erfasst
+
+  # --- Konferenzbeitrag ------------------------------------------------------
+  - id: fischer2026-qskos-vgfa
+    typ: Konferenzbeitrag
+    autoren: [Kristina Fischer, Lasse Mempel-Länger, Anja Cramer, Ingrid Stelzner, Benjamin Streubel, Nico Wende, Florian Thiery]
+    titel: "Annotation von Features mit kontrollierten Vokabularen: QGIS-Plugin: QSKOS"
+    jahr: 2026
+    veranstaltung: "Fachtagung des VGFA 2026"
+    ort: "Archäologisches Landesmuseum, Brandenburg an der Havel"
+    datum: 2026-04-05
+    flags: [invited]
+    webanzeige: "07"
+    status: erfasst
+
+  - id: gampe2026-chnt31-vagueness
+    typ: Konferenzbeitrag
+    autoren: [Sebastian Gampe, Allard Mees, Florian Thiery, Karsten Tolle]
+    titel: "Don't flatten the doubt: Modelling Vagueness: Uncertainty or their combination as a semantic feature in Archaeological Linked Open Data"
+    jahr: 2026
+    veranstaltung: "CHNT31"
+    ort: "Icomos Austria, Wien"
+    datum: 2026-11-11
+    flags: [invited, international]
+    webanzeige: "02"
+    status: pruefen
+    hinweis: 'PDF-Zitation zeigt "fatten" statt "flatten" (Ligatur-Verlust beim PDF-Export); im BibTeX korrekt. Im GRIS-Feld Titel prüfen.'
+
+  - id: mempel2026-ai-days
+    typ: Konferenzbeitrag
+    autoren: [Lasse Mempel-Länger, Florian Thiery, Allard Mees]
+    titel: "NLP and Semantic Reasoning in Computational Archaeology and Research Software Engineering: Applied AI Methodologies for Archaeological Research within the LEIZA Department of Scientific IT as contribution to the LEIZA long-term research and competence areas as well as the NFDI universe"
+    jahr: 2026
+    veranstaltung: "LEIZA AI Days"
+    ort: "Online, Internet"
+    datum: 2026-06-09
+    flags: [invited]
+    webanzeige: "03"
+    status: erfasst
+
+  - id: mempel2026-qskos-caa
+    typ: Konferenzbeitrag
+    autoren: [Lasse Mempel-Länger, Anja Cramer, Kristina Fischer, Ingrid Stelzner, Benjamin Streubel, Nico Wende, Florian Thiery, Allard Mees]
+    titel: "QSKOS - Development of a plugin for integrating controlled vocabularies into QGIS"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: 2026-04-01
+    flags: [international]
+    webanzeige: "08"
+    status: erfasst
+
+  - id: mees2026-quality-weighted-intervals
+    typ: Konferenzbeitrag
+    autoren: [Allard Mees, Florian Thiery]
+    titel: "Quantifying Quality in Archaeological Dating: Quality-Weighted Time Intervals for Transparent Samian Ware Dating"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)"
+    ort: "Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster"
+    datum: 2026-09-18
+    flags: [invited, international]
+    webanzeige: "02"
+    status: erfasst
+
+  - id: mempel2026-terminology-alignment
+    typ: Konferenzbeitrag
+    autoren: [Lasse Mempel-Länger, Florian Thiery]
+    titel: "Towards Smarter Terminology Alignment in Archaeological Knowledge Graph: Embeddings, Neuro-Symbolic Reasoning and Gradual Mapping"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting zwischen CAA Niederlande / Flanders und CAA Deutschland Münster 2026"
+    ort: "Universität Münster, Münster"
+    datum: 2026-09-17
+    flags: []
+    webanzeige: "02"
+    status: erfasst
+
+  # --- Posterpräsentation ----------------------------------------------------
+  - id: mees2026-dating-machine
+    typ: Posterpräsentation
+    autoren: [Allard Mees, Florian Thiery]
+    titel: "A Dating Machine for Attributing a Fragmented Collection of Sherds to a Chronological Horizon: An Interoperable, SPARQL-Queryable Classification Tool for Roman Arretine Terra Sigillata"
+    jahr: 2026
+    veranstaltung: "ArcheoFOSS 2026"
+    ort: "Università di Bologna, Dipartimento di Storia Culture Civiltà, Bologna"
+    datum: 2026-11-30 bis 2026-12-01
+    flags: [invited, international]
+    webanzeige: "02"
+    status: erfasst
+
+  - id: calandra2026-traceology
+    typ: Posterpräsentation
+    autoren: [Ivan Calandra, Ghaus Rabbani, Allard Mees, Florian Thiery, Guido Heinz, João Marreiros]
+    titel: "An open-source management system for experiments in traceology"
+    jahr: 2026
+    veranstaltung: "Conference of the Association of Archaeological Wear & Residue Analysts"
+    ort: "Universität Pisa, Pisa"
+    datum: 2026-04-09
+    flags: [international]
+    webanzeige: "06"
+    status: erfasst
+
+  - id: mees2026-sfecag-conquete
+    typ: Posterpräsentation
+    autoren: [Allard Mees, Florian Thiery, Barbara Pferdehirt]
+    titel: "Dater la conquête romaine de la Germanie avec la terre sigillée? Méthodes numériques pour classer chronologiquement les « services » I-II de la terre sigillée arétine"
+    jahr: 2026
+    veranstaltung: "Congrès de la Société Française d'Étude de la Céramique Antique en Gaule"
+    ort: "Université Paul Valéry, Montpellier"
+    datum: 2026-05-13 bis 2026-05-17
+    flags: [invited, international]
+    webanzeige: "02"
+    status: pruefen
+    hinweis: 'PDF zeigt "Méthodies" statt "Méthodes" (Tippfehler im GRIS-Titel, steht so auch im BibTeX).'
+
+  - id: cramer2026-qskos-wiesbaden
+    typ: Posterpräsentation
+    autoren: [Anja Cramer, Kristina Fischer, Lasse Mempel-Länger, Ingrid Stelzner, Benjamin Streubel, Nico Wende, Florian Thiery]
+    titel: "QGIS-Plugin: QSKOS Annotation von Features mit kontrollierten Vokabularen"
+    jahr: 2026
+    veranstaltung: "Digitale Primärdokumentation"
+    ort: "Landesamt für Denkmalpflege Hessen, Wiesbaden"
+    datum: 2026-01-22 bis 2026-01-23
+    flags: []
+    webanzeige: "07"
+    status: erfasst
+
+  - id: thiery2026-dhd-poster
+    typ: Posterpräsentation
+    autoren: [Florian Thiery, Anja Gerber, Kristina Fischer, Lasse Mempel-Länger]
+    titel: "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem"
+    jahr: 2026
+    veranstaltung: "DHd 2026 - Nicht nur Text, nicht nur Daten"
+    ort: "Universität Wien, Wien"
+    datum: 2026-02-23 bis 2026-02-27
+    doi: 10.5281/zenodo.18999657
+    flags: [international]
+    webanzeige: "03"
+    status: erfasst
+
+  # --- Zeitschriftenaufsatz --------------------------------------------------
+  - id: mees2026-sfecag-actes
+    typ: Zeitschriftenaufsatz
+    autoren: [Allard Mees, Florian Thiery, Barbara Pferdehirt]
+    titel: "Dater le conquête romaine de la Germanie par la sigillée, dater la sigillée par la conquête : chronologie reproductible et interrogeable des services I-II arétins"
+    jahr: 2026
+    zeitschrift: "Actes des congrès de la Société française d'étude de la céramique antique en Gaule"
+    seiten: "719-732"
+    flags: [peer-reviewed]
+    access: closed
+    webanzeige: "02"
+    status: pruefen
+    hinweis: 'Titel "Dater le conquête" (grammatisch: "la conquête") – steht so im GRIS und im BibTeX.'
+
+  - id: mees2026-networking-empire
+    typ: Zeitschriftenaufsatz
+    autoren: [Allard Mees, Florian Thiery]
+    titel: "Networking the Empire - Open and FAIR Approaches to Roman Terra Sigillata (Samian Ware) Trade Analysis"
+    jahr: 2026
+    zeitschrift: "Archeologia et Calcolatori"
+    status_publikation: forthcoming
+    flags: [peer-reviewed]
+    access: gold
+    webanzeige: "02"
+    status: erfasst

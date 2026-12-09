@@ -1,0 +1,13 @@
+# Sammlung NEUER Einträge für 2026, die noch NICHT in GRIS sind.
+# Formlos erfassen – ich bereite sie später pro Ressourcentyp als HTML-Kacheln auf.
+# Bitte pro Eintrag mindestens: typ, autoren, titel, jahr + (Venue/Ort/Datum bzw. DOI/URL).
+# Ressourcentypen (GRIS): Daten/Software | Gutachten | Lehre | Organisation/Durchführung | Publikation | Sonstiges | Vortrag
+eintraege: []
+#  - id: beispiel2026-xyz
+#    typ: Daten/Software
+#    autoren: [Florian Thiery, ...]
+#    titel: "..."
+#    jahr: 2026
+#    doi: 10.5281/zenodo.xxxxxxx
+#    url: https://...
+#    notiz: ""
