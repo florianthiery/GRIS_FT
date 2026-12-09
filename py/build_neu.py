@@ -23,7 +23,7 @@ PFLICHT = {"Daten/Software": ["titel", "autoren", "jahr", "doi_oder_url"]}
 DEFAULT_PFLICHT = ["titel", "autoren", "jahr"]
 
 CMDS = [
-    ("Neuesten Stand holen", "cd /d C:\\pfad\\zu\\GRIS_FT && git pull"),
+    ("Neuesten Stand holen", "cd /d C:\\git\\GRIS_FT && git pull"),
     ("Repo-Metadaten (GitHub) holen", "pip install pyyaml requests && python py\\fetch_repo_meta.py"),
     ("Diese Seite neu bauen", "python py\\build_neu.py"),
     ("Alles in einer Zeile: holen, Metadaten, Seite bauen",
