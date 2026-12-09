@@ -93,6 +93,26 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def serie_key(e):
+    """Schlüssel für 'gleiche Reihe in anderem Jahr': Veranstaltung/Zeitschrift ohne Jahreszahlen bzw. Titel ohne Versionen."""
+    c = e["zitation"]
+    m = re.search(r'["”]\s*(?:In\s+)?([^.,]+?)(?:[,.]|$)', c.split('"', 2)[-1] if c.count('"') >= 2 else "")
+    if e["typ"] in ("Konferenzbeitrag", "Posterpräsentation", "Beitrag nicht auf Konferenz", "Veranstaltung") and c.count('"') >= 2:
+        after = c.split('"')[-1].strip(" .")
+        v = after.split(",")[0]
+        v = re.sub(r"\d+", "", v)
+        v = re.sub(r"(?i)\b(athen|wien|köln|bochum|münster|karlsruhe|würzburg|online|internet|aachen|rom|berlin|mainz|glasgow|oxford|limasol|ghent)\b", "", v)
+        return norm(v)
+    if e["typ"] == "Daten/Software":
+        t = re.sub(r"\b(version|v)?\s*\.?\d+(\.\d+)*\b|\[.*?\]|\(.*?\)", "", c.split(". ", 2)[-1].split(" doi")[0].split(" http")[0], flags=re.I)
+        return norm(t)[:40]
+    if e["typ"] in ("Zeitschriftenaufsatz", "Beitrag im Sammelwerk", "Arbeits- und Diskussionspapier"):
+        after = c.split('"')[-1].strip(" .") if c.count('"') >= 2 else ""
+        v = re.sub(r"\d+", "", after.replace("In ", "", 1).split(",")[0].split(":")[0])
+        return norm(v)[:40]
+    return ""
+
+
 def enrich(entries, bib):
     for e in entries:
         c = e["zitation"]
@@ -134,6 +154,8 @@ def enrich(entries, bib):
             tn = norm(best["title_full"])
         else:
             e["bib_titel"] = ""
+    for e in entries:
+        e["serie"] = serie_key(e)
     return entries
 
 

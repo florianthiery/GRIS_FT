@@ -60,6 +60,19 @@
     <div id="matrixWrap" style="overflow:auto"></div>
   </details>
 
+  <details id="cmp">
+    <summary>Jahresvergleich: was gab es in Jahr A, aber (noch) nicht in Jahr B?</summary>
+    <div class="bar" style="margin:8px;border:0;padding:4px 0">
+      <label>Jahr A (Vorlage) <select id="cA"></select></label>
+      <label>Jahr B (Ziel) <select id="cB"></select></label>
+      <label>Typ <select id="cT"><option value="">alle</option></select></label>
+      <label>Anzeigen <select id="cS"><option value="open">nur offene</option><option value="all">alle</option></select></label>
+      <span class="count" id="cCount"></span>
+    </div>
+    <div id="cmpWrap" style="overflow:auto;padding:0 10px 10px"></div>
+    <div style="padding:0 10px 10px;color:#666;font-size:12px">„Offen“ = in Jahr B gibt es keinen Eintrag derselben Veranstaltung/Reihe bzw. desselben (versionsbereinigten) Titels. Heuristik – bitte gegenlesen. Ein Klick auf eine Zeile übernimmt die Suche in die Tabelle unten.</div>
+  </details>
+
   <table class="list" id="tbl">
     <thead><tr>
       <th data-k="jahr" style="width:52px">Jahr ⇅</th>
@@ -156,7 +169,36 @@ $("csv").onclick = () => {
   a.href = URL.createObjectURL(new Blob(["﻿" + csv], {type:"text/csv"}));
   a.download = "gris_auswahl.csv"; a.click();
 };
-buildMatrix(); render();
+
+YEARS.forEach(y => { $("cA").add(new Option(y,y)); $("cB").add(new Option(y,y)); });
+TYPES.forEach(t => $("cT").add(new Option(t,t)));
+$("cA").value = "2025"; $("cB").value = "2026";
+function short(c){ return c.length > 190 ? c.slice(0,190) + " …" : c; }
+function renderCmp(){
+  const A = +$("cA").value, B = +$("cB").value, T = $("cT").value, S = $("cS").value;
+  const inB = new Set(DATA.filter(e => e.jahr === B && e.serie).map(e => e.serie));
+  const aRows = DATA.filter(e => e.jahr === A && (!T || e.typ === T));
+  let html = "", open = 0, total = 0;
+  const types = [...new Set(aRows.map(e => e.typ))].sort();
+  types.forEach(t => {
+    const rows = aRows.filter(e => e.typ === t);
+    const nB = DATA.filter(e => e.jahr === B && e.typ === t).length;
+    const todo = rows.filter(e => !(e.serie && inB.has(e.serie)));
+    open += todo.length; total += rows.length;
+    const show = S === "open" ? todo : rows;
+    html += "<h4 style='margin:10px 0 4px'>" + esc(t) + " <small style='font-weight:400;color:#666'>– " + A + ": " + rows.length + " · " + B + ": " + nB + " · offen: " + todo.length + "</small></h4>";
+    if (!show.length) { html += "<div style='color:#666'>nichts offen</div>"; return; }
+    html += "<table class='list' style='margin-bottom:4px'>" + show.map(e => {
+      const done = e.serie && inB.has(e.serie);
+      return "<tr class='cmpRow' data-q='" + esc((e.zitation.match(/\"([^\"]{12,60})/)||[,e.zitation.slice(0,40)])[1]) + "' style='cursor:pointer'><td style='width:70px'>" + (done ? "<span class='chip green'>✓ " + B + "</span>" : "<span class='chip' style='background:#fecaca'>offen</span>") + "</td><td>" + esc(short(e.zitation)) + "</td></tr>";
+    }).join("") + "</table>";
+  });
+  $("cmpWrap").innerHTML = html || "<div style='color:#666'>keine Einträge in Jahr A</div>";
+  $("cCount").textContent = open + " von " + total + " offen";
+  document.querySelectorAll(".cmpRow").forEach(tr => tr.onclick = () => { $("q").value = tr.dataset.q; $("fJahr").value = ""; render(); window.scrollTo({top: $("tbl").offsetTop - 10, behavior: "smooth"}); });
+}
+["cA","cB","cT","cS"].forEach(id => $(id).onchange = renderCmp);
+buildMatrix(); render(); renderCmp();
 </script>
 </body>
 </html>

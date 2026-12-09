@@ -12,6 +12,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "3D annotation of meshes utilising the Web Annotation Data Model",
+  "serie": "zenododoi",
   "nr": 1
  },
  {
@@ -29,6 +30,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects - Community Cluster “Research Software Engineering (RSE)”",
+  "serie": "nfdiobejctscommunitycluster",
   "nr": 2
  },
  {
@@ -46,6 +48,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects - Community Cluster “Semantic Modelling & Linked Open Data”",
+  "serie": "nfdiobejctscommunitycluster",
   "nr": 3
  },
  {
@@ -61,6 +64,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware - Additional Iconography Catalogue",
+  "serie": "squirrelpapers",
   "nr": 4
  },
  {
@@ -76,6 +80,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - How to create a Feature?",
+  "serie": "squirrelpapers",
   "nr": 5
  },
  {
@@ -91,6 +96,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware digital (ARS3D) - The Portal",
+  "serie": "squirrelpapers",
   "nr": 6
  },
  {
@@ -106,6 +112,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Digitale Vernetzung von Sammlungsdaten",
+  "serie": "squirrelpapers",
   "nr": 7
  },
  {
@@ -123,6 +130,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data.",
+  "serie": "persualhttps",
   "nr": 8
  },
  {
@@ -138,6 +146,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Samian Ware – AMT Perspective",
+  "serie": "squirrelpapers",
   "nr": 9
  },
  {
@@ -153,6 +162,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Nomisma Uncertainty and AMT Vagueness Modelling Approaches",
+  "serie": "squirrelpapers",
   "nr": 10
  },
  {
@@ -170,6 +180,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "re3dragon – A Research Registry Resource API for Data Dragons",
+  "serie": "xiii",
   "titel_korrigiert": "re3dragon: A REsearch REgistry REsource for Data Dragons",
   "nr": 11
  },
@@ -188,6 +199,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 2.1: Exploring the RDM landscape in museums and collections",
+  "serie": "doi",
   "nr": 12
  },
  {
@@ -205,6 +217,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 2.3: Towards interoperability of archaeological and natural history object data",
+  "serie": "doi",
   "nr": 13
  },
  {
@@ -222,6 +235,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 2.5: A workflow for enhancing iconography authority data in the Wikimedia Universe",
+  "serie": "doi",
   "nr": 14
  },
  {
@@ -239,6 +253,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 2.6: Solving vagueness modelling issues in numismatics and ceramology",
+  "serie": "doi",
   "nr": 15
  },
  {
@@ -256,6 +271,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 2.7: An URI lookup and resolve service for LOD resources related to collection research",
+  "serie": "doi",
   "nr": 16
  },
  {
@@ -273,6 +289,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL 4.2: Implementing mapping processes for vocabularies related to site and object protection",
+  "serie": "doi",
   "nr": 17
  },
  {
@@ -290,6 +307,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL2.2: Evaluation of fuzziness and wobbliness in numismatics and ceramology",
+  "serie": "doi",
   "nr": 18
  },
  {
@@ -307,6 +325,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem",
+  "serie": "bookofabstractsdhd",
   "nr": 19
  },
  {
@@ -324,6 +343,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks",
+  "serie": "esciencetage",
   "nr": 20
  },
  {
@@ -341,6 +361,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Distributed Research Data Knowledge Graphs - Challenges of federated queries using the Wikiverse and OpenStreetMap within the NFDI Knowledge Graph Ecosystem’",
+  "serie": "proceedingsoftheconferenceonresearchdata",
   "nr": 21
  },
  {
@@ -358,6 +379,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRes Kulturerbe mit dem Smartphone und SfM? Neue Ideen mit Smartphone-Apps, Open-Source-Tools, Linked Open Data im Wikiversum und OSM",
+  "serie": "photogrammetrielaserscanningoptischedmes",
   "nr": 22
  },
  {
@@ -375,6 +397,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How are NFDI consortia using Knowledge Graphs? An overview of common functions and challenges by the Working Group “Knowledge Graphs”",
+  "serie": "proceedingsoftheconferenceonresearchdata",
   "nr": 23
  },
  {
@@ -392,6 +415,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Low-Cost-3D-Digitalisierung mit SfM in Smartphone-Apps - 3D-Modelle “zum Mitnehmen” und eine Open-Data-Publikation mit dem Wikiversium sowie OSM",
+  "serie": "photogrammetrielaserscanningoptischedmes",
   "nr": 24
  },
  {
@@ -409,6 +433,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RDM within Computational Archaeology: The Role of RDM in Archaeological RSE for Data FAIRification while creating FAIR4RS Code",
+  "serie": "proceedingsoftheconferenceonresearchdata",
   "nr": 25
  },
  {
@@ -426,6 +451,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RSE4Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code’",
+  "serie": "proceedingsoftheconferenceonresearchdata",
   "nr": 26
  },
  {
@@ -443,6 +469,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Towards Common Metadata For Research Software in the NFDI",
+  "serie": "proceedingsoftheconferenceonresearchdata",
   "nr": 27
  },
  {
@@ -460,6 +487,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Windows on Data: Federating Research Data with FAIR Digital Objects and Linked Open Data",
+  "serie": "ndconferenceonresearchdatainfrastructure",
   "nr": 28
  },
  {
@@ -477,6 +505,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "3D und FDM: Beispiele für semantische 3D-Annotation und -Modellierung im Datenqualifizierungsprozess in Konsortien der Nationalen Forschungsdateninfrastruktur (NFDI)",
+  "serie": "photogrammetrielaserscanningoptischedmes",
   "nr": 29
  },
  {
@@ -494,6 +523,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Object-related Research Data Workflows within NFDI4Objects and beyond",
+  "serie": "stconferenceonresearchdatainfrastructure",
   "nr": 30
  },
  {
@@ -511,6 +541,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Taming Ambiguity - Dealing with doubts in archaeological datasets using LOD",
+  "serie": "caa",
   "nr": 31
  },
  {
@@ -528,6 +559,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
+  "serie": "photogrammetrielaserscanningoptischedmes",
   "titel_korrigiert": "ARS3D: Close to the Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "nr": 32
  },
@@ -544,6 +576,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data",
+  "serie": "preproceedingsofgraphsandnetworksinthehu",
   "nr": 33
  },
  {
@@ -561,6 +594,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Semantic modelling and publishing African Red Slip Ware as Linked Data (preprint)",
+  "serie": "proceedingsofthecaa",
   "nr": 34
  },
  {
@@ -578,6 +612,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Taming Ambiguity - Dealing with doubts in archaeological datasets using LOD (preprint)",
+  "serie": "proceedingsofthecaa",
   "nr": 35
  },
  {
@@ -595,6 +630,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LOD Objects in Action III: TEI/EpiDoc Ogham Data - How to integrate TEI data into the NFDI Knowledge Graph Infrastructure",
+  "serie": "textshowandtelltools",
   "nr": 36
  },
  {
@@ -612,6 +648,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Interdisziplinäre Knowledge Graphen? Ortsdaten im Kontext von NFDI4Objects",
+  "serie": "nfdimemoryagminimaldatensatzhistorischeorte",
   "nr": 37
  },
  {
@@ -629,6 +666,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LOD Objects in Action I: Jupyter Python Notebook Minions - Simplifying LOD SPARQL queries and visualisations for archaeological data",
+  "serie": "textshowandtelltools",
   "nr": 38
  },
  {
@@ -646,6 +684,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LOD Objects in Actions II: SPARQLing Unicorn – Integrating geospatial LOD SPARQL queries for visualisations in QGIS",
+  "serie": "textshowandtelltools",
   "nr": 39
  },
  {
@@ -664,6 +703,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "(3D-)Digitalisierung von archäologischen Objekten: Objektbiographien und digitale Workflows am Beispiel der Task Area Collecting von NFDI4Objects",
+  "serie": "biodiversiteadienfdibiodiversitycoffeelecture",
   "nr": 40
  },
  {
@@ -682,6 +722,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "3D-Erfassung und FAIRe Publikation von Cultural Heritage Artefakten - und was das Semantic Web damit zu tun hat",
+  "serie": "agdtreffen",
   "nr": 41
  },
  {
@@ -697,6 +738,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Forschungsdatenmanagement im Bereich Denkmalpflege, Archäologie und Restaurierung",
+  "serie": "treffendertaskareaprotectingam",
   "nr": 42
  },
  {
@@ -715,6 +757,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Culture Graph Interchange Format CGIF",
+  "serie": "nfdiculturelodworkinggroup",
   "nr": 43
  },
  {
@@ -732,6 +775,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRifizierung / FAIRification ? Was ist das, brauche ich das und wie mache ich das?",
+  "serie": "gemeinsameskolloquiumfrexamenskandidatinneningyptologie",
   "nr": 44
  },
  {
@@ -750,6 +794,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LEIZA-Forschungsdaten in der großen weiten Welt der Citizen Science",
+  "serie": "wintervortrgedergesellschaftderfreundedesrgzm",
   "nr": 45
  },
  {
@@ -765,6 +810,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects … und was das LEIZA damit zu tun hat",
+  "serie": "leizabrownbaglunch",
   "nr": 46
  },
  {
@@ -782,6 +828,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Forschungsdatenbanken und Forschungstools am RGZM: Wozu eigentlich?",
+  "serie": "wintervortrgedesrmischgermanischenzentralmuseums",
   "nr": 47
  },
  {
@@ -797,6 +844,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Archaeo-Natural Ontology (ArNO) - v0.1",
+  "serie": "archaeonaturalontology",
   "nr": 48
  },
  {
@@ -812,6 +860,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRification tool for conservation and restoration processes",
+  "serie": "fairificationtoolforconservationandresto",
   "nr": 49
  },
  {
@@ -827,6 +876,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRyland",
+  "serie": "fairyland",
   "nr": 50
  },
  {
@@ -842,6 +892,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LEIZA Terminologien - NAVISone",
+  "serie": "leizaterminologiennavisone",
   "nr": 51
  },
  {
@@ -857,6 +908,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "LEIZA w3id reroutes",
+  "serie": "leizaw3idreroutes",
   "nr": 52
  },
  {
@@ -872,6 +924,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Archaeological Data Ontology (LADO) - v1.1",
+  "serie": "linkedarchaeologicaldataontology",
   "nr": 53
  },
  {
@@ -887,6 +940,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Object Core Metadata Profile",
+  "serie": "objectcoremetadataprofile",
   "nr": 54
  },
  {
@@ -902,6 +956,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "alligator - Allen Transformer (Version 1.1)",
+  "serie": "alligatorallentransformer",
   "nr": 55
  },
  {
@@ -917,6 +972,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Jupyter Notebooks and Linked Open Data",
+  "serie": "jupyternotebooksandlinkedopendata",
   "nr": 56
  },
  {
@@ -932,6 +988,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TiGeR - Time Geospatial RDF (Version 1.0)",
+  "serie": "tigertimegeospatialrdf",
   "nr": 57
  },
  {
@@ -947,6 +1004,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Alligator API [Version 1.0]",
+  "serie": "alligatorapi",
   "nr": 58
  },
  {
@@ -962,6 +1020,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Alligator Format Spezification [Version 1.0]",
+  "serie": "alligatorformatspezification",
   "nr": 59
  },
  {
@@ -977,6 +1036,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Alligator Webapp [Version 1.0]",
+  "serie": "alligatorwebapp",
   "nr": 60
  },
  {
@@ -992,6 +1052,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Ceramic Typologies Ontology (CeraTyOnt) - Version v0.2",
+  "serie": "ceramictypologiesontologyversion",
   "nr": 61
  },
  {
@@ -1007,6 +1068,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Ceramic Typologies Ontology (CeraTyOnt) @ AMT - Version v1.0",
+  "serie": "ceramictypologiesontologyamtversion",
   "nr": 62
  },
  {
@@ -1022,6 +1084,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Archaeological Data Ontology",
+  "serie": "linkedarchaeologicaldataontology",
   "nr": 63
  },
  {
@@ -1037,6 +1100,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NAVIS.one Maritime Thesaurus",
+  "serie": "navisonemaritimethesaurus",
   "nr": 64
  },
  {
@@ -1052,6 +1116,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NAVIS.one: Linked Open Ships",
+  "serie": "navisonelinkedopenships",
   "nr": 65
  },
  {
@@ -1067,6 +1132,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - API",
+  "serie": "africanredslipwaredigitalapi",
   "nr": 66
  },
  {
@@ -1082,6 +1148,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Comparison-Data",
+  "serie": "africanredslipwaredigitalcomparisondata",
   "nr": 67
  },
  {
@@ -1097,6 +1164,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Comparison-Script",
+  "serie": "africanredslipwaredigitalcomparisonscrip",
   "nr": 68
  },
  {
@@ -1112,6 +1180,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Graph-Data",
+  "serie": "africanredslipwaredigitalgraphdata",
   "nr": 69
  },
  {
@@ -1127,6 +1196,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Comparisons)",
+  "serie": "africanredslipwaredigitalimages",
   "nr": 70
  },
  {
@@ -1142,6 +1212,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Features)",
+  "serie": "africanredslipwaredigitalimages",
   "nr": 71
  },
  {
@@ -1157,6 +1228,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Objects)",
+  "serie": "africanredslipwaredigitalimages",
   "nr": 72
  },
  {
@@ -1172,6 +1244,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Ontology",
+  "serie": "africanredslipwaredigitalontology",
   "nr": 73
  },
  {
@@ -1187,6 +1260,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Web-Application",
+  "serie": "africanredslipwaredigitalwebapplication",
   "nr": 74
  },
  {
@@ -1202,6 +1276,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Ceramic Typologies Ontology (CeraTyOnt) - Version v.0.1",
+  "serie": "ceramictypologiesontologyversion",
   "nr": 75
  },
  {
@@ -1217,6 +1292,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Ceramic Typologies Ontology Viewer",
+  "serie": "ceramictypologiesontologyviewer",
   "nr": 76
  },
  {
@@ -1232,6 +1308,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "JSKOS+",
+  "serie": "jskos",
   "nr": 77
  },
  {
@@ -1247,6 +1324,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open African Red Slip Ware",
+  "serie": "linkedopenafricanredslipware",
   "nr": 78
  },
  {
@@ -1262,6 +1340,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "re3dragon - REsearch REsource REgistry for DataDragons",
+  "serie": "re3dragonresearchresourceregistryfordata",
   "nr": 79
  },
  {
@@ -1277,6 +1356,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "The Data Dragon Ontology",
+  "serie": "thedatadragonontology",
   "nr": 80
  },
  {
@@ -1292,6 +1372,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Samian Ware",
+  "serie": "linkedopensamianware",
   "nr": 81
  },
  {
@@ -1307,6 +1388,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Samian Ware",
+  "serie": "wikidatalinkedopensamianware",
   "nr": 82
  },
  {
@@ -1322,6 +1404,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "deRSE25 - Selected Contributions of the 5th Conference for Research Software Engineering in Germany",
+  "serie": "",
   "nr": 83
  },
  {
@@ -1339,6 +1422,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Annotation von Features mit kontrollierten Vokabularen: QGIS-Plugin: QSKOS",
+  "serie": "fachtagungdesvgfa",
   "nr": 84
  },
  {
@@ -1357,6 +1441,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Don't flatten the doubt: Modelling Vagueness: Uncertainty or their combination as a semantic feature in Archaeological Linked Open Data",
+  "serie": "chnt",
   "nr": 85
  },
  {
@@ -1374,6 +1459,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NLP and Semantic Reasoning in Computational Archaeology and Research Software Engineering: Applied AI Methodologies for Archaeological Research within the LEIZA Department of Scientific IT as contribution to the LEIZA long-term research and competence areas as well as the NFDI universe",
+  "serie": "leizaaidays",
   "nr": 86
  },
  {
@@ -1391,6 +1477,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "QSKOS - Development of a plugin for integrating controlled vocabularies into QGIS",
+  "serie": "caainternationalconference",
   "nr": 87
  },
  {
@@ -1409,6 +1496,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Quantifying Quality in Archaeological Dating Quality-Weighted Time Intervals for Transparent Samian Ware Dating",
+  "serie": "jointchaptermeetingcaadenlfljcm",
   "nr": 88
  },
  {
@@ -1424,6 +1512,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Towards Smarter Terminology Alignment in Archaeological Knowledge Graph: Embeddings, Neuro-Symbolic Reasoning and Gradual Mapping",
+  "serie": "jointchaptermeetingzwischencaaniederlandeflandersundcaadeutschland",
   "nr": 89
  },
  {
@@ -1441,6 +1530,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Jupyter Python Minions - Simplifying SPARQL Queries and Visualisations for Archaeological Data",
+  "serie": "derse",
   "nr": 90
  },
  {
@@ -1458,6 +1548,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A sparqling little minion? Linked Open Data in Action with the SPARQLing Unicorn QGIS Plugin",
+  "serie": "caa",
   "nr": 91
  },
  {
@@ -1475,6 +1566,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A wiki base for active excavation? A debate on Maya excavations in Belize",
+  "serie": "caa",
   "nr": 92
  },
  {
@@ -1492,6 +1584,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Beyond Digital Boundaries - Linked Open Data and Wikidata with OG(H)AM and Holy Wells",
+  "serie": "ukirelanddigitalhumanitiesassociationannualevent",
   "nr": 93
  },
  {
@@ -1509,6 +1602,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Beyond Digital Boundaries - Working with Wikidata and OpenStreetMap",
+  "serie": "ukirelanddigitalhumanitiesassociationannualevent",
   "nr": 94
  },
  {
@@ -1526,6 +1620,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Bridging Stones and Volcanoes: Can Semantic Modelling, Visualisation, and Little Minions Bridge Archaeology and Geosciences?",
+  "serie": "caalocalchaptermeetingnetherlandsflanders",
   "nr": 95
  },
  {
@@ -1543,6 +1638,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Bridging the Disciplines for Cultural Heritage? Case studies on how to align Linked Open Data and FAIR Digital Objects in Federated Knowledge Graphs",
+  "serie": "chnt",
   "nr": 96
  },
  {
@@ -1560,6 +1656,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster)",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 97
  },
  {
@@ -1577,6 +1674,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "CIDOC CRM trifft Sigillata: Ontologie-basierte Bestimmungsverfahren am Beispiel römischer Keramik",
+  "serie": "caadeworkshop",
   "nr": 98
  },
  {
@@ -1594,6 +1692,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "CIDOC CRM trifft Sigillata: Ontologie-basierte Bestimmungsverfahren am Beispiel römischer Keramik",
+  "serie": "caade",
   "nr": 99
  },
  {
@@ -1612,6 +1711,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Citizen Science trifft Linked Open Data: Potenziale und Grenzen digitaler Methodik",
+  "serie": "digitalclassicistseminar",
   "nr": 100
  },
  {
@@ -1629,6 +1729,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK",
+  "serie": "ukirelanddigitalhumanitiesassociationannualevent",
   "nr": 101
  },
  {
@@ -1646,6 +1747,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRyland",
+  "serie": "chnt",
   "nr": 102
  },
  {
@@ -1663,6 +1765,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Data integration Knowledge Graph - MATHS meets CULTURAL HERITAGE (Vortrag)",
+  "serie": "dihmalabworkshop",
   "nr": 103
  },
  {
@@ -1680,6 +1783,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks",
+  "serie": "esciencetageinheidelberg",
   "nr": 104
  },
  {
@@ -1697,6 +1801,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Digitale semantische Segel setzen: Praxisnahe Einblicke in die Vereinheitlichung und Vernetzung konservatorischer und maritim-archäologischer Datenbanken",
+  "serie": "caadeworkshop",
   "nr": 105
  },
  {
@@ -1714,6 +1819,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Distributed Research Data Knowledge Graphs - Challenges of federated queries using the Wikiverse and OpenStreetMap within the NFDI Knowledge Graph Ecosystem’",
+  "serie": "ndconferenceonresearchdatainfrastructurecordi",
   "nr": 106
  },
  {
@@ -1731,6 +1837,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Ensuring Reproducibility and Sustainability in Archaeological Research Software: A FAIR4RS Approach by the Research Squirrels",
+  "serie": "caa",
   "nr": 107
  },
  {
@@ -1748,6 +1855,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Expressing Uncertainty in Cultural Heritage Knowledge Hubs Applications in Wikibase instances from the German humanities NFDI consortia",
+  "serie": "chnt",
   "nr": 108
  },
  {
@@ -1765,6 +1873,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRes Kulturerbe mit dem Smartphone und SfM? Wie man das durch Smartphone Apps, Open Source Tools und semantische Annotation im Wikiversum und OSM erreichen kann",
+  "serie": "oldenburgerdtage",
   "nr": 109
  },
  {
@@ -1782,6 +1891,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRifying Interdisciplinary Heterogeneous Information Networks in the Cultural Heritage Domain",
+  "serie": "chnt",
   "nr": 110
  },
  {
@@ -1799,6 +1909,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
+  "serie": "caa",
   "nr": 111
  },
  {
@@ -1816,6 +1927,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How do we integrate community data from Wikidata, FactGrid and the fuzzy-sl Wikibase into a cultural heritage knowledge graph? First examples using SPARQL Unicorns, CIDOC CRM and Linked Open Data",
+  "serie": "caa",
   "nr": 112
  },
  {
@@ -1833,6 +1945,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How Squirrels can help to feed Wikidata and the Wikibase Ecosystem. Examples from the Wikiprojects “Ogham Stones”, “Holy Wells“, “Linked Reindeers in Alta”, “Linked Open Samian Ware”, and the “fuzzy-sl” Wikibase",
+  "serie": "caa",
   "nr": 113
  },
  {
@@ -1850,6 +1963,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to create a semantically interlinked Cultural Heritage Knowledge Graph from heterogeneous distributed repositories? Examples from Ogham Artefacts, Holy Wells and Cultural Heritage covered with Campanian Ignimbrite tephra",
+  "serie": "chnt",
   "nr": 114
  },
  {
@@ -1868,6 +1982,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to FAIRify Citizen Science? Using the Wikibase Ecosystem for Volunteered Cultural Heritage Information Systems",
+  "serie": "mediawikiusersanddevelopersconferencefall",
   "nr": 115
  },
  {
@@ -1885,6 +2000,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to improve the visibility and added value of RSE(s) in NFDI",
+  "serie": "derse",
   "nr": 116
  },
  {
@@ -1902,6 +2018,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Human-machine interactions, annotations and alignments in Cultural Heritage terminologies – Examples from the realm of conservation science",
+  "serie": "conferenceonculturalheritageandnewtechnologies",
   "nr": 117
  },
  {
@@ -1917,6 +2034,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Inschriften und der \"Knowledge Graph … wie CIDOC-CRM als Referenzmodell fungiert …",
+  "serie": "workshopobjekttextbild",
   "nr": 118
  },
  {
@@ -1935,6 +2053,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Inschriften und der \"Knowledge Graph … wie CIDOC-CRM als Referenzmodell fungiert …",
+  "serie": "objecttextbild",
   "nr": 119
  },
  {
@@ -1952,6 +2071,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Keeping it REAL: Sustainability Challenges for Research Software in Computational Archaeology [Poster]",
+  "serie": "derse",
   "nr": 120
  },
  {
@@ -1967,6 +2087,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "KG Workshop SAMIAN WARE & OGHAM STONES; Workshop “Was kann ein Knowledge Graph?”",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 121
  },
  {
@@ -1984,6 +2105,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Inscriptions: Modelling Cultural Heritage with CIDOC-CRM Crosswalking TEI/EpiDoc and Wikidata into Interoperable FAIR Knowledge Graphs",
+  "serie": "chnt",
   "nr": 122
  },
  {
@@ -2001,6 +2123,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Low-Cost 3D-Digitalisierung mit SfM in Smartphone Apps. 3D-Modelle zum Mitnehmen und Open Data Publikation mit dem Wikiversum und OSM",
+  "serie": "oldenburgerdtage",
   "nr": 123
  },
  {
@@ -2016,6 +2139,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Managing Complexity: A Digital Management System for Experimental Archaeology",
+  "serie": "annualmeetingoftheexar",
   "titel_korrigiert": "Managing complexity: a digital management system for experimental archeology",
   "nr": 124
  },
@@ -2034,6 +2158,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "My Jupyter Python Minion! Jupyter Notebooks to SPARQL query Wikidata and Solid Pods",
+  "serie": "caa",
   "nr": 125
  },
  {
@@ -2051,6 +2176,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Networking the Empire: Open and FAIR Approaches to Roman Samian Ware Trade Analysis",
+  "serie": "archeofoss",
   "nr": 126
  },
  {
@@ -2068,6 +2194,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Poseidon2LOD (Poster)",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 127
  },
  {
@@ -2085,6 +2212,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RDM within Computational Archaeology: The Role of RDM in Archaeological RSE for Data FAIRification while creating FAIR4RS Code",
+  "serie": "ndconferenceonresearchdatainfrastructurecordi",
   "nr": 128
  },
  {
@@ -2102,6 +2230,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering in der NFDI - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code",
+  "serie": "caadeworkshop",
   "nr": 129
  },
  {
@@ -2119,6 +2248,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering in Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code (Votrag)",
+  "serie": "dihmalabworkshop",
   "nr": 130
  },
  {
@@ -2136,6 +2266,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering in the NFDI (INFRA-WG-RSE) [Poster]",
+  "serie": "derse",
   "nr": 131
  },
  {
@@ -2153,6 +2284,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Squirrel Engineering Community-driven grassroots Research FAIRification Tools (RFAIRT) coded from Humanities and Geosciences [Poster]",
+  "serie": "derse",
   "nr": 132
  },
  {
@@ -2170,6 +2302,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Squirrel Engineers: How an independent RSE-driven network may help the NFDI",
+  "serie": "derse",
   "nr": 133
  },
  {
@@ -2187,6 +2320,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RSE4Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code’",
+  "serie": "ndconferenceonresearchdatainfrastructurecordi",
   "nr": 134
  },
  {
@@ -2204,6 +2338,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Saints, Ancestors and Ashes: Open Semantic Networks from Holy Wells and Ogham Inscriptions to the Campanian Ignimbrite",
+  "serie": "archeofoss",
   "nr": 135
  },
  {
@@ -2221,6 +2356,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Taming the Space: Semantic Modelling using Linked Open Data of Fuzzy Wobbling Geospatial Data from the Archaeological and Geosciences domains",
+  "serie": "caa",
   "nr": 136
  },
  {
@@ -2238,6 +2374,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "The Minimal Meta Data Set for Archaeological Fieldwork within the N40 Objects Ontology",
+  "serie": "caa",
   "nr": 137
  },
  {
@@ -2255,6 +2392,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Vom Ogham-Stein zum FAIR/LO(U)D Digital Object: Wie Gigha Brewing und der federated Knowledge Graph historische Artefakte lebendig machen",
+  "serie": "caadeworkshop",
   "nr": 138
  },
  {
@@ -2272,6 +2410,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub (Votrag)",
+  "serie": "dihmalabworkshop",
   "titel_korrigiert": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub",
   "nr": 139
  },
@@ -2290,6 +2429,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Windows on Data: Federating Research Data with FAIR Digital Objects and Linked Open Data",
+  "serie": "ndconferenceonresearchdatainfrastructurecordi",
   "nr": 140
  },
  {
@@ -2307,6 +2447,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "3D and Research Data Management (RDM): Examples for semantic 3D annotation/modelling in the data qualification process in the NFDI consortia NFDI4Objects (N4O) and NFDI4Culture (N4C)",
+  "serie": "oldenburgerdtage",
   "nr": 141
  },
  {
@@ -2324,6 +2465,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Derivation of thesauri in archaeological conservation through synergistic collaboration between domain experts and the use of semantic and NLP technologies with a FAIR and open publication",
+  "serie": "culturalheritageandnewtechnologieschnt",
   "nr": 142
  },
  {
@@ -2339,6 +2481,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Arbeitsbereichen Collecting und Protecting",
+  "serie": "verbandstagungdesnwvaev",
   "nr": 143
  },
  {
@@ -2356,6 +2499,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Interdisciplinary Knowledge Graphs: Semantic Modelling using Linked Open Data, Wikibase and the Wikiverse",
+  "serie": "culturalheritageandnewtechnologieschnt",
   "nr": 144
  },
  {
@@ -2373,6 +2517,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Interdisziplinäre Knowledge Graphen? Wieso man eine gemeinsame Object-Ontologie und ein Minimal-Metadatenset benötigt, um FDM in einem Knowledge Graphen zum Leben zu erwecken",
+  "serie": "arbeitsgemeinschaftcomputeranwendungenundquantitativemethodeninderarchologie",
   "nr": 145
  },
  {
@@ -2390,6 +2535,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering in NFDI4Objects: Community building, implementation of FAIRification Tools and scripting in Computational Archaeology",
+  "serie": "derse",
   "nr": 146
  },
  {
@@ -2407,6 +2553,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering within the NFDI (INFRA-WG-RSE)",
+  "serie": "stbasenfdiuserconferenceucb",
   "nr": 147
  },
  {
@@ -2424,6 +2571,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Schwund in römischer Keramik - Beispiele einer 3D-Dokumentation, räumliche Vergleiche, semantische Modellierung und regelbasierte Wissensgenierierung",
+  "serie": "arbeitsgemeinschaftcomputeranwendungenundquantitativemethodeninderarchologie",
   "nr": 148
  },
  {
@@ -2441,6 +2589,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Taming Time: Using Correspondence Analysis to handle relative chronologies as graphs",
+  "serie": "eaa",
   "nr": 149
  },
  {
@@ -2458,6 +2607,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wikibase instances in the Cultural Heritage Domain: Examples from the German humanities NFDI consortia",
+  "serie": "culturalheritageandnewtechnologieschnt",
   "nr": 150
  },
  {
@@ -2476,6 +2626,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dating Dated Sites - Using Correspondence Analysis to handle Chronologies as Graphs",
+  "serie": "graphnrgraphsandnetworksinthefourthdimensiontimeandtemporalityascategoriesofconnectedness",
   "nr": 151
  },
  {
@@ -2493,6 +2644,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIRifizierung mit Citizen Science? Herausforderungen bei der Integration von archäologischen Daten in das Wikiversum und Open Street Map",
+  "serie": "caadeworkshop",
   "nr": 152
  },
  {
@@ -2511,6 +2663,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Fuzzy & Wobbling - How to tame space and time?",
+  "serie": "dn",
   "nr": 153
  },
  {
@@ -2529,6 +2682,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Mehrsprachiger Maritimer Meta-Thesaurus",
+  "serie": "deutschermuseumsbundfgdokumentationherbsttagung",
   "nr": 154
  },
  {
@@ -2546,6 +2700,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare",
+  "serie": "herderinstitut",
   "nr": 155
  },
  {
@@ -2564,6 +2719,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects Community Cluster Research Software Engineering (RSE)",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 156
  },
  {
@@ -2582,6 +2738,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects Community Cluster Semantic Modelling & Linked Open Data | TWGs: Meta-Index - Wikiversum - Wikibase - Maritimer Thesaurus",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 157
  },
  {
@@ -2600,6 +2757,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare",
+  "serie": "deutschermuseumsbundfgdokumentationherbsttagung",
   "nr": 158
  },
  {
@@ -2617,6 +2775,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Object-related Research Data Workflows within NFDI4Objects and beyond",
+  "serie": "cordi",
   "nr": 159
  },
  {
@@ -2635,6 +2794,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Semantic Modelling using LOD techniques of Uncertainty, Vagueness and Ambiguities in the Archaeological Domain",
+  "serie": "clarenetworkshop",
   "nr": 160
  },
  {
@@ -2653,6 +2813,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Sharing (Linked) Open Data with domain-specific data-driven community hubs on the example of the German National Research Data Infrastructure (NFDI) consortium NFDI4Objects and the data hub archaeology.link",
+  "serie": "archefoss",
   "nr": 161
  },
  {
@@ -2671,6 +2832,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Task Area 2: Collecting",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 162
  },
  {
@@ -2688,6 +2850,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
+  "serie": "oldenburgerdtage",
   "titel_korrigiert": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "nr": 163
  },
@@ -2706,6 +2869,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Challenges & Opportunities from real world archaeological datasets in the community-driven LOD ecosystem",
+  "serie": "computerapplicationsandquantitativemethodsinarchaeologycaa",
   "nr": 164
  },
  {
@@ -2723,6 +2887,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Challenges in research community building: integrating Terra Sigillata (Samian) Research into the Wikidata community",
+  "serie": "archeofossxviopensoftware",
   "nr": 165
  },
  {
@@ -2740,6 +2905,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Handling of vagueness and uncertainty in LOD: Dealing with numismatic and ceramological real world data.",
+  "serie": "graphsandnetworksinthehumanitiesgraphum",
   "nr": 166
  },
  {
@@ -2757,6 +2923,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Time: Reproducible LOD-driven workflows and research tools for validating Roman Limes and Hadrian's Wall relative time intervals based on Samian (Terra Sigillata)",
+  "serie": "computerapplicationsandquantitativemethodsinarchaeologycaa",
   "nr": 167
  },
  {
@@ -2774,6 +2941,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NAVIS.one - A Maritime Thesaurus based on NAVIS I-III",
+  "serie": "workshoponamaritimemetathesaurus",
   "nr": 168
  },
  {
@@ -2791,6 +2959,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": false,
   "bib_titel": "",
+  "serie": "jointchaptermeetingcaadenlflcolognejcm",
   "nr": 169
  },
  {
@@ -2808,6 +2977,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Problem stories concerning thesaurus building and using controlled vocabularies. Examples from the RGZM Department of Scientific IT",
+  "serie": "problemstoriesworkshoponcontrolledvocabularies",
   "nr": 170
  },
  {
@@ -2826,6 +2996,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Typologie-Handling zur Dokumentation mit Hilfe künstlicher Intelligenz",
+  "serie": "virtuellesberlinerherbsttreffenzurmuseumsdokumentation",
   "nr": 171
  },
  {
@@ -2843,6 +3014,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "What does the Community think?",
+  "serie": "workshoponamaritimemetathesaurus",
   "nr": 172
  },
  {
@@ -2860,6 +3032,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dating mechanisms: possibilities and limitations of dealing with time intervals of the Roman Limes.: Vagueness in the case of terra sigillata (samian) chronology",
+  "serie": "caa",
   "nr": 173
  },
  {
@@ -2877,6 +3050,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Hic sunt dracones: How to make modern data dragons LOUD and FAIR",
+  "serie": "caa",
   "nr": 174
  },
  {
@@ -2894,6 +3068,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to review research software in archaeology?",
+  "serie": "cyprusuniversityoftechnology",
   "nr": 175
  },
  {
@@ -2911,6 +3086,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Pipes @ Linked Pasts 7 - Introduction: Part 1",
+  "serie": "linkedpasts",
   "nr": 176
  },
  {
@@ -2928,6 +3104,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "re3dragon: A REsearch REgistry REsource for Data Dragons",
+  "serie": "archeofossxvopensoftware",
   "titel_korrigiert": "re3dragon – A Research Registry Resource API for Data Dragons",
   "nr": 177
  },
@@ -2946,6 +3123,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "re3dragon - REsearch REsource REgistry for DataDragons",
+  "serie": "caa",
   "nr": 178
  },
  {
@@ -2964,6 +3142,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RGZM Meta-Index and community-driven vocabularies in the LOD Cloud: Examples from the Department of Scientific IT",
+  "serie": "onlineworkshoponcontrolledvocabularies",
   "nr": 179
  },
  {
@@ -2982,6 +3161,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "#LinkedPipes - Linked Data Tools and Workflows",
+  "serie": "linkedpastsclusteraligninglinkedgeodataandtools",
   "nr": 180
  },
  {
@@ -2999,6 +3179,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Samian Ware",
+  "serie": "jointchaptermeetingofcomputerapplicationsandquantitativemethodsinarchaeologybythecaachapterscaanlflandcaadejcm",
   "nr": 181
  },
  {
@@ -3017,6 +3198,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A Dating Machine for Attributing a Fragmented Collection of Sherds to a Chronological Horizon: An Interoperable, SPARQL-Queryable Classification Tool for Roman Arretine Terra Sigillata",
+  "serie": "archeofoss",
   "nr": 182
  },
  {
@@ -3034,6 +3216,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "An open-source management system for experiments in traceology",
+  "serie": "conferenceoftheassociationofarchaeologicalwearresidueanalysts",
   "nr": 183
  },
  {
@@ -3052,6 +3235,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dater la conquête romaine de la Germanie avec la terre sigillée? Méthodies numériques pour classer chronologiquement les « services » I-II de la terre sigillée arétine",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "nr": 184
  },
  {
@@ -3067,6 +3251,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "QGIS-Plugin: QSKOS Annotation von Features mit kontrollierten Vokabularen",
+  "serie": "digitaleprimrdokumentation",
   "nr": 185
  },
  {
@@ -3084,6 +3269,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem",
+  "serie": "dhdnichtnurtext",
   "nr": 186
  },
  {
@@ -3101,6 +3287,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Human–Machine Interactions, Annotations and Alignments in Cultural Heritage Terminologies",
+  "serie": "conferenceonculturalheritageandnewtechnologies",
   "nr": 187
  },
  {
@@ -3118,6 +3305,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Managing Complexity: A Digital Management System for Experimental Archaeology",
+  "serie": "thinternationalcongressofexperimentalarchaeologyconexp",
   "nr": 188
  },
  {
@@ -3133,6 +3321,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Managing complexity: a digital management system for experimental archeology",
+  "serie": "nfdiobjectscommunitymeeting",
   "titel_korrigiert": "Managing Complexity: A Digital Management System for Experimental Archaeology",
   "nr": 189
  },
@@ -3151,6 +3340,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": false,
   "bib_titel": "",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "titel_korrigiert": "Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques.",
   "nr": 190
  },
@@ -3169,6 +3359,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Communities of Practice: Research Software Engineering within NFDI4Objects and the NFDI e.V. section Common Infrastructures applying FAIRification and RDM solutions",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 191
  },
  {
@@ -3186,6 +3377,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FOSS N4O Management Hub: Using RSE skills and Open Source Software to propose a heterogenious Management Hub in NFDI4Objects",
+  "serie": "derse",
   "nr": 192
  },
  {
@@ -3203,6 +3395,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Let us build a human network on Semantic Modelling and Linked Open Data for object-related FAIRification",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 193
  },
  {
@@ -3220,6 +3413,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Little Minions in Archaeology - An open space for RSE software and small scripts in digital archaeology",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 194
  },
  {
@@ -3237,6 +3431,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Moules et moulages: Acquisition de connaissances basées sur des règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillées et leurs moulages/surmoulages.",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "titel_korrigiert": "Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages",
   "nr": 195
  },
@@ -3255,6 +3450,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects and the Base4NFDI Services: An Overview",
+  "serie": "stbasenfdiuserconferenceucb",
   "nr": 196
  },
  {
@@ -3272,6 +3468,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "NFDI4Objects Objects Ontology & Minimal Metadata Set",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 197
  },
  {
@@ -3289,6 +3486,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Software Engineering within the NFDI (INFRA-WG-RSE)",
+  "serie": "derse",
   "nr": 198
  },
  {
@@ -3306,6 +3504,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Task Area 2: FDM-Services im Sammlungskontext",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 199
  },
  {
@@ -3321,6 +3520,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workflow Tool for Archaeological Experiments and Analytics",
+  "serie": "ndnfdiobjectscommunitymeeting",
   "nr": 200
  },
  {
@@ -3338,6 +3538,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FDM zum materiellen Erbe von rund drei Millionen Jahren Menschheits- und Umweltgeschichte",
+  "serie": "forge",
   "nr": 201
  },
  {
@@ -3355,6 +3556,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Les terres sigillées dans la base de données « Samian Research » comme données ouvertes liées (Linked Open Data) enrichies par la science collaborative en utilisant Wikidata",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "nr": 202
  },
  {
@@ -3373,6 +3575,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Task Area 2 Datenkuratierung im Sammlungskontext",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 203
  },
  {
@@ -3390,6 +3593,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "TRAIL3.3: Workflow Tool for Archaeological Experiments and Analytics",
+  "serie": "nfdiobjectscommunitymeetingandgeneralassembly",
   "nr": 204
  },
  {
@@ -3407,6 +3611,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Méthodes numériques pour comparer les poinçons sur céramiques sigillées",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "nr": 205
  },
  {
@@ -3424,6 +3629,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to link the ceramics past? Use Linked Open Pots!",
+  "serie": "linkedpasts",
   "nr": 206
  },
  {
@@ -3442,6 +3648,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Le ressource informatisée Samian Research à Mayence. Une visualiseur et éditeur numérique sur Internet pour une ontologie des typologies de terre sigillée.",
+  "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
   "nr": 207
  },
  {
@@ -3459,6 +3666,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Little Minions in Archaeology An open space for RSE software and small scripts in digital archaeology",
+  "serie": "sorseinternationalseriesofresearchsoftwareeventssorse",
   "nr": 208
  },
  {
@@ -3476,6 +3684,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Samian Ware",
+  "serie": "linkedpasts",
   "nr": 209
  },
  {
@@ -3491,6 +3700,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Derivation of thesauri in archaeological conservation. Synergistic collaboration between domain experts and the use of semantic and NLP technologies with a FAIR and open publication",
+  "serie": "",
   "nr": 210
  },
  {
@@ -3506,6 +3716,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "AG CAA Deutschland 2025",
+  "serie": "agcaadeutschland",
   "nr": 211
  },
  {
@@ -3521,6 +3732,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK",
+  "serie": "ukirelanddigitalhumanitiesassociationannualevent",
   "nr": 212
  },
  {
@@ -3536,6 +3748,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Hic sunt dracones! Semantics and archaeological Linked Open Data within the FAIRification process and Research Data Lifecycle along the Object Biography [Session]",
+  "serie": "caa",
   "nr": 213
  },
  {
@@ -3551,6 +3764,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to improve the visibility and added value of RSE(s) in NFDI",
+  "serie": "derse",
   "nr": 214
  },
  {
@@ -3566,6 +3780,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "MediaWiki Users and Developers Conference Fall 2025",
+  "serie": "mediawikiusersanddevelopersconferencefall",
   "nr": 215
  },
  {
@@ -3581,6 +3796,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Our Little Minions pt. VI: small tools with major impact [Session]",
+  "serie": "caa",
   "nr": 216
  },
  {
@@ -3596,6 +3812,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Research Data Management in an agile, semantically interlinked, data-driven and AI-biased world of Knowledge Hubs — A re-return for FAIR reuse of archive data? [session]",
+  "serie": "chnt",
   "nr": 217
  },
  {
@@ -3611,6 +3828,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Was kann ein Knowledge Graph? Datenvalidierung,-anreicherung, -import und -analyse, Anwendung",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 218
  },
  {
@@ -3626,6 +3844,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub",
+  "serie": "dihmalabworkshop",
   "titel_korrigiert": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub (Votrag)",
   "nr": 219
  },
@@ -3642,6 +3861,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Wikidata/CIDOC property mapping: discovery and planning",
+  "serie": "linkedpastssymposium",
   "nr": 220
  },
  {
@@ -3657,6 +3877,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Geodata in Linked Open Data and Wikidata in Practice",
+  "serie": "opensciencefestival",
   "nr": 221
  },
  {
@@ -3672,6 +3893,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Session 514: Applying Archaeological Research Software Engineering as Little Minions: Statistical & Computational Approaches to Daily Archaeological Tasks",
+  "serie": "eaa",
   "nr": 222
  },
  {
@@ -3687,6 +3909,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Session 797: Best Practices on Archaeological 3D Data Management: Methods and Approaches to Capture, Generate, and Disseminate 3D Information in Archaeology",
+  "serie": "eaa",
   "nr": 223
  },
  {
@@ -3702,6 +3925,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Session: Research Data Management in Cultural Heritage goes Digital – New Technologies along the object biography",
+  "serie": "culturalheritageandnewtechnologieschnt",
   "nr": 224
  },
  {
@@ -3717,6 +3941,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Sitzung des CC Research Software Engineering",
+  "serie": "nfdiobjectscommunitycluster",
   "nr": 225
  },
  {
@@ -3732,6 +3957,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Sitzung des CC Semantic Modelling and LOD",
+  "serie": "nfdiobjectscommunitycluster",
   "nr": 226
  },
  {
@@ -3747,6 +3973,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "WG Research Software Engineering",
+  "serie": "sektioncommoninfrastructureinfraimnfdiev",
   "nr": 227
  },
  {
@@ -3762,6 +3989,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workshop III: Linked Open Data am Beispiel von RDF-Daten, Wikidata und Wikibase",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 228
  },
  {
@@ -3777,6 +4005,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workshop VI: Harmonisierung und Integration von Konsortialdiensten durch Verknüpfung dezentraler Systeme in NFDI4Objects",
+  "serie": "nfdiobjectscommunitymeeting",
   "nr": 229
  },
  {
@@ -3792,6 +4021,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Einführung in RTI-Dokumentation: Einführung in RTI-Dokumentation für Studenten der JGU im Rahmen einer Lehrveranstaltung zur Kleinfunddokumentation",
+  "serie": "wise",
   "nr": 230
  },
  {
@@ -3807,6 +4037,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "GrapHNR 2023: Graphs and Networks in the fourth dimension – time and temporality as categories of connectedness",
+  "serie": "graphnr",
   "nr": 231
  },
  {
@@ -3822,6 +4053,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workshop: Linked Open Data: Research Tools and Wikidata",
+  "serie": "graphnrjointconferencegraphsandnetworksinthefourthdimensiontimeandtemporalityascategoriesofconnectedness",
   "nr": 232
  },
  {
@@ -3837,6 +4069,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Hic sunt dracones - Real-world data-driven knowledge modelling resulting in Semantics and FAIR-LOD based tools and workflows",
+  "serie": "universityof",
   "nr": 233
  },
  {
@@ -3852,6 +4085,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "How to navigate the coding archaeology world: An introduction to scientific co-creation using Git and Github",
+  "serie": "universityof",
   "nr": 234
  },
  {
@@ -3867,6 +4101,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Little Minions: Our little minions IV: small tools with major impact",
+  "serie": "caain",
   "nr": 235
  },
  {
@@ -3882,6 +4117,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Problem Stories on Maritime Thesauri",
+  "serie": "",
   "nr": 236
  },
  {
@@ -3897,6 +4133,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workflows and experiences on collaborative working and community building using digital tools",
+  "serie": "universityof",
   "nr": 237
  },
  {
@@ -3912,6 +4149,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Workshop on a Maritime Meta-Thesaurus",
+  "serie": "",
   "nr": 238
  },
  {
@@ -3927,6 +4165,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "CAA 2021 - Digital Crossroads: Our little minions, part 3: small tools with major impact (S13 Session)",
+  "serie": "cyprusuniversityoftechnology",
   "nr": 239
  },
  {
@@ -3942,6 +4181,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "CAA 2021 - Digital Dragons: Hic sunt dracones – Improving knowledge exchange in the Semantic Web with Linked Open and FAIR data (S2 Session)",
+  "serie": "cyprusuniversityoftechnology",
   "nr": 240
  },
  {
@@ -3957,6 +4197,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Kleinfund-Dokumentation mit der Hilfe von Semantik",
+  "serie": "",
   "nr": 241
  },
  {
@@ -3974,6 +4215,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dater le conquête romaine de la Germanie par la sigillée, dater la sigillée par la conquête : chronologie reproductible et interrogeable des services I-II arétins",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "nr": 242
  },
  {
@@ -3991,6 +4233,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Networking the Empire - Open and FAIR Approaches to Roman Terra Sigillata (Samian Ware) Trade Analysis",
+  "serie": "archeologiaetcalcolatoripeerreviewedacce",
   "nr": 243
  },
  {
@@ -4008,6 +4251,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "FAIR4RS in Action: Lightweight Tooling for Computational Archaeology",
+  "serie": "electroniccommunicationsoftheeasst",
   "nr": 244
  },
  {
@@ -4025,6 +4269,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A Workflow Tool for Archaeological Experiments and Analytics",
+  "serie": "exarcjournal",
   "nr": 245
  },
  {
@@ -4042,6 +4287,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Das Research Squirrel Engineers Network: FAIRification Tools und LOD-Projekte aus der Archäoinformatik und den Geowissenschaften",
+  "serie": "archologischeinformationen",
   "nr": 246
  },
  {
@@ -4059,6 +4305,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dating Dated Sites: Using Correspondence Analysis to handle Chronologies as Graphs",
+  "serie": "journalofhistoricalnetworkresearch",
   "nr": 247
  },
  {
@@ -4074,6 +4321,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Digitale Hilfestellung für die Durchführung archäologischer Experimente",
+  "serie": "dppeljournalaccess",
   "nr": 248
  },
  {
@@ -4091,6 +4339,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Task Areas Collecting und Protecting",
+  "serie": "archologischeinformationen",
   "nr": 249
  },
  {
@@ -4106,6 +4355,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "From Code to Community: FAIR4RS Practices in Computational Archaeology",
+  "serie": "electroniccommunicationsoftheeasstdersep",
   "nr": 250
  },
  {
@@ -4123,6 +4373,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Usable Data Dumps: Maximizing reusability of linked open data dumps for a multitude of research audiences",
+  "serie": "electroniccommunicationsoftheeasstdersep",
   "nr": 251
  },
  {
@@ -4140,6 +4391,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Marketing différentiel de la ceramique sigillee decoree?: Analyses de diffusion basées sur la modélisation sémantique des correspondances géométriques entre motifs ou des attributions stylistiques",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "titel_korrigiert": "Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques.",
   "nr": 252
  },
@@ -4158,6 +4410,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dating Dated Sites: Using Correspondence Analysis to handle Chronologies as Graphs",
+  "serie": "squirrelpapers",
   "nr": 253
  },
  {
@@ -4175,6 +4428,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A Research Registry Resource API for Data Dragons",
+  "serie": "groma",
   "nr": 254
  },
  {
@@ -4193,6 +4447,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Dealing with doubts: site georeferencing in archaeology and in the geosciences",
+  "serie": "archeologiaetcalcolatori",
   "nr": 255
  },
  {
@@ -4210,6 +4465,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "titel_korrigiert": "Moules et moulages: Acquisition de connaissances basées sur des règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillées et leurs moulages/surmoulages.",
   "nr": 256
  },
@@ -4229,6 +4485,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Sharing Linked Open Data with domain-specific data-driven community hubs – archaeology.link in NFDI4Objects",
+  "serie": "archeologiaetcalcolatori",
   "nr": 257
  },
  {
@@ -4247,6 +4504,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "A Semi-Automatic Semantic-Model-Based Comparison Workflow for Archaeological Features on Roman Ceramics",
+  "serie": "isprsinternationaljournalofgeoinformatio",
   "nr": 258
  },
  {
@@ -4265,6 +4523,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Challenges in research community building: integrating terra sigillata (Samian) research into the Wikidata community",
+  "serie": "archeologiaetcalcolatori",
   "nr": 259
  },
  {
@@ -4282,6 +4541,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Les terres sigillées dans la base de données « Samian Research » comme données ouvertes liées (Linked Open Data) enrichies par la science collaborative en utilisant Wikidata",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "nr": 260
  },
  {
@@ -4300,6 +4560,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Linked Open Ogham. How to publish and interlink various Ogham Data?",
+  "serie": "archeologiaetcalcolatori",
   "nr": 261
  },
  {
@@ -4317,6 +4578,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Comparer les poinçons sur céramiques avec des méthodes d’intelligence artificielle et sémantique: Actes du Congrès de Clermont-Ferrand",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "nr": 262
  },
  {
@@ -4334,6 +4596,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata",
+  "serie": "mdpidigital",
   "nr": 263
  },
  {
@@ -4351,6 +4614,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Preprint of Software Review for the Software PointSamplingTool",
+  "serie": "archologischeinformationenhttps",
   "nr": 264
  },
  {
@@ -4366,6 +4630,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Collecting - Normdaten in Sammlungen und der digitalen Provenienzforschung",
+  "serie": "blickpunktarchologie",
   "nr": 265
  },
  {
@@ -4383,6 +4648,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Diskussionsbeitrag: Handreichung zur Rezension von Forschungssoftware in der Archäologie und den Altertumswissenschaften",
+  "serie": "archologischeinformationen",
   "nr": 266
  },
  {
@@ -4400,6 +4666,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Quo vadis archäologische Datenbanken und Linked Open Data?",
+  "serie": "germania",
   "nr": 267
  },
  {
@@ -4417,6 +4684,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Recommendations for the review of archaeological research software",
+  "serie": "archologischeinformationen",
   "nr": 268
  },
  {
@@ -4434,6 +4702,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "Une visualiseur et éditeur numérique sur Internet pour une ontologie des typologies de terre sigillée: Actes du Congrès d'Auch",
+  "serie": "actesdescongrsdelasocitfranaisedtudedela",
   "nr": 269
  }
 ]
