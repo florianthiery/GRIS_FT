@@ -1,13 +1,49 @@
 # Sammlung NEUER Einträge für 2026, die noch NICHT in GRIS sind.
 # Formlos erfassen – ich bereite sie später pro Ressourcentyp als HTML-Kacheln auf.
-# Bitte pro Eintrag mindestens: typ, autoren, titel, jahr + (Venue/Ort/Datum bzw. DOI/URL).
 # Ressourcentypen (GRIS): Daten/Software | Gutachten | Lehre | Organisation/Durchführung | Publikation | Sonstiges | Vortrag
-eintraege: []
-#  - id: beispiel2026-xyz
-#    typ: Daten/Software
-#    autoren: [Florian Thiery, ...]
-#    titel: "..."
-#    jahr: 2026
-#    doi: 10.5281/zenodo.xxxxxxx
-#    url: https://...
-#    notiz: ""
+# Mit "?" markierte Werte sind Annahmen und müssen bestätigt werden (siehe data/repo_meta.json nach Lauf von py/fetch_repo_meta.py).
+eintraege:
+
+  - id: alpaca2026-alligator-engine
+    typ: Daten/Software
+    titel: "Alligator Engine"            # ? Anzeigename laut README prüfen
+    autoren: [Florian Thiery, Allard Mees]   # ? bitte bestätigen / ergänzen
+    jahr: 2026
+    url: https://github.com/alpaca-fair-framework/alligator-engine
+    doi: ""                              # ? Zenodo-DOI/Version eintragen, falls vorhanden
+    version: ""
+    lizenz: ""
+    gehoert_zu: Alpaca FAIR Framework
+
+  - id: alpaca2026-alligator-ca
+    typ: Daten/Software
+    titel: "Alligator CA"                # ? ausgeschriebener Name (CA = ?)
+    autoren: [Florian Thiery, Allard Mees]   # ?
+    jahr: 2026
+    url: https://github.com/alpaca-fair-framework/alligator-ca
+    doi: ""
+    version: ""
+    lizenz: ""
+    gehoert_zu: Alpaca FAIR Framework
+
+  - id: alpaca2026-amt-runner
+    typ: Daten/Software
+    titel: "AMT Runner"                  # ?
+    autoren: [Florian Thiery, Allard Mees]   # ?
+    jahr: 2026
+    url: https://github.com/alpaca-fair-framework/amt-runner
+    doi: ""
+    version: ""
+    lizenz: ""
+    gehoert_zu: Alpaca FAIR Framework
+
+  - id: alpaca2026-amt-engine
+    typ: Daten/Software
+    titel: "AMT Engine"                  # ?
+    autoren: [Florian Thiery, Allard Mees]   # ?
+    jahr: 2026
+    url: https://github.com/alpaca-fair-framework/amt-engine
+    doi: ""
+    version: ""
+    lizenz: ""
+    gehoert_zu: Alpaca FAIR Framework
