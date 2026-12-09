@@ -87,7 +87,7 @@ $("cmds").innerHTML = CMDS.map(([l, c]) =>
 function fields(e){
   // Felder in der Reihenfolge der GRIS-Maske (Basisdaten, dann Tabs, dann rechte Spalte)
   const mk = MASKEN.masken[e.typ] || MASKEN.masken[e.kategorie] || MASKEN.masken["Daten/Software"];
-  const rows = [["Ressourcentyp", e.typ, ""]];
+  const rows = [["Ressourcentyp", e.typ, e.maske_unvollstaendig ? "Maske nur teilweise gesehen" : ""]];
   mk.felder.concat(mk.tabs, mk.rechts).forEach(k => {
     const def = MASKEN.felder[k];
     rows.push([def.label + (def.pflicht ? " *" : ""), e.gris[k], def.tab ? "Tab: " + def.tab : ""]);

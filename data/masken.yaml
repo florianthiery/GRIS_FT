@@ -1,72 +1,412 @@
-# GRIS-Masken pro Ressourcentyp (aus Screenshots vom 2026-12-09), Felder in Maskenreihenfolge.
-# pflicht: true = mit * markiert. quelle: screenshot | vermutet
-# Tabs laut Maske: Basisdaten | Abstracts | "DOI, URN, URL, ISBN…" | Zitationsvorschau
-# Noch NICHT gesehen: Inhalt der Tabs Abstracts, DOI/URN/URL/ISBN, Zitationsvorschau (Felder unten als "vermutet").
-
 feldkatalog:
-  autoren:             {label: "Autor*innen", hinweis: "Autocomplete verwenden; ggf. Neue(r) Autor*in"}
-  herausgeber:         {label: "Herausgeber", hinweis: "Autocomplete; Neue(r) Herausgeber*in"}
-  institute:           {label: "Herausgebende Institute", hinweis: "Neues Herausgebendes Institut"}
-  titel:               {label: "Titel", pflicht: true}
-  untertitel:          {label: "Untertitel"}
-  jahr:                {label: "Jahr", pflicht: true}
-  embargo:             {label: "Embargofrist für Volltext", hinweis: "tt.mm.jjjj"}
-  access:              {label: "Access-Typ", optionen: ["Open: Gold", "Open: Grün", "Open: Diamond", "Closed"], hinweis: "Optionen nach PDF-Export (gold/green/diamond/closed/type unclear) - Wortlaut im Dropdown prüfen"}
-  peer_review:         {label: "Peer review", kind: checkbox}
-  proceedings:         {label: "Proceedings", hinweis: 'Dropdown, z. B. "Nein, anderes Sammelwerk"'}
-  sammelwerk:          {label: "Sammelwerkstitel"}
-  sammelwerk_untertitel: {label: "Sammelwerksuntertitel"}
-  auflage:             {label: "Auflage"}
-  verlag:              {label: "Verlag", hinweis: "mit Verlagsort (Neuer Ort)"}
-  verlagsort:          {label: "Verlagsort"}
-  reihe:               {label: "Reihe", hinweis: 'z. B. "Squirrel Papers"'}
-  band:                {label: "Band-, Heftnummer", hinweis: 'z. B. "3,1"'}
-  seiten:              {label: "Seite(n)", hinweis: 'z. B. "4-13"'}
-  ausrichtung:         {label: "Ausrichtung", default: "wissenschaftlich"}
-  notiz:               {label: "Notizen"}
-  abstract:            {label: "Abstract", tab: "Abstracts", quelle: vermutet}
-  doi:                 {label: "DOI", tab: "DOI, URN, URL, ISBN…", quelle: vermutet}
-  url:                 {label: "URL", tab: "DOI, URN, URL, ISBN…", quelle: vermutet}
-  kategorien:          {label: "Kategorien", hinweis: "Baum rechts in der Maske (siehe kategorien_baum)"}
-
+  autoren:
+    label: Autor*innen
+    hinweis: Autocomplete verwenden; ggf. Neue(r) Autor*in
+  herausgeber:
+    label: Herausgeber
+    hinweis: Autocomplete; Neue(r) Herausgeber*in
+  institute:
+    label: Herausgebende Institute
+    hinweis: Neues Herausgebendes Institut
+  titel:
+    label: Titel
+    pflicht: true
+  untertitel:
+    label: Untertitel
+  jahr:
+    label: Jahr
+    pflicht: true
+  embargo:
+    label: Embargofrist für Volltext
+    hinweis: tt.mm.jjjj
+  access:
+    label: Access-Typ
+    optionen:
+    - 'Open: Gold'
+    - 'Open: Grün'
+    - 'Open: Diamant'
+    - Closed
+    hinweis: 'Im Dropdown gesehen: "Open: Grün", "Open: Diamant", "Closed" (Gold vermutet)'
+  peer_review:
+    label: Peer review
+    kind: checkbox
+  proceedings:
+    label: Proceedings
+    hinweis: Dropdown, z. B. "Nein, anderes Sammelwerk"
+  sammelwerk:
+    label: Sammelwerkstitel
+  sammelwerk_untertitel:
+    label: Sammelwerksuntertitel
+  auflage:
+    label: Auflage
+  verlag:
+    label: Verlag
+    hinweis: mit Verlagsort (Neuer Ort)
+  verlagsort:
+    label: Verlagsort
+  reihe:
+    label: Reihe
+    hinweis: z. B. "Squirrel Papers"
+  band:
+    label: Band-, Heftnummer
+    hinweis: z. B. "3,1"
+  seiten:
+    label: Seite(n)
+    hinweis: z. B. "4-13"
+  ausrichtung:
+    label: Ausrichtung
+    default: wissenschaftlich
+  notiz:
+    label: Notizen
+  erscheint:
+    label: erscheint (akzeptiert)
+    kind: checkbox
+  veranstaltungstyp:
+    label: Veranstaltungstyp
+    hinweis: 'Dropdown, gesehen: Vortragsreihe, Tagung'
+  startdatum:
+    label: (Start-)Datum
+    pflicht: true
+    hinweis: tt.mm.jjjj
+  enddatum:
+    label: Enddatum
+    hinweis: tt.mm.jjjj
+  eingeladen:
+    label: Eingeladen
+    kind: checkbox
+  keynote:
+    label: Keynote
+    kind: checkbox
+  international:
+    label: International
+    kind: checkbox
+  internationale_beteiligung:
+    label: Internationale Beteiligung
+    kind: checkbox
+  adressatenkreis:
+    label: Adressatenkreis
+    default: öffentlich
+  hauptveranstaltung:
+    label: Titel der Hauptveranstaltung (Konferenz o. ä.)
+    pflicht: true
+  art_beitrag:
+    label: Art des Beitrages
+    hinweis: 'Dropdown, gesehen: Vortrag'
+  veranstaltungsort:
+    label: Einrichtung/Veranstaltungsort (Institut, Hochschule, Hotel etc.)
+    hinweis: 'Neuer Veranstaltungsort: Einrichtung, Ort, Land (z. B. "Online / Internet / Land: Internet")'
+  anzahl:
+    label: Anzahl
+    hinweis: bei Veranstaltung, z. B. 1
+  besucher:
+    label: Zahl der Besucher*innen
+  zeitschrift:
+    label: Zeitschriftentitel
+  indiziert:
+    label: Indiziert
+    hinweis: 'Dropdown, gesehen: Kein Index'
+  jahrgang:
+    label: Jahrgang
+  hochschulschrift:
+    label: Hochschulschrift
+    hinweis: Button, nur bei Zeitschriftenaufsatz
+  abstract:
+    label: Abstract
+    tab: Abstracts
+    quelle: vermutet
+  doi:
+    label: DOI
+    tab: DOI, URN, URL, ISBN…
+    quelle: vermutet
+  url:
+    label: URL
+    tab: DOI, URN, URL, ISBN…
+    quelle: vermutet
+  kategorien:
+    label: Kategorien
+    hinweis: Baum rechts in der Maske (siehe kategorien_baum)
 masken:
-  "Daten/Software":          # Screenshot ArNO v0.1 (Ressourcentyp-Kategorie Daten/Software)
-    felder: [autoren, institute, titel, jahr, embargo, verlag, ausrichtung, notiz]
-    tabs: [abstract, doi, url]
-    rechts: [kategorien]
-  "Arbeits- und Diskussionspapier":   # Screenshot "Nomisma Uncertainty and AMT Vagueness Modelling Approaches"
-    felder: [autoren, herausgeber, institute, titel, untertitel, jahr, embargo, access, peer_review, proceedings, sammelwerk, sammelwerk_untertitel, auflage, verlag, verlagsort, reihe, band, seiten, ausrichtung, notiz]
-    tabs: [abstract, doi, url]
-    rechts: [kategorien]
-
-# Ressourcentyp-Baum rechts in der Maske (Gruppen; Untertypen erscheinen nach Aufklappen)
-ressourcentyp_gruppen: [Daten/Software, Gutachten, Lehre, Organisation / Durchführung, Publikation, Sonstiges, Vortrag]
-# Arbeits- und Diskussionspapier ist ein Untertyp von Publikation (im Screenshot als gewählter Typ hervorgehoben)
-
-# Kategorien-Baum (sichtbarer Ausschnitt; [x] = in den beiden Screenshots angehakt)
+  Daten/Software:
+    felder:
+    - autoren
+    - institute
+    - titel
+    - jahr
+    - embargo
+    - verlag
+    - ausrichtung
+    - notiz
+    tabs:
+    - abstract
+    - doi
+    - url
+    rechts:
+    - kategorien
+  Arbeits- und Diskussionspapier:
+    felder:
+    - autoren
+    - herausgeber
+    - institute
+    - titel
+    - untertitel
+    - jahr
+    - embargo
+    - access
+    - peer_review
+    - proceedings
+    - sammelwerk
+    - sammelwerk_untertitel
+    - auflage
+    - verlag
+    - verlagsort
+    - reihe
+    - band
+    - seiten
+    - ausrichtung
+    - notiz
+    tabs:
+    - abstract
+    - doi
+    - url
+    rechts:
+    - kategorien
+  Beitrag im Sammelwerk:
+    quelle: Screenshot "Wissen FAIR vernetzt" (DHd); sichtbar bis "erscheint (akzeptiert)", Rest analog Herausgeberschaft/Arbeitspapier (vermutet)
+    vollstaendig: false
+    felder:
+    - autoren
+    - herausgeber
+    - institute
+    - titel
+    - untertitel
+    - jahr
+    - erscheint
+    - embargo
+    - access
+    - peer_review
+    - proceedings
+    - sammelwerk
+    - sammelwerk_untertitel
+    - auflage
+    - verlag
+    - verlagsort
+    - reihe
+    - band
+    - seiten
+    - ausrichtung
+    - notiz
+    tabs: &id001
+    - abstract
+    - doi
+    - url
+    rechts:
+    - kategorien
+  Herausgeberschaft:
+    quelle: Screenshot "deRSE25 - Selected Contributions"
+    felder:
+    - autoren
+    - herausgeber
+    - institute
+    - titel
+    - untertitel
+    - jahr
+    - erscheint
+    - embargo
+    - access
+    - peer_review
+    - auflage
+    - verlag
+    - verlagsort
+    - reihe
+    - band
+    - seiten
+    - ausrichtung
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+  Beitrag nicht auf Konferenz:
+    quelle: Screenshot "LOD Objects in Action III"
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - veranstaltungstyp
+    - startdatum
+    - eingeladen
+    - international
+    - adressatenkreis
+    - hauptveranstaltung
+    - ausrichtung
+    - art_beitrag
+    - veranstaltungsort
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+  Konferenzbeitrag:
+    quelle: Screenshot "Annotation von Features mit kontrollierten Vokabularen" (QSKOS, VGFA)
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - peer_review
+    - startdatum
+    - eingeladen
+    - keynote
+    - international
+    - adressatenkreis
+    - hauptveranstaltung
+    - ausrichtung
+    - art_beitrag
+    - veranstaltungsort
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+  Posterpräsentation:
+    quelle: Screenshot "A Dating Machine ..." (ArcheoFOSS 2026)
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - peer_review
+    - veranstaltungstyp
+    - startdatum
+    - enddatum
+    - eingeladen
+    - international
+    - adressatenkreis
+    - hauptveranstaltung
+    - ausrichtung
+    - veranstaltungsort
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+  Veranstaltung:
+    quelle: Screenshot "AG CAA Deutschland 2025"
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - anzahl
+    - veranstaltungstyp
+    - startdatum
+    - enddatum
+    - internationale_beteiligung
+    - adressatenkreis
+    - hauptveranstaltung
+    - ausrichtung
+    - besucher
+    - veranstaltungsort
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+  Zeitschriftenaufsatz:
+    quelle: Screenshot "Dater le conquête romaine ..." (SFECAG 2026)
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - erscheint
+    - embargo
+    - access
+    - peer_review
+    - zeitschrift
+    - indiziert
+    - verlag
+    - verlagsort
+    - jahrgang
+    - band
+    - seiten
+    - ausrichtung
+    - hochschulschrift
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
+ressourcentyp_gruppen:
+- Daten/Software
+- Gutachten
+- Lehre
+- Organisation / Durchführung
+- Publikation
+- Sonstiges
+- Vortrag
 kategorien_baum:
   Forschung:
-    - Ohne Zuordnung zu FF oder DaFG
-    - FF 1 Menschwerdung
-    - FF 2 Zusammenleben
-    - FF 3 Wechselwirkungen
-    - DaFG 1 Explorative Forschung und Methodenentwicklung:
-        - Archäometrielabor
-        - IMPALA
-        - Methodenentwicklung Archäoinf.:
-            - Dating Mechanisms
-            - NFDI4Objects
-        - PyroSEr
-        - ARS3D
-        - Challenges
-        - Nutzungsspektrum keramischer Rohstoffe
-        - PCR Châteaubleau
-        - Resilienzfaktoren
-        - Semantische Modellierung und Knowledge Graphs
-        - TRACer
-    - DaFG 2 Sammlungs- und Konservierungsforschung
+  - Ohne Zuordnung zu FF oder DaFG
+  - FF 1 Menschwerdung
+  - FF 2 Zusammenleben
+  - FF 3 Wechselwirkungen
+  - DaFG 1 Explorative Forschung und Methodenentwicklung:
+    - Archäometrielabor
+    - IMPALA
+    - Methodenentwicklung Archäoinf.:
+      - Dating Mechanisms
+      - NFDI4Objects
+    - PyroSEr
+    - ARS3D
+    - Challenges
+    - Nutzungsspektrum keramischer Rohstoffe
+    - PCR Châteaubleau
+    - Resilienzfaktoren
+    - Semantische Modellierung und Knowledge Graphs
+    - TRACer
+  - DaFG 2 Sammlungs- und Konservierungsforschung:
+    - Konservierungsforschung
+    - Provenienzforschung
+    - Wissenschaftshistorie
   Forschungsinfrastrukturen: []
   Transfer: []
 beispiele_angehakt:
-  "ArNO v0.1 (Daten/Software)": ["Forschung", "DaFG 1 Explorative Forschung und Methodenentwicklung", "Methodenentwicklung Archäoinf.", "NFDI4Objects"]
-  "Nomisma Uncertainty and AMT Vagueness (Arbeitspapier)": ["Forschung", "DaFG 1 Explorative Forschung und Methodenentwicklung", "Semantische Modellierung und Knowledge Graphs"]
+  ArNO v0.1 (Daten/Software):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  - NFDI4Objects
+  Nomisma Uncertainty and AMT Vagueness (Arbeitspapier):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Semantische Modellierung und Knowledge Graphs
+  Wissen FAIR vernetzt (Beitrag im Sammelwerk):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  - NFDI4Objects
+  deRSE25 (Herausgeberschaft):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  LOD Objects in Action III (Beitrag nicht auf Konferenz):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  QSKOS VGFA (Konferenzbeitrag):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  - NFDI4Objects
+  - DaFG 2 Sammlungs- und Konservierungsforschung
+  - Konservierungsforschung
+  Dating Machine (Poster):
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  - Semantische Modellierung und Knowledge Graphs
+  AG CAA Deutschland 2025 (Veranstaltung):
+  - Forschung
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+  - Methodenentwicklung Archäoinf.
+  Dater le conquête (Zeitschriftenaufsatz):
+  - DaFG 1 Explorative Forschung und Methodenentwicklung
+hinweise:
+- 'Veranstaltungstypen im Dropdown gesehen: Vortragsreihe, Tagung'
+- Veranstaltungsort wird als eigenes Objekt angelegt (Einrichtung, Ort, Land) via "Neuer Veranstaltungsort"; Verlag analog mit Verlagsort
+- Poster-Maske hat weder "Keynote" noch "Art des Beitrages"; Veranstaltung hat "Anzahl" und "Zahl der Besucher*innen"

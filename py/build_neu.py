@@ -5,6 +5,7 @@ Windows cmd, im Repo-Root (eine Zeile):
     python py\\build_neu.py
 """
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -59,34 +60,63 @@ def zitat(e):
     return " ".join(p for p in parts if p)
 
 
+def _de_datum(v):
+    v = str(v or "").strip()
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", v)
+    return f"{m.group(3)}.{m.group(2)}.{m.group(1)}" if m else v
+
+
+ACCESS_MAP = {"gold": "Open: Gold", "green": "Open: Grün", "grün": "Open: Grün", "diamond": "Open: Diamant",
+              "diamant": "Open: Diamant", "closed": "Closed"}
+
+
 def gris_werte(e, maske_def):
     """Werte so, wie sie in die GRIS-Maske eingetragen werden (Schlüssel = Feldkatalog)."""
-    g = {}
+    flags = set(e.get("flags", []) or [])
+    kat = maske_def["feldkatalog"]
+    g = {k: "" for k in kat}
+
+    def txt(v):
+        return "; ".join(map(str, v)) if isinstance(v, list) else ("" if v is None else str(v))
+
+    # direkte Übernahme gleichnamiger Felder
+    for k in kat:
+        if k in e:
+            g[k] = txt(e[k])
+    # Aliase / Ableitungen
     g["autoren"] = "; ".join(e.get("autoren", []))
     titel = e.get("titel", "")
     if e.get("kategorie") == "Daten/Software" and e.get("version"):
         titel = f"{titel} (Version {str(e['version']).lstrip('v')})"
     g["titel"] = titel
-    g["untertitel"] = e.get("untertitel", "")
-    g["jahr"] = str(e.get("jahr", ""))
-    for k in ("herausgeber", "institute", "embargo", "access", "proceedings", "sammelwerk", "sammelwerk_untertitel",
-              "auflage", "verlag", "verlagsort", "reihe", "band", "seiten"):
-        v = e.get(k, "")
-        g[k] = "; ".join(v) if isinstance(v, list) else str(v or "")
-    g["peer_review"] = "ja" if e.get("peer_review") else ""
-    g["ausrichtung"] = e.get("ausrichtung") or maske_def["feldkatalog"]["ausrichtung"].get("default", "")
-    notiz = e.get("notiz", "")
-    if not notiz and e.get("kategorie") == "Daten/Software":
+    g["jahr"] = txt(e.get("jahr", ""))
+    g["hauptveranstaltung"] = txt(e.get("hauptveranstaltung") or e.get("veranstaltung"))
+    g["veranstaltungsort"] = txt(e.get("veranstaltungsort") or e.get("ort"))
+    datum = str(e.get("datum", "") or "")
+    teile = [t.strip() for t in re.split(r"\s+bis\s+|\s+-\s+", datum)] if datum else []
+    g["startdatum"] = _de_datum(e.get("startdatum") or (teile[0] if teile else ""))
+    g["enddatum"] = _de_datum(e.get("enddatum") or (teile[1] if len(teile) > 1 else ""))
+    g["embargo"] = _de_datum(e.get("embargo"))
+    for k, flag in (("peer_review", "peer-reviewed"), ("eingeladen", "invited"), ("international", "international"),
+                    ("keynote", "keynote")):
+        g[k] = "ja" if (e.get(k) or flag in flags) else ""
+    g["internationale_beteiligung"] = "ja" if (e.get("internationale_beteiligung") or "international" in flags) else ""
+    g["erscheint"] = "ja" if (e.get("erscheint") or e.get("status_publikation") == "forthcoming") else ""
+    acc = str(e.get("access", "") or "").lower()
+    g["access"] = ACCESS_MAP.get(acc, e.get("access", "") or "")
+    for k, f in kat.items():
+        if not g.get(k) and f.get("default"):
+            g[k] = f["default"]
+    if e.get("kategorie") == "Daten/Software" and not e.get("notiz"):
         teile = []
         if e.get("lizenz"):
             teile.append(f"Lizenz: {e['lizenz']}.")
         if e.get("gehoert_zu"):
             teile.append(f"Teil von: {e['gehoert_zu']}.")
-        notiz = " ".join(teile)
-    g["notiz"] = notiz
-    g["abstract"] = e.get("beschreibung", "") or e.get("abstract", "")
+        g["notiz"] = " ".join(teile)
+    g["abstract"] = e.get("beschreibung", "") or e.get("abstract", "") or ""
     g["doi"] = f"https://doi.org/{e['doi']}" if e.get("doi") else ""
-    g["url"] = e.get("url", "")
+    g["url"] = e.get("url", "") or ""
     g["kategorien"] = " | ".join(" › ".join(k) if isinstance(k, list) else str(k) for k in e.get("kategorien", []) or [])
     return g
 
@@ -111,6 +141,7 @@ def main():
         e["gris"] = gris_werte(e, masken)
         mk = masken["masken"].get(e["typ"]) or masken["masken"].get(e["kategorie"]) or masken["masken"]["Daten/Software"]
         e["maske_felder"] = mk["felder"] + mk["tabs"] + mk["rechts"]
+        e["maske_unvollstaendig"] = mk.get("vollstaendig") is False
         fehlt = [masken["feldkatalog"][f]["label"] for f in e["maske_felder"]
                  if masken["feldkatalog"][f].get("pflicht") and not e["gris"].get(f)]
         if e["kategorie"] == "Daten/Software" and not (e["gris"]["doi"] or e["gris"]["url"]):

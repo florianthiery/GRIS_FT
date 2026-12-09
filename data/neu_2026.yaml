@@ -1,7 +1,12 @@
 # Sammlung NEUER Einträge für 2026, die noch NICHT in GRIS sind.
-# Formlos erfassen – ich bereite sie später pro Ressourcentyp als HTML-Kacheln auf.
-# Ressourcentypen (GRIS): Daten/Software | Gutachten | Lehre | Organisation/Durchführung | Publikation | Sonstiges | Vortrag
-# Mit "?" markierte Werte sind Annahmen und müssen bestätigt werden (siehe data/repo_meta.json nach Lauf von py/fetch_repo_meta.py).
+# Felder pro Eintrag (Schlüssel = Feldkatalog in data/masken.yaml; nicht benötigte weglassen):
+#   id, typ (GRIS-Ressourcentyp, z. B. Konferenzbeitrag, Posterpräsentation, Veranstaltung, Daten/Software), autoren [Liste], titel, untertitel, jahr
+#   Veranstaltungen/Vorträge: veranstaltung (= Titel der Hauptveranstaltung), ort ("Einrichtung, Ort, Land"), datum ("2026-04-05" oder "2026-05-13 bis 2026-05-17"),
+#                             flags [invited, international, keynote, peer-reviewed], veranstaltungstyp (Tagung | Vortragsreihe), art_beitrag (Vortrag)
+#   Publikationen: zeitschrift | sammelwerk, herausgeber [Liste], verlag, verlagsort, reihe, band, jahrgang, seiten, access (gold|green|diamond|closed), erscheint (true=akzeptiert/forthcoming)
+#   Alle: doi, url, beschreibung (-> Tab Abstracts), notiz, kategorien ([["Forschung","DaFG 1 ...","Methodenentwicklung Archäoinf.","NFDI4Objects"]])
+#   Daten/Software zusätzlich: version, lizenz, gehoert_zu
+# Mit "?" markierte Werte sind Annahmen und müssen bestätigt werden.
 eintraege:
 
   - id: alpaca2026-alligator-engine
