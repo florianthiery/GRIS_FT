@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRIS 2026 – noch nachzutragen</title>
+<style>
+  :root { --accent:#1f2f63; --line:#d9dde6; --bg:#f6f7fa; }
+  * { box-sizing:border-box; }
+  body { font:13px/1.45 system-ui,Segoe UI,Arial,sans-serif; margin:0; background:var(--bg); color:#1b1f2a; }
+  header { background:var(--accent); color:#fff; padding:10px 18px; display:flex; gap:16px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:17px; font-weight:600; }
+  header a { color:#cdd7ff; font-size:12px; }
+  main { padding:14px 18px; max-width:1500px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:#fff; border:1px solid var(--line); padding:8px 10px; border-radius:6px; margin-bottom:12px; }
+  button { padding:5px 10px; border:1px solid #b9c0cf; background:#fff; border-radius:4px; cursor:pointer; font-size:12px; }
+  button:hover { background:#eef1f8; } button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .sum { margin-left:auto; font-weight:600; }
+  section.cat { margin-bottom:18px; }
+  section.cat > h2 { font-size:15px; margin:0 0 6px; color:var(--accent); display:flex; gap:8px; align-items:center; }
+  .badge { font-size:11px; background:#e6eaf4; border-radius:9px; padding:1px 8px; font-weight:500; color:#333; }
+  .empty { color:#777; background:#fff; border:1px dashed var(--line); border-radius:6px; padding:10px; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(420px,1fr)); gap:10px; }
+  .tile { background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 12px; border-top:3px solid var(--accent); }
+  .tile.warn { border-top-color:#d97706; }
+  .tile h3 { margin:0 0 6px; font-size:14px; }
+  .f { display:grid; grid-template-columns:96px 1fr auto; gap:6px; padding:3px 0; border-bottom:1px solid #f0f2f7; align-items:start; }
+  .f:last-child { border-bottom:0; }
+  .f .k { color:#667; font-size:12px; }
+  .f .v { word-break:break-word; }
+  .f .v.miss { color:#b45309; font-style:italic; }
+  .cp { font-size:11px; padding:1px 6px; }
+  .chip { display:inline-block; font-size:11px; padding:1px 7px; border-radius:9px; background:#fef3c7; color:#92400e; margin:2px 3px 0 0; }
+  .chip.ok { background:#dcfce7; color:#166534; }
+  table.t { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+  table.t th { background:#e9edf6; text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); }
+  table.t td { padding:6px 8px; border-bottom:1px solid #eceff5; vertical-align:top; }
+  .cmd { background:#0f172a; color:#e2e8f0; border-radius:6px; padding:8px 10px; font:12px/1.4 Consolas,Menlo,monospace; display:flex; gap:10px; align-items:center; justify-content:space-between; margin:4px 0 10px; }
+  .cmd code { white-space:pre-wrap; word-break:break-all; }
+  .cmd button { flex:none; }
+  .lbl { font-weight:600; margin-top:6px; }
+  details { background:#fff; border:1px solid var(--line); border-radius:6px; padding:6px 10px; margin-bottom:14px; }
+  summary { cursor:pointer; font-weight:600; padding:4px 0; }
+  .toast { position:fixed; bottom:16px; right:16px; background:#166534; color:#fff; padding:6px 12px; border-radius:6px; opacity:0; transition:opacity .2s; }
+  .toast.show { opacity:1; }
+</style>
+</head>
+<body>
+<header><h1>GRIS 2026 – noch nachzutragen</h1><a href="index.html">→ Gesamtübersicht aller Einträge</a></header>
+<main>
+  <div class="bar">
+    <button id="vTile" class="on">Kacheln</button><button id="vTab">Tabelle</button>
+    <button id="onlyOpen">nur mit offenen Feldern</button>
+    <span class="sum" id="sum"></span>
+  </div>
+
+  <details open>
+    <summary>Windows-cmd-Befehle (je eine Zeile, direkt kopierbar)</summary>
+    <div id="cmds"></div>
+  </details>
+
+  <div id="out"></div>
+</main>
+<div class="toast" id="toast">kopiert</div>
+<script>
+const DATA = /*DATA*/[];
+const KATS = /*KATS*/[];
+const CMDS = /*CMDS*/[];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let view = "tile", onlyOpen = false;
+
+function copy(t){
+  const done = () => { const el = $("toast"); el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 900); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => fallback(t, done)); else fallback(t, done);
+}
+function fallback(t, done){ const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); done(); }
+window.cp = i => copy(window.__cp[i]);
+window.__cp = [];
+const reg = v => { window.__cp.push(v); return window.__cp.length - 1; };
+
+$("cmds").innerHTML = CMDS.map(([l, c]) =>
+  "<div class='lbl'>" + esc(l) + "</div><div class='cmd'><code>" + esc(c) + "</code><button onclick='cp(" + reg(c) + ")'>kopieren</button></div>").join("");
+
+function fields(e){
+  const rows = [
+    ["Typ", e.typ], ["Autor*innen", (e.autoren || []).join("; ")], ["Titel", e.titel], ["Jahr", e.jahr],
+    ["Version", e.version], ["DOI", e.doi], ["URL", e.url], ["Lizenz", e.lizenz],
+    ["Beschreibung", e.beschreibung], ["Gehört zu", e.gehoert_zu], ["Notiz", e.notiz],
+  ];
+  if (e.veranstaltung) rows.splice(4, 0, ["Veranstaltung", e.veranstaltung], ["Ort", e.ort], ["Datum", e.datum]);
+  return rows.filter(([k, v]) => v || ["DOI","Version","Lizenz"].includes(k) && e.kategorie === "Daten/Software");
+}
+function fieldRow(k, v){
+  const miss = !v;
+  return "<div class='f'><span class='k'>" + esc(k) + "</span><span class='v" + (miss ? " miss" : "") + "'>" + (miss ? "offen" : esc(v)) + "</span>" +
+    (miss ? "<span></span>" : "<button class='cp' onclick='cp(" + reg(String(v)) + ")'>⧉</button>") + "</div>";
+}
+function tile(e){
+  const chips = e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>offen: " + esc(f) + "</span>").join("") : "<span class='chip ok'>vollständig</span>";
+  return "<div class='tile" + (e.fehlt.length ? " warn" : "") + "'><h3>" + esc(e.titel) + "</h3>" +
+    fields(e).map(([k, v]) => fieldRow(k, v)).join("") +
+    "<div class='f'><span class='k'>Zitat (GRIS)</span><span class='v'>" + esc(e.zitat) + "</span><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>⧉</button></div>" +
+    "<div style='margin-top:6px'>" + chips + "</div></div>";
+}
+function table(list){
+  return "<table class='t'><tr><th>Titel</th><th>Autor*innen</th><th>Jahr</th><th>Version</th><th>DOI / URL</th><th>Lizenz</th><th>offen</th><th></th></tr>" +
+    list.map(e => "<tr><td>" + esc(e.titel) + "</td><td>" + esc((e.autoren || []).join("; ")) + "</td><td>" + esc(e.jahr) + "</td><td>" + esc(e.version) + "</td><td>" +
+      esc(e.doi ? "doi:" + e.doi : e.url) + "</td><td>" + esc(e.lizenz) + "</td><td>" + (e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>" + esc(f) + "</span>").join("") : "<span class='chip ok'>ok</span>") +
+      "</td><td><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>Zitat ⧉</button></td></tr>").join("") + "</table>";
+}
+function render(){
+  window.__cp = []; // Kopierpuffer neu aufbauen
+  $("cmds").innerHTML = CMDS.map(([l, c]) =>
+    "<div class='lbl'>" + esc(l) + "</div><div class='cmd'><code>" + esc(c) + "</code><button onclick='cp(" + reg(c) + ")'>kopieren</button></div>").join("");
+  let html = "";
+  const rows = DATA.filter(e => !onlyOpen || e.fehlt.length);
+  KATS.forEach(k => {
+    const list = rows.filter(e => e.kategorie === k);
+    const all = DATA.filter(e => e.kategorie === k);
+    const open = all.filter(e => e.fehlt.length).length;
+    html += "<section class='cat'><h2>" + esc(k) + " <span class='badge'>" + all.length + " Eintr." + (open ? " · " + open + " mit offenen Feldern" : "") + "</span></h2>";
+    html += list.length ? (view === "tile" ? "<div class='tiles'>" + list.map(tile).join("") + "</div>" : table(list))
+                        : "<div class='empty'>" + (all.length ? "nichts mit offenen Feldern" : "noch nichts erfasst – bitte nennen, was 2026 hier fehlt") + "</div>";
+    html += "</section>";
+  });
+  $("out").innerHTML = html;
+  $("sum").textContent = DATA.length + " neue Einträge · " + DATA.filter(e => e.fehlt.length).length + " mit offenen Feldern";
+}
+$("vTile").onclick = () => { view = "tile"; $("vTile").classList.add("on"); $("vTab").classList.remove("on"); render(); };
+$("vTab").onclick = () => { view = "tab"; $("vTab").classList.add("on"); $("vTile").classList.remove("on"); render(); };
+$("onlyOpen").onclick = () => { onlyOpen = !onlyOpen; $("onlyOpen").classList.toggle("on", onlyOpen); render(); };
+render();
+</script>
+</body>
+</html>

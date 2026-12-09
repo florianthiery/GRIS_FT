@@ -12,6 +12,8 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 | `data/gris_alle.json` | Alle 269 GRIS-Einträge strukturiert (Typ, Jahr, Flags, Access, DOI) |
 | `docs/index.html` | Filterbare Übersicht (Jahr, Typ, Flag, Access, DOI, Volltext, Matrix Jahr x Typ, CSV-Export) |
 | `py/build_overview.py` | Baut JSON und HTML neu: `pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py` |
+| `py/build_neu.py` | Baut `docs/neu.html` (Nachtragsliste 2026 nach Kategorien, Kacheln/Tabelle, cmd-Befehle): `python py\\build_neu.py` |
+| `py/fetch_repo_meta.py` | Holt GitHub-Metadaten für URLs in `neu_2026.yaml` nach `data/repo_meta.json` |
 
 ## Ablauf
 
