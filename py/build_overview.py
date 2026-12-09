@@ -37,8 +37,8 @@ def join_lines(lines):
     return out
 
 
-def parse_pdf():
-    lines = RAW.read_text(encoding="utf-8").splitlines()
+def parse_pdf(raw=None):
+    lines = Path(raw or RAW).read_text(encoding="utf-8").splitlines()
     clean = []
     for ln in lines:
         s = ln.strip().replace("\f", "")
@@ -74,9 +74,9 @@ def parse_pdf():
     return entries
 
 
-def parse_bib():
+def parse_bib(path=None):
     items = []
-    for blk in re.split(r"(?m)^@", BIB.read_text(encoding="utf-8"))[1:]:
+    for blk in re.split(r"(?m)^@", Path(path or BIB).read_text(encoding="utf-8-sig"))[1:]:
         d = {}
         for k, v in re.findall(r"(?ms)^\s*(\w+)\s*=\s*\{(.*?)\},?\s*$", blk):
             d[k] = re.sub(r"\s+", " ", v).strip()

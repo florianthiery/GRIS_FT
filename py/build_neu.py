@@ -21,20 +21,6 @@ UNTERTYP = {
     "Veranstaltung": "Organisation/Durchführung", "Vorlesung": "Lehre",
 }
 
-CMDS = [
-    ("Neuesten Stand holen", "cd /d C:\\git\\GRIS_FT && git pull"),
-    ("Repo-Metadaten (GitHub) holen", "pip install pyyaml requests && python py\\fetch_repo_meta.py"),
-    ("Diese Seite neu bauen", "python py\\build_neu.py"),
-    ("Alles in einer Zeile: holen, Metadaten, Seite bauen",
-     "git pull && pip install pyyaml requests && python py\\fetch_repo_meta.py && python py\\build_neu.py"),
-    ("GRIS-Gesamtübersicht neu bauen (nach neuem BibTeX/PDF-Export)",
-     "pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py"),
-    ("Änderungen ins Repo schieben",
-     "git add -A && git commit -m \"GRIS: neue Einträge 2026\" && git push"),
-    ("Seite lokal öffnen", "start docs\\neu.html"),
-]
-
-
 def autoren_gris(a):
     """GRIS/Chicago: 'Thiery, Florian, and Allard Mees'."""
     if not a:
@@ -126,6 +112,8 @@ def main():
     eintraege = yaml.safe_load((ROOT / "data" / "neu_2026.yaml").read_text(encoding="utf-8"))["eintraege"] or []
     meta_p = ROOT / "data" / "repo_meta.json"
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
+    er_p = ROOT / "data" / "erfasst.json"
+    erfasst = json.loads(er_p.read_text(encoding="utf-8")) if er_p.exists() else {}
     for e in eintraege:
         m = meta.get(e["id"], {})
         e["kategorie"] = e["typ"] if e["typ"] in KATEGORIEN else UNTERTYP.get(e["typ"], "Sonstiges")
@@ -148,12 +136,17 @@ def main():
             fehlt.append("DOI/URL")
         if not e["gris"]["kategorien"]:
             fehlt.append("Kategorien")
+        er = erfasst.get(e["id"])
+        e["erfasst"] = er["status"] if er else ""
+        if er and er["status"] == "ok":
+            fehlt = []   # laut Validator in GRIS angekommen
+        elif er:
+            fehlt = ["in GRIS prüfen: " + x for x in er.get("offen", [])] or ["in GRIS prüfen"]
         e["fehlt"] = fehlt
         e["zitat"] = zitat(e)
     tpl = (ROOT / "py" / "neu_template.html").read_text(encoding="utf-8")
     html = (tpl.replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
                .replace("/*KATS*/[]", json.dumps(KATEGORIEN, ensure_ascii=False))
-               .replace("/*CMDS*/[]", json.dumps(CMDS, ensure_ascii=False))
                .replace("/*MASKEN*/{}", json.dumps({"felder": masken["feldkatalog"], "masken": masken["masken"],
                                                     "baum": masken["kategorien_baum"],
                                                     "beispiele": masken["beispiele_angehakt"]}, ensure_ascii=False)))

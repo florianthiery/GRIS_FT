@@ -54,10 +54,6 @@
     <span class="sum" id="sum"></span>
   </div>
 
-  <details open>
-    <summary>Windows-cmd-Befehle (je eine Zeile, direkt kopierbar)</summary>
-    <div id="cmds"></div>
-  </details>
 
   <details><summary>Kategorien-Baum aus der GRIS-Maske (Referenz)</summary><div id="baum" style="font-size:12px"></div></details>
   <div id="out"></div>
@@ -66,7 +62,6 @@
 <script>
 const DATA = /*DATA*/[];
 const KATS = /*KATS*/[];
-const CMDS = /*CMDS*/[];
 const MASKEN = /*MASKEN*/{};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -81,8 +76,6 @@ window.cp = i => copy(window.__cp[i]);
 window.__cp = [];
 const reg = v => { window.__cp.push(v); return window.__cp.length - 1; };
 
-$("cmds").innerHTML = CMDS.map(([l, c]) =>
-  "<div class='lbl'>" + esc(l) + "</div><div class='cmd'><code>" + esc(c) + "</code><button onclick='cp(" + reg(c) + ")'>kopieren</button></div>").join("");
 
 function fields(e){
   // Felder in der Reihenfolge der GRIS-Maske (Basisdaten, dann Tabs, dann rechte Spalte)
@@ -101,7 +94,7 @@ function fieldRow(k, v, tab){
 }
 function tile(e){
   const chips = e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>offen: " + esc(f) + "</span>").join("") : "<span class='chip ok'>vollständig</span>";
-  return "<div class='tile" + (e.fehlt.length ? " warn" : "") + "'><h3>" + esc(e.gris.titel) + "</h3>" +
+  return "<div class='tile" + (e.fehlt.length ? " warn" : "") + "'><h3>" + (e.erfasst === "ok" ? "✔ " : "") + esc(e.gris.titel) + "</h3>" +
     fields(e).map(([k, v, t]) => fieldRow(k, v, t)).join("") +
     "<div class='f'><span class='k'>Zitat (GRIS)</span><span class='v'>" + esc(e.zitat) + "</span><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>⧉</button></div>" +
     "<div style='margin-top:6px'>" + chips + "</div></div>";
@@ -114,9 +107,7 @@ function table(list){
 }
 function render(){
   window.__cp = []; // Kopierpuffer neu aufbauen
-  $("cmds").innerHTML = CMDS.map(([l, c]) =>
-    "<div class='lbl'>" + esc(l) + "</div><div class='cmd'><code>" + esc(c) + "</code><button onclick='cp(" + reg(c) + ")'>kopieren</button></div>").join("");
-  let html = "";
+    let html = "";
   const rows = DATA.filter(e => !onlyOpen || e.fehlt.length);
   KATS.forEach(k => {
     const list = rows.filter(e => e.kategorie === k);

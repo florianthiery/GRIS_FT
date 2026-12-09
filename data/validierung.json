@@ -1,0 +1,82 @@
+{
+ "datum": "2026-12-09",
+ "anzahl_bestand": 269,
+ "quellen": [
+  {
+   "datei": "gris_export.bib",
+   "art": "bib",
+   "anzahl": 269,
+   "anzahl_alt": 269,
+   "gleich": 269,
+   "neu": [],
+   "entfernt": [],
+   "geaendert": [],
+   "teilexport": false,
+   "probleme": [
+    "Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): Thiery2024, Thiery2022, Thiery2021, Mees2021, Thiery2026, Thiery2025, Rossenova2025, Thiery2023 …"
+   ]
+  },
+  {
+   "datei": "_raw.txt",
+   "art": "pdf",
+   "anzahl": 269,
+   "anzahl_alt": 269,
+   "gleich": 269,
+   "neu": [],
+   "entfernt": [],
+   "geaendert": [],
+   "teilexport": false,
+   "probleme": [
+    "Jahr nur aus dem Zitat abgeleitet: Mempel-Länger, Lasse, Anja Cramer, Kristina Fischer, Ingrid Stelzner, ",
+    "Jahr nur aus dem Zitat abgeleitet: Thiery, Florian, and Allard Mees. 2023. \"Sharing (Linked) Open Data wi",
+    "Jahr nur aus dem Zitat abgeleitet: Rabbani, Ghaus, Allard Mees, João Marreiros, Florian Thiery, Guido Hei"
+   ]
+  }
+ ],
+ "konsistenz": {
+  "bib_ohne_pdf": [],
+  "pdf_ohne_bib": []
+ },
+ "bestand2026": {
+  "gesamt": 14,
+  "gefunden": 14,
+  "weg": []
+ },
+ "soll": [
+  {
+   "id": "alpaca2026-alligator-engine",
+   "titel": "alligator-engine: Allen Transformer",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "alpaca2026-alligator-ca",
+   "titel": "alligator-ca: correspondence analysis for the Alligator (step 1)",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "alpaca2026-amt-runner",
+   "titel": "amt-runner: run the AMT.engine pipeline on a Turtle file",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "alpaca2026-amt-engine",
+   "titel": "AMT.engine: Academic Meta Tool reasoning engine",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  }
+ ],
+ "soll_ok": 0,
+ "soll_pruefen": 0,
+ "soll_fehlt": 4
+}

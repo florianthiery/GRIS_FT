@@ -14,6 +14,8 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 | `docs/index.html` | Filterbare Übersicht (Jahr, Typ, Flag, Access, DOI, Volltext, Matrix Jahr x Typ, CSV-Export) |
 | `py/build_overview.py` | Baut JSON und HTML neu: `pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py` |
 | `py/build_neu.py` | Baut `docs/neu.html` (Nachtragsliste 2026 nach Kategorien, Kacheln/Tabelle, cmd-Befehle): `python py\\build_neu.py` |
+| `py/validate.py` | **Validator**: neuer BibTeX/PDF/Excel-Export gegen Bestand und `neu_2026.yaml` prüfen (neu/entfernt/geändert, angekommen/fehlt noch, Feldkontrolle) → `docs/validierung.html` |
+| `data/erfasst.json` | Vom Validator geführt: welche Nachträge laut Export in GRIS angekommen sind |
 | `py/fetch_repo_meta.py` | Holt GitHub-Metadaten für URLs in `neu_2026.yaml` nach `data/repo_meta.json` |
 
 ## Ablauf
@@ -27,3 +29,74 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 - Ressourcentypen wie in GRIS (Daten/Software, Vortrag, Publikation, …).
 - Autor*innen in der Reihenfolge der Veröffentlichung.
 - `status: pruefen` in `gris_2026_stand.yaml` markiert Auffälligkeiten im Bestand (Tippfehler, Ligaturen).
+
+## Befehle (Windows cmd, je eine Zeile)
+
+Immer im Repo-Ordner `C:\git\GRIS_FT` arbeiten.
+
+**Neuesten Stand holen**
+
+```
+cd /d C:\git\GRIS_FT && git pull
+```
+
+**Repo-Metadaten (GitHub) holen** (optional mit Token gegen das Rate-Limit: vorher `set GITHUB_TOKEN=ghp_DEINTOKEN&&`)
+
+```
+pip install pyyaml requests openpyxl && python py\fetch_repo_meta.py
+```
+
+**Nachtragsseite neu bauen** (nach Änderungen an `data/neu_2026.yaml` oder `data/masken.yaml`)
+
+```
+python py\build_neu.py
+```
+
+**Alles in einer Zeile: holen, Metadaten, Seite bauen**
+
+```
+cd /d C:\git\GRIS_FT && git pull && pip install pyyaml requests openpyxl && python py\fetch_repo_meta.py && python py\build_neu.py
+```
+
+**Neuen GRIS-Export prüfen (Validator)** – Dateien in beliebiger Kombination (`.bib`/`.txt` BibTeX, `.pdf`, `.xlsx`, `.csv`)
+
+```
+cd /d C:\git\GRIS_FT && python py\validate.py C:\Users\DEINNAME\Downloads\gris.txt C:\Users\DEINNAME\Downloads\Research_Information_System.pdf && start docs\validierung.html
+```
+
+**Export prüfen und als neuen Bestand übernehmen** (aktualisiert `gris_export.bib`, `gris_alle.json`, `index.html`, `erfasst.json`, `neu.html`)
+
+```
+cd /d C:\git\GRIS_FT && python py\validate.py C:\Users\DEINNAME\Downloads\gris.txt C:\Users\DEINNAME\Downloads\Research_Information_System.pdf --uebernehmen
+```
+
+**GRIS-Gesamtübersicht ohne Validierung neu bauen** (BibTeX nach `data\gris_export.bib` kopieren)
+
+```
+pdftotext Research_Information_System.pdf data\_raw.txt && python py\build_overview.py
+```
+
+**Änderungen ins Repo schieben**
+
+```
+git add -A && git commit -m "GRIS: neue Einträge 2026" && git push
+```
+
+**Seiten lokal öffnen**
+
+```
+start docs\neu.html
+start docs\index.html
+start docs\validierung.html
+```
+
+## Validator
+
+`py/validate.py` erwartet mindestens eine Datei; PDF braucht `pdftotext` (Poppler) im PATH, sonst vorher `pdftotext … data\_raw.txt` ausführen und die Textdatei übergeben.
+
+- **Neu / entfernt / geändert** gegenüber dem letzten übernommenen Stand (BibTeX gegen `gris_export.bib`, PDF/Excel gegen `gris_alle.json`). Ein deutlich kleinerer Upload (< 80 %) gilt als Teilexport, „entfernt“ wird dann nicht bewertet.
+- **Nachtragsliste**: jeder Eintrag aus `neu_2026.yaml` wird über DOI, Titel, Titelkopf oder ähnlichen Titel gefunden und feldweise geprüft (Jahr, Typ, DOI, Autor*innen-Reihenfolge, Access, Flags, Veranstaltung). Status: *angekommen*, *prüfen* (Abweichung) oder *fehlt noch*. Abweichende DOIs gelten nur als Hinweis (Concept- vs. Versions-DOI).
+- **Bestand 2026** (`gris_2026_stand.yaml`) muss vollständig bleiben.
+- **BibTeX ↔ PDF** werden gegeneinander geprüft, wenn beide hochgeladen werden; zusätzlich Hinweise auf doppelte Cite-Keys und Einträge ohne Jahr.
+- **Excel/CSV**: Kopfzeile wird automatisch gesucht (Spalten wie Ressourcentyp, Zitation, Titel, Jahr, DOI, Autor, Access, Webanzeige).
+- Mit `--uebernehmen` werden angekommene Nachträge in `data/erfasst.json` festgehalten; in `neu.html` erscheinen sie dann mit ✔, bei Abweichungen als „in GRIS prüfen“.

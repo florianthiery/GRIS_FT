@@ -1,0 +1,613 @@
+#!/usr/bin/env python3
+"""Validator: neuer GRIS-Export (BibTeX / PDF / Excel / CSV) gegen Bestand und Nachtragsliste.
+
+Prüft
+  1. Was ist seit dem letzten Stand NEU / ENTFERNT / GEÄNDERT?
+  2. Welche Einträge aus data/neu_2026.yaml sind angekommen (Jahr, Typ, DOI, Autor*innen,
+     Access, Flags, Veranstaltung stimmen?) und welche FEHLEN noch?
+  3. Ist der Bestand 2026 (data/gris_2026_stand.yaml) noch vollständig?
+  4. Interne Konsistenz (BibTeX vs. PDF, doppelte Cite-Keys, Einträge ohne Jahr/DOI ...)
+
+Aufruf (Windows cmd, im Repo-Root), Dateien in beliebiger Kombination:
+    python py\\validate.py gris.txt Research_Information_System.pdf
+    python py\\validate.py export.xlsx
+Mit --uebernehmen wird der Export zum neuen Bestand (gris_export.bib, gris_alle.json, index.html),
+data/erfasst.json fortgeschrieben und docs/neu.html neu gebaut.
+
+Ergebnis: Konsole + docs/validierung.html + data/validierung.json
+"""
+import argparse
+import csv
+import datetime
+import html
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unicodedata
+from collections import Counter, defaultdict
+from difflib import SequenceMatcher
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_overview as bo  # noqa: E402
+
+ROOT = bo.ROOT
+DATA = ROOT / "data"
+HEUTE = datetime.date.today().isoformat()
+TEIL_EXPORT_ANTEIL = 0.8   # unter 80 % des Bestands gilt ein Upload als Teilexport
+
+
+# --------------------------------------------------------------------------- Helfer
+def n2(s):
+    """Normalisierung für Vergleiche: ohne Akzente/Satzzeichen, Ligaturen fi/fl/ff entfernt (PDF verliert sie)."""
+    s = unicodedata.normalize("NFKD", s or "").lower()
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = re.sub(r"[^a-z0-9]", "", s)
+    for lig in ("ffi", "ff", "fi", "fl"):
+        s = s.replace(lig, "")
+    return s
+
+
+def clean_doi(d):
+    d = (d or "").strip().lower()
+    return re.sub(r"^(https?://)?(dx\.)?doi\.org/", "", d).rstrip(". ")
+
+
+def zitat_titel(z):
+    m = re.search(r'["“](.+?)["”]', z or "")
+    return m.group(1).strip(" .") if m else ""
+
+
+def nachname(a):
+    a = a.strip()
+    if "," in a:
+        return a.split(",")[0].strip()
+    return a.split()[-1] if a.split() else a
+
+
+def item_aus_entry(e, quelle):
+    return {"quelle": quelle, "titel": e.get("titel_x") or zitat_titel(e["zitation"]), "text": e["zitation"],
+            "jahr": e.get("jahr"), "typ": e.get("typ", ""), "doi": clean_doi(e.get("doi", "")),
+            "autoren": None, "flags": set(e.get("flags") or []), "access": e.get("access") or "",
+            "webanzeige": e.get("webanzeige", ""), "entry": e}
+
+
+# --------------------------------------------------------------------------- Einlesen
+def lies_bib(path):
+    txt = Path(path).read_text(encoding="utf-8-sig")
+    n_at = len(re.findall(r"(?m)^@\w+\s*\{", txt))
+    keys = re.findall(r"(?m)^@\w+\s*\{\s*([^,\s]+)\s*,", txt)
+    bib = bo.parse_bib(path)
+    items, probleme = [], []
+    for b in bib:
+        jahr = int(b["year"]) if str(b.get("year", "")).isdigit() else None
+        if jahr is None:
+            probleme.append(f"BibTeX-Eintrag ohne gültiges Jahr: {b['title_full'][:70]}")
+        items.append({"quelle": "bib", "titel": b["title_full"], "text": b["title_full"], "jahr": jahr, "typ": "",
+                      "doi": clean_doi(b.get("doi", "")), "autoren": [a.strip() for a in b.get("author", "").split(" and ") if a.strip()],
+                      "flags": None, "access": None, "webanzeige": "", "entry": b})
+    if n_at != len(bib):
+        probleme.append(f"{n_at} @-Einträge, aber nur {len(bib)} mit Titel gelesen")
+    dup = [k for k, n in Counter(keys).items() if n > 1]
+    if dup:
+        probleme.append(f"Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): {', '.join(dup[:8])}"
+                        + (" …" if len(dup) > 8 else ""))
+    return items, probleme
+
+
+def pdf_zu_text(path):
+    tmp = Path(tempfile.mkdtemp()) / "raw.txt"
+    try:
+        subprocess.run(["pdftotext", str(path), str(tmp)], check=True)
+    except FileNotFoundError:
+        sys.exit("pdftotext nicht gefunden. Entweder installieren (Poppler) oder vorher selbst ausführen:\n"
+                 "  pdftotext Research_Information_System.pdf data\\_raw.txt\n"
+                 "und dann die erzeugte data\\_raw.txt an validate.py übergeben.")
+    return tmp
+
+
+def lies_pdf_text(rawpath):
+    entries = bo.enrich(bo.parse_pdf(rawpath), [])
+    probleme = []
+    for e in entries:
+        if not e["jahr"]:
+            probleme.append(f"PDF-Eintrag ohne Jahr: {e['zitation'][:70]}")
+        elif e.get("jahr_aus_zitat"):
+            probleme.append(f"Jahr nur aus dem Zitat abgeleitet: {e['zitation'][:70]}")
+    return [item_aus_entry(e, "pdf") for e in entries], probleme, entries
+
+
+KOPF = {
+    "zitation": ("zitation", "citation", "literaturangabe", "bibliographischeangabe"),
+    "titel": ("titel", "title"),
+    "typ": ("ressourcentyp", "typ", "type", "resourcetype"),
+    "jahr": ("jahr", "year"),
+    "doi": ("doi",),
+    "autoren": ("autor", "author", "autoren", "authors"),
+    "webanzeige": ("webanzeige",),
+    "access": ("access", "openaccess"),
+}
+
+
+def lies_tabelle(path):
+    p = Path(path)
+    if p.suffix.lower() in (".xlsx", ".xlsm"):
+        import openpyxl
+        wb = openpyxl.load_workbook(p, read_only=True, data_only=True)
+        blaetter = [[list(r) for r in ws.iter_rows(values_only=True)] for ws in wb.worksheets]
+    else:
+        raw = p.read_text(encoding="utf-8-sig")
+        dia = csv.Sniffer().sniff(raw[:4000], delimiters=",;\t")
+        blaetter = [list(csv.reader(raw.splitlines(), dia))]
+    for rows in blaetter:
+        for hi, row in enumerate(rows[:15]):
+            kopf = {}
+            for ci, c in enumerate(row):
+                k = re.sub(r"[^a-zäöü]", "", str(c or "").lower())
+                for name, alts in KOPF.items():
+                    if k in alts and name not in kopf:
+                        kopf[name] = ci
+            if ("zitation" in kopf or "titel" in kopf) and len(kopf) >= 2:
+                return _tabelle_zu_items(rows[hi + 1:], kopf, str(p.name))
+    sys.exit(f"{p.name}: keine Kopfzeile mit Spalten wie Ressourcentyp/Zitation/Titel/Jahr/DOI gefunden. "
+             "Bitte Spaltennamen prüfen oder die ersten Zeilen schicken.")
+
+
+def _tabelle_zu_items(rows, kopf, name):
+    def g(row, k):
+        i = kopf.get(k)
+        v = row[i] if i is not None and i < len(row) else None
+        return "" if v is None else str(v).strip()
+
+    entries, probleme = [], [f"Spaltenzuordnung {name}: " + ", ".join(sorted(kopf))]
+    for row in rows:
+        if not any(str(c or "").strip() for c in row):
+            continue
+        titel, zit = g(row, "titel"), g(row, "zitation")
+        jahr_s = re.search(r"(?:19|20)\d{2}", g(row, "jahr"))
+        jahr = int(jahr_s.group(0)) if jahr_s else None
+        if not zit:
+            zit = f'{g(row, "autoren")}. {jahr or ""}. "{titel}." {g(row, "doi")}'
+        if jahr is None:
+            m = re.search(r"[\s.]((?:19|20)\d{2})(?= \(Forthcoming\)|\.)", zit)
+            jahr = int(m.group(1)) if m else None
+        e = {"typ": g(row, "typ"), "zitation": zit, "jahr": jahr, "webanzeige": g(row, "webanzeige"),
+             "jahr_aus_zitat": False, "titel_x": titel}
+        if g(row, "doi"):
+            e["doi_x"] = g(row, "doi")
+        entries.append(e)
+    entries = bo.enrich(entries, [])
+    for e in entries:
+        if e.get("doi_x") and not e["doi"]:
+            e["doi"] = clean_doi(e["doi_x"])
+        if not e["jahr"]:
+            probleme.append(f"Zeile ohne Jahr: {e['zitation'][:70]}")
+    return [item_aus_entry(e, "xlsx") for e in entries], probleme, entries
+
+
+def erkenne_und_lies(pfad):
+    p = Path(pfad)
+    if not p.exists():
+        sys.exit(f"Datei nicht gefunden: {p}")
+    suf = p.suffix.lower()
+    if suf == ".pdf":
+        raw = pdf_zu_text(p)
+        items, pr, entries = lies_pdf_text(raw)
+        return {"art": "pdf", "datei": p.name, "items": items, "probleme": pr, "entries": entries, "raw": raw}
+    if suf in (".xlsx", ".xlsm", ".csv"):
+        items, pr, entries = lies_tabelle(p)
+        return {"art": "xlsx", "datei": p.name, "items": items, "probleme": pr, "entries": entries}
+    kopf = p.read_text(encoding="utf-8-sig", errors="replace")[:3000]
+    if re.search(r"(?m)^@\w+\s*\{", kopf):
+        items, pr = lies_bib(p)
+        return {"art": "bib", "datei": p.name, "items": items, "probleme": pr, "path": p}
+    if "Ressourcentyp" in kopf or "Research Information System" in kopf:
+        items, pr, entries = lies_pdf_text(p)
+        return {"art": "pdf", "datei": p.name, "items": items, "probleme": pr, "entries": entries, "raw": p}
+    sys.exit(f"{p.name}: Format nicht erkannt (erwartet .bib/.txt mit BibTeX, .pdf, pdftotext-Textdatei, .xlsx oder .csv)")
+
+
+def baseline_items(art):
+    if art == "bib":
+        items, _ = lies_bib(bo.BIB)
+        return items
+    alt = json.loads(bo.OUT_JSON.read_text(encoding="utf-8"))
+    return [item_aus_entry(e, "pdf") for e in alt]
+
+
+# --------------------------------------------------------------------------- Vergleich Neu <-> Alt
+def key(it):
+    return n2(it["titel"]) if it["titel"] else n2(it["text"])[:100]
+
+
+def vergleiche(neu, alt):
+    A = defaultdict(list)
+    for a in alt:
+        A[key(a)].append(a)
+    gleich, nur_neu = [], []
+    for n in neu:
+        l = A.get(key(n))
+        if l:
+            gleich.append((n, l.pop(0)))
+        else:
+            nur_neu.append(n)
+    entfernt = [a for l in A.values() for a in l]
+    geaendert = []
+    for n in list(nur_neu):
+        tn = n2(n["text"])[:300]
+        best, br = None, 0
+        for a in entfernt:
+            ta = n2(a["text"])[:300]
+            sm = SequenceMatcher(None, tn, ta)
+            if sm.real_quick_ratio() < 0.85 or sm.quick_ratio() < 0.85:
+                continue
+            r = sm.ratio()
+            if r > br:
+                best, br = a, r
+        if best and br >= 0.85:
+            geaendert.append({"neu": n, "alt": best, "was": ["Titel/Zitat angepasst"]})
+            nur_neu.remove(n)
+            entfernt.remove(best)
+    for n, a in gleich:
+        was = []
+        for f, label in (("jahr", "Jahr"), ("typ", "Typ"), ("doi", "DOI"), ("access", "Access"), ("webanzeige", "Webanzeige")):
+            if n[f] not in (None, "") or a[f] not in (None, ""):
+                if n[f] is not None and a[f] is not None and n[f] != a[f]:
+                    was.append(f"{label}: {a[f] or '–'} → {n[f] or '–'}")
+        if n["flags"] is not None and a["flags"] is not None and n["flags"] != a["flags"]:
+            was.append(f"Flags: {', '.join(sorted(a['flags'])) or '–'} → {', '.join(sorted(n['flags'])) or '–'}")
+        if n["quelle"] != "bib" and n2(n["text"]) != n2(a["text"]):
+            was.append("Zitat geändert")
+        if n["autoren"] and a["autoren"] and n["autoren"] != a["autoren"]:
+            was.append("Autor*innen geändert")
+        if was:
+            geaendert.append({"neu": n, "alt": a, "was": was})
+    return nur_neu, entfernt, geaendert, len(gleich)
+
+
+# --------------------------------------------------------------------------- Soll-Abgleich
+def soll_titel(s):
+    t = s.get("titel", "")
+    return t + (": " + s["untertitel"] if s.get("untertitel") else "")
+
+
+def kandidaten(s, items):
+    """Alle plausiblen Treffer eines Soll-Eintrags: Liste (Score, Index, Art)."""
+    doi = clean_doi(s.get("doi", ""))
+    tn, kopf = n2(soll_titel(s)), n2(s.get("titel", "").split(":")[0])
+    jahr = s.get("jahr")
+    out = []
+    for i, it in enumerate(items):
+        tx = n2(it["text"])
+        ti = n2(it["titel"])
+        ok_jahr = it["jahr"] in (None, jahr)
+        sc, h = 0, ""
+        if doi and (doi == it["doi"] or doi in it["text"].lower()):
+            sc, h = 1.0, "DOI"
+        elif tn and tn in tx:
+            sc, h = 0.98, "Titel"
+        elif ok_jahr and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
+            sc, h = 0.9, "Titelkopf"
+        elif ok_jahr and tn and len(tn) >= 12:
+            sm = SequenceMatcher(None, tx, tn, autojunk=False)
+            cover = sum(b.size for b in sm.get_matching_blocks() if b.size >= 4) / len(tn)
+            if cover >= 0.85:
+                sc, h = cover * 0.9, "ähnlicher Titel"
+        if sc:
+            out.append((sc, i, h))
+    return out
+
+
+def finde(s, items):
+    k = kandidaten(s, items)
+    if not k:
+        return None, ""
+    sc, i, h = max(k)
+    return items[i], h
+
+
+def zuordnen(soll, items):
+    """Eins-zu-eins-Zuordnung (bester Score zuerst), damit ein GRIS-Eintrag nicht zwei Soll-Einträge 'erfüllt'."""
+    alle = [(sc, si, i, h) for si, s in enumerate(soll) for sc, i, h in kandidaten(s, items)]
+    zu, belegt = {}, set()
+    for sc, si, i, h in sorted(alle, key=lambda x: -x[0]):
+        if si not in zu and i not in belegt:
+            zu[si] = (items[i], h)
+            belegt.add(i)
+    return zu
+
+
+def pruefe(s, it, how):
+    """Feldweise Kontrolle eines gefundenen Eintrags. Rückgabe: Liste {feld, soll, ist, ok, stufe}."""
+    ch = []
+
+    def add(feld, soll, ist, ok, stufe="fehler"):
+        ch.append({"feld": feld, "soll": soll, "ist": ist, "ok": ok, "stufe": stufe})
+
+    if how in ("Titelkopf", "ähnlicher Titel"):
+        add("Titel", soll_titel(s), it["titel"] or it["text"][:90], False, "hinweis")
+    add("Jahr", s.get("jahr"), it["jahr"], it["jahr"] == s.get("jahr"))
+    if it["typ"]:
+        add("Typ", s.get("typ"), it["typ"], it["typ"] == s.get("typ"))
+    soll_doi = clean_doi(s.get("doi", ""))
+    if soll_doi:
+        ist = it["doi"] or (soll_doi if soll_doi in it["text"].lower() else "")
+        if ist == soll_doi:
+            add("DOI", soll_doi, ist, True)
+        elif ist:
+            add("DOI", soll_doi, ist, False, "hinweis")   # z. B. Concept- vs. Versions-DOI
+        else:
+            add("DOI", soll_doi, "fehlt in GRIS", False)
+    aut = [nachname(a) for a in s.get("autoren") or []]
+    if aut:
+        if it["autoren"]:
+            ist = [nachname(a) for a in it["autoren"]]
+            add("Autor*innen", ", ".join(aut), ", ".join(ist), [n2(x) for x in aut] == [n2(x) for x in ist])
+        else:
+            tx, pos, miss = n2(it["text"]), [], []
+            for a in aut:
+                i = tx.find(n2(a))
+                (pos if i >= 0 else miss).append(i if i >= 0 else a)
+            ok = not miss and pos == sorted(pos)
+            add("Autor*innen", ", ".join(aut),
+                "alle in Zitation, Reihenfolge passt" if ok else ("fehlen: " + ", ".join(m for m in miss if isinstance(m, str)) if miss else "Reihenfolge weicht ab"), ok)
+    if it["access"] is not None and s.get("access"):
+        add("Access", s["access"], it["access"] or "–", str(s["access"]).lower() == (it["access"] or ""))
+    if it["flags"] is not None:
+        sollf = {f for f in (s.get("flags") or []) if f in ("peer-reviewed", "invited", "international")}
+        if sollf:
+            add("Flags", ", ".join(sorted(sollf)), ", ".join(sorted(it["flags"])) or "–", sollf <= it["flags"])
+    ven = s.get("veranstaltung") or s.get("zeitschrift") or s.get("sammelwerk")
+    if ven and it["quelle"] != "bib":
+        toks = [n2(w) for w in re.findall(r"\w{4,}", ven)]
+        toks = [t for t in toks if t]
+        tx = n2(it["text"])
+        anteil = sum(t in tx for t in toks) / len(toks) if toks else 1
+        add("Veranstaltung/Quelle", ven, "im Zitat gefunden" if anteil >= 0.6 else "nicht im Zitat gefunden", anteil >= 0.6, "hinweis")
+    return ch
+
+
+def soll_abgleich(soll, items):
+    out = []
+    zu = zuordnen(soll, items)
+    for si, s in enumerate(soll):
+        it, how = zu.get(si, (None, ""))
+        if not it:
+            out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"), "status": "fehlt", "wie": "", "checks": []})
+            continue
+        ch = pruefe(s, it, how)
+        fehler = [c for c in ch if not c["ok"] and c["stufe"] == "fehler"]
+        out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"),
+                    "status": "pruefen" if fehler else "ok", "wie": how, "checks": ch,
+                    "gefunden": (it["titel"] or it["text"])[:140]})
+    return out
+
+
+# --------------------------------------------------------------------------- Konsistenz
+def konsistenz(bib_items, pdf_items):
+    fehlt_pdf = []
+    # pdftotext streut "JJJJ NN" (Jahr/Webanzeige) mitten in Zitate; GRIS-Jahr kann vom BibTeX-Jahr abweichen -> nur Titel vergleichen
+    def pdf_n(p):
+        return n2(re.sub(r"\b(?:19|20)\d{2} \d{2}\b", " ", p["text"]))
+    pdf_tx = [pdf_n(p) for p in pdf_items]
+    for b in bib_items:
+        tn = n2(b["titel"])
+        if not any(tn in tx for tx in pdf_tx):
+            fehlt_pdf.append(b)
+    bib_tn = [n2(b["titel"]) for b in bib_items]
+    fehlt_bib = [p for p, tx in zip(pdf_items, pdf_tx) if not any(tn in tx for tn in bib_tn)]
+    return fehlt_pdf, fehlt_bib
+
+
+# --------------------------------------------------------------------------- Bericht
+def rzeile(it):
+    return f"{it['jahr'] or '????'} · {it['typ'] or '—'} · {(it['titel'] or it['text'])[:110]}"
+
+
+def konsole(rep):
+    L = []
+    for q in rep["quellen"]:
+        L += ["", f"=== {q['datei']}  ({q['art']}) : {q['anzahl']} Einträge, Bestand vorher {q['anzahl_alt']} ===",
+              f"  unverändert {q['gleich']} | neu {len(q['neu'])} | entfernt {len(q['entfernt'])} | geändert {len(q['geaendert'])}"]
+        if q["teilexport"]:
+            L.append("  HINWEIS: Upload ist deutlich kleiner als der Bestand -> als Teilexport behandelt, 'entfernt' wird nicht bewertet.")
+        for p in q["probleme"]:
+            L.append(f"  ! {p}")
+        for t, k in (("NEU", "neu"), ("GEÄNDERT", "geaendert"), ("ENTFERNT", "entfernt")):
+            for x in q[k][:25]:
+                if k == "geaendert":
+                    L.append(f"  {t}: {x['neu']}  [{'; '.join(x['was'])}]")
+                else:
+                    L.append(f"  {t}: {x}")
+            if len(q[k]) > 25:
+                L.append(f"  … {len(q[k]) - 25} weitere {t}")
+    L += ["", f"=== Nachtragsliste 2026 (neu_2026.yaml): {rep['soll_ok']} ok, {rep['soll_pruefen']} prüfen, {rep['soll_fehlt']} fehlen noch ==="]
+    sym = {"ok": "OK     ", "pruefen": "PRUEFEN", "fehlt": "FEHLT  "}
+    for s in rep["soll"]:
+        L.append(f"  {sym[s['status']]} {s['id']}: {s['titel'][:80]}" + (f"  [{s['wie']}]" if s["wie"] else ""))
+        for c in s["checks"]:
+            if not c["ok"]:
+                L.append(f"            - {c['feld']}: erwartet '{c['soll']}', GRIS '{c['ist']}'" + ("  (Hinweis)" if c["stufe"] == "hinweis" else ""))
+    if rep["bestand2026"]:
+        b = rep["bestand2026"]
+        L += ["", f"=== Bestand 2026 (gris_2026_stand.yaml): {b['gefunden']} von {b['gesamt']} gefunden ==="]
+        for x in b["weg"]:
+            L.append(f"  FEHLT im Export: {x}")
+    if rep["konsistenz"]:
+        k = rep["konsistenz"]
+        L += ["", f"=== BibTeX <-> PDF: {len(k['bib_ohne_pdf'])} nur in BibTeX, {len(k['pdf_ohne_bib'])} nur im PDF ==="]
+        L += [f"  nur BibTeX: {x}" for x in k["bib_ohne_pdf"][:15]] + [f"  nur PDF:    {x}" for x in k["pdf_ohne_bib"][:15]]
+    return "\n".join(L)
+
+
+CSS = """body{font:13px/1.45 system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f6f7fa;color:#1b1f2a}
+header{background:#1f2f63;color:#fff;padding:10px 18px}header h1{margin:0;font-size:17px;font-weight:600}header a{color:#cdd7ff;font-size:12px;margin-right:12px}
+main{padding:14px 18px;max-width:1300px}h2{font-size:15px;color:#1f2f63;margin:18px 0 6px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d9dde6;margin-bottom:8px}
+th{background:#e9edf6;text-align:left;padding:6px 8px}td{padding:6px 8px;border-top:1px solid #eceff5;vertical-align:top}
+.chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:9px;margin:1px 3px 1px 0}
+.ok{background:#dcfce7;color:#166534}.pr{background:#fef3c7;color:#92400e}.no{background:#fee2e2;color:#991b1b}.in{background:#e6eaf4;color:#333}
+.kpi{display:flex;gap:10px;flex-wrap:wrap}.kpi div{background:#fff;border:1px solid #d9dde6;border-radius:8px;padding:8px 14px}.kpi b{font-size:20px;display:block}
+.sub{color:#667;font-size:12px}"""
+
+
+def h(s):
+    return html.escape(str(s))
+
+
+def html_bericht(rep):
+    o = [f"<!DOCTYPE html><html lang='de'><head><meta charset='utf-8'><title>GRIS Validierung</title><style>{CSS}</style></head><body>",
+         f"<header><h1>GRIS – Validierung des Exports ({h(rep['datum'])})</h1><a href='neu.html'>→ noch nachzutragen</a><a href='index.html'>→ Übersicht</a></header><main>",
+         f"<div class='kpi'><div><b>{rep['soll_ok']}</b>angekommen</div><div><b>{rep['soll_pruefen']}</b>angekommen, prüfen</div>"
+         f"<div><b>{rep['soll_fehlt']}</b>fehlen noch</div></div>"]
+    o.append("<h2>Nachtragsliste 2026</h2><table><tr><th>Status</th><th>Eintrag</th><th>Typ</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
+    cls = {"ok": ("ok", "angekommen"), "pruefen": ("pr", "prüfen"), "fehlt": ("no", "fehlt noch")}
+    for s in rep["soll"]:
+        c, t = cls[s["status"]]
+        ab = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
+                         + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "") for x in s["checks"] if not x["ok"])
+        o.append(f"<tr><td><span class='chip {c}'>{t}</span></td><td><b>{h(s['titel'])}</b><div class='sub'>{h(s['id'])}</div></td>"
+                 f"<td>{h(s['typ'])}</td><td>{h(s['wie'])}</td><td>{ab}</td></tr>")
+    o.append("</table>")
+    for q in rep["quellen"]:
+        o.append(f"<h2>{h(q['datei'])} <span class='sub'>({h(q['art'])}, {q['anzahl']} Einträge, Bestand vorher {q['anzahl_alt']})</span></h2>")
+        o.append(f"<div class='kpi'><div><b>{q['gleich']}</b>unverändert</div><div><b>{len(q['neu'])}</b>neu</div>"
+                 f"<div><b>{len(q['geaendert'])}</b>geändert</div><div><b>{len(q['entfernt'])}</b>entfernt</div></div>")
+        if q["teilexport"]:
+            o.append("<p class='sub'>Upload deutlich kleiner als der Bestand → Teilexport, „entfernt“ wird nicht bewertet.</p>")
+        if q["probleme"]:
+            o.append("<ul>" + "".join(f"<li>{h(p)}</li>" for p in q["probleme"]) + "</ul>")
+        for titel, k in (("Neu seit dem letzten Stand", "neu"), ("Geändert", "geaendert"), ("Entfernt", "entfernt")):
+            if q[k]:
+                o.append(f"<h3 style='font-size:13px'>{titel} ({len(q[k])})</h3><table>")
+                for x in q[k]:
+                    o.append("<tr><td>" + (h(x["neu"]) + f"<div class='sub'>{h('; '.join(x['was']))}</div>" if k == "geaendert" else h(x)) + "</td></tr>")
+                o.append("</table>")
+    b = rep["bestand2026"]
+    if b:
+        o.append(f"<h2>Bestand 2026</h2><p>{b['gefunden']} von {b['gesamt']} Einträgen aus <code>gris_2026_stand.yaml</code> im Export gefunden.</p>")
+        if b["weg"]:
+            o.append("<table>" + "".join(f"<tr><td><span class='chip no'>fehlt im Export</span> {h(x)}</td></tr>" for x in b["weg"]) + "</table>")
+    k = rep["konsistenz"]
+    if k:
+        o.append(f"<h2>BibTeX ↔ PDF</h2><p>{len(k['bib_ohne_pdf'])} nur in BibTeX, {len(k['pdf_ohne_bib'])} nur im PDF.</p><table>")
+        o += [f"<tr><td><span class='chip in'>nur BibTeX</span> {h(x)}</td></tr>" for x in k["bib_ohne_pdf"]]
+        o += [f"<tr><td><span class='chip in'>nur PDF</span> {h(x)}</td></tr>" for x in k["pdf_ohne_bib"]]
+        o.append("</table>")
+    o.append("</main></body></html>")
+    return "\n".join(o)
+
+
+# --------------------------------------------------------------------------- Übernahme
+def uebernehmen(quellen, rep):
+    for q in quellen:
+        if q["art"] == "bib":
+            if q["path"].resolve() != bo.BIB.resolve():
+                shutil.copyfile(q["path"], bo.BIB)
+            print(f"  übernommen: data/gris_export.bib ({len(q['items'])} Einträge)")
+    for q in quellen:
+        if q["art"] == "pdf":
+            if Path(q["raw"]).resolve() != bo.RAW.resolve():
+                shutil.copyfile(q["raw"], bo.RAW)
+            bo.main()
+        elif q["art"] == "xlsx":
+            if len(q["entries"]) < TEIL_EXPORT_ANTEIL * rep["anzahl_bestand"]:
+                print("  Excel ist ein Teilexport -> gris_alle.json bleibt unverändert.")
+                continue
+            for i, e in enumerate(q["entries"], 1):
+                e["nr"] = i
+            bo.OUT_JSON.write_text(json.dumps(q["entries"], ensure_ascii=False, indent=1), encoding="utf-8")
+            bo.OUT_HTML.write_text(bo.build_html(q["entries"]), encoding="utf-8")
+            print(f"  übernommen: data/gris_alle.json + docs/index.html ({len(q['entries'])} Einträge)")
+    p = DATA / "erfasst.json"
+    alt = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    for s in rep["soll"]:
+        if s["status"] in ("ok", "pruefen"):
+            alt[s["id"]] = {"status": s["status"], "seit": alt.get(s["id"], {}).get("seit", HEUTE), "stand": HEUTE,
+                            "offen": [f"{c['feld']}: erwartet {c['soll']}, GRIS {c['ist']}" for c in s["checks"] if not c["ok"] and c["stufe"] == "fehler"]}
+        else:
+            alt.pop(s["id"], None)
+    p.write_text(json.dumps(alt, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  data/erfasst.json fortgeschrieben ({len(alt)} Einträge)")
+    import build_neu
+    build_neu.main()
+
+
+# --------------------------------------------------------------------------- main
+def main():
+    try:
+        sys.stdout.reconfigure(errors="replace")
+    except Exception:
+        pass
+    ap = argparse.ArgumentParser(description="GRIS-Export validieren")
+    ap.add_argument("dateien", nargs="+", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv")
+    ap.add_argument("--uebernehmen", action="store_true", help="Export als neuen Bestand übernehmen + neu.html neu bauen")
+    a = ap.parse_args()
+
+    quellen = [erkenne_und_lies(f) for f in a.dateien]
+    alle_alt = json.loads(bo.OUT_JSON.read_text(encoding="utf-8"))
+    rep = {"datum": HEUTE, "anzahl_bestand": len(alle_alt), "quellen": [], "konsistenz": None, "bestand2026": None}
+
+    for q in quellen:
+        alt = baseline_items(q["art"])
+        nur_neu, entfernt, geaendert, gleich = vergleiche(q["items"], alt)
+        teil = len(q["items"]) < TEIL_EXPORT_ANTEIL * len(alt)
+        rep["quellen"].append({
+            "datei": q["datei"], "art": q["art"], "anzahl": len(q["items"]), "anzahl_alt": len(alt), "gleich": gleich,
+            "neu": [rzeile(x) for x in nur_neu], "entfernt": [] if teil else [rzeile(x) for x in entfernt],
+            "geaendert": [{"neu": rzeile(g["neu"]), "was": g["was"]} for g in geaendert],
+            "teilexport": teil, "probleme": q["probleme"]})
+        q["_neu_items"] = nur_neu + [g["neu"] for g in geaendert]
+
+    # Soll-Abgleich gegen die Vereinigung aller hochgeladenen Quellen (beste Quelle gewinnt: pdf/xlsx vor bib)
+    soll = yaml.safe_load((DATA / "neu_2026.yaml").read_text(encoding="utf-8")).get("eintraege") or []
+    rang = {"pdf": 0, "xlsx": 0, "bib": 1}
+    items = [it for q in sorted(quellen, key=lambda q: rang[q["art"]]) for it in q["items"]]
+    ergebnis = soll_abgleich(soll, items)
+    # Wenn BibTeX und PDF vorliegen: Autor*innen zusätzlich über BibTeX prüfen
+    bibs = [q for q in quellen if q["art"] == "bib"]
+    if bibs and len(quellen) > 1:
+        for s, r in zip(soll, ergebnis):
+            if r["status"] != "fehlt":
+                it, how = zuordnen([s], bibs[0]["items"]).get(0, (None, ""))
+                if it and it["autoren"]:
+                    aut = [c for c in pruefe(s, it, how) if c["feld"] == "Autor*innen"]
+                    r["checks"] += [dict(c, feld="Autor*innen (BibTeX)") for c in aut]
+                    if any(not c["ok"] for c in aut):
+                        r["status"] = "pruefen"
+    rep["soll"] = ergebnis
+    rep["soll_ok"] = sum(r["status"] == "ok" for r in ergebnis)
+    rep["soll_pruefen"] = sum(r["status"] == "pruefen" for r in ergebnis)
+    rep["soll_fehlt"] = sum(r["status"] == "fehlt" for r in ergebnis)
+
+    # Bestand 2026 noch vollständig?
+    st_p = DATA / "gris_2026_stand.yaml"
+    if st_p.exists() and any(not q["teilexport"] for q in rep["quellen"]):
+        stand = yaml.safe_load(st_p.read_text(encoding="utf-8")).get("eintraege") or []
+        weg = [soll_titel(s) for s in stand if not finde(s, items)[0]]
+        rep["bestand2026"] = {"gesamt": len(stand), "gefunden": len(stand) - len(weg), "weg": weg}
+
+    # BibTeX <-> PDF
+    pdfq = [q for q in quellen if q["art"] in ("pdf", "xlsx")]
+    if bibs and pdfq:
+        fb, fp = konsistenz(bibs[0]["items"], pdfq[0]["items"])
+        rep["konsistenz"] = {"bib_ohne_pdf": [rzeile(x) for x in fb], "pdf_ohne_bib": [rzeile(x) for x in fp]}
+
+    print(konsole(rep))
+    (DATA / "validierung.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "docs" / "validierung.html").write_text(html_bericht(rep), encoding="utf-8")
+    print("\n-> docs/validierung.html, data/validierung.json")
+    if a.uebernehmen:
+        print("\nÜbernahme:")
+        uebernehmen(quellen, rep)
+    else:
+        print("(Zum Übernehmen als neuen Bestand: gleiche Dateien nochmal mit --uebernehmen)")
+
+
+if __name__ == "__main__":
+    main()
