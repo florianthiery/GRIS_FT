@@ -14,6 +14,7 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 | `docs/index.html` | Filterbare Übersicht (Jahr, Typ, Flag, Access, DOI, Volltext, Matrix Jahr x Typ, CSV-Export) |
 | `py/build_overview.py` | Baut JSON und HTML neu: `pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py` |
 | `py/build_neu.py` | Baut `docs/neu.html` (Nachtragsliste 2026 nach Kategorien, Kacheln/Tabelle, cmd-Befehle): `python py\\build_neu.py` |
+| `data/export/` | **Hier die frischen GRIS-Exporte ablegen** (`gris.bib`, `Research_Information_System.xlsx`), vorhandene Dateien einfach ersetzen |
 | `py/validate.py` | **Validator**: neuer BibTeX/PDF/Excel-Export gegen Bestand und `neu_2026.yaml` prüfen (neu/entfernt/geändert, angekommen/fehlt noch, Feldkontrolle) → `docs/validierung.html` |
 | `data/erfasst.json` | Vom Validator geführt: welche Nachträge laut Export in GRIS angekommen sind |
 | `py/fetch_repo_meta.py` | Holt GitHub-Metadaten für URLs in `neu_2026.yaml` nach `data/repo_meta.json` |
@@ -58,17 +59,19 @@ python py\build_neu.py
 cd /d C:\git\GRIS_FT && git pull && pip install pyyaml requests openpyxl && python py\fetch_repo_meta.py && python py\build_neu.py
 ```
 
-**Neuen GRIS-Export prüfen (Validator)** – Dateien in beliebiger Kombination (`.bib`/`.txt` BibTeX, `.pdf`, `.xlsx`, `.csv`)
+**Neuen GRIS-Export prüfen (Validator)** – die beiden Exportdateien aus GRIS in `data\export\` ersetzen (`gris.bib` und `Research_Information_System.xlsx`, optional `Research_Information_System.pdf`), dann:
 
 ```
-cd /d C:\git\GRIS_FT && python py\validate.py C:\Users\DEINNAME\Downloads\gris.txt C:\Users\DEINNAME\Downloads\Research_Information_System.pdf && start docs\validierung.html
+cd /d C:\git\GRIS_FT && python py\validate.py && start docs\validierung.html
 ```
 
-**Export prüfen und als neuen Bestand übernehmen** (aktualisiert `gris_export.bib`, `gris_alle.json`, `index.html`, `erfasst.json`, `neu.html`)
+**Export prüfen und als neuen Bestand übernehmen** (aktualisiert `gris_export.bib`, `gris_alle.json`, `index.html`, `erfasst.json`, `neu.html`) und ins Repo schieben
 
 ```
-cd /d C:\git\GRIS_FT && python py\validate.py C:\Users\DEINNAME\Downloads\gris.txt C:\Users\DEINNAME\Downloads\Research_Information_System.pdf --uebernehmen
+cd /d C:\git\GRIS_FT && python py\validate.py --uebernehmen && git add -A && git commit -m "GRIS: Stand aktualisiert" && git push
 ```
+
+Dateien aus einem anderen Ordner gehen auch: `python py\validate.py C:\Pfad\gris.txt C:\Pfad\Research_Information_System.xlsx`
 
 **GRIS-Gesamtübersicht ohne Validierung neu bauen** (BibTeX nach `data\gris_export.bib` kopieren)
 

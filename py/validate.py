@@ -9,6 +9,7 @@ Prüft
   4. Interne Konsistenz (BibTeX vs. PDF, doppelte Cite-Keys, Einträge ohne Jahr/DOI ...)
 
 Aufruf (Windows cmd, im Repo-Root), Dateien in beliebiger Kombination:
+    python py\\validate.py                      (nimmt data\\export\\gris.bib + Research_Information_System.xlsx)
     python py\\validate.py gris.txt Research_Information_System.pdf
     python py\\validate.py export.xlsx
 Mit --uebernehmen wird der Export zum neuen Bestand (gris_export.bib, gris_alle.json, index.html),
@@ -545,10 +546,17 @@ def main():
     except Exception:
         pass
     ap = argparse.ArgumentParser(description="GRIS-Export validieren")
-    ap.add_argument("dateien", nargs="+", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv")
+    ap.add_argument("dateien", nargs="*", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv; "
+                    "ohne Angabe: data/export/gris.bib + data/export/Research_Information_System.xlsx")
     ap.add_argument("--uebernehmen", action="store_true", help="Export als neuen Bestand übernehmen + neu.html neu bauen")
     a = ap.parse_args()
 
+    if not a.dateien:
+        a.dateien = [str(p) for p in (DATA / "export" / "gris.bib", DATA / "export" / "Research_Information_System.xlsx",
+                                      DATA / "export" / "Research_Information_System.pdf") if p.exists()]
+        if not a.dateien:
+            sys.exit("Keine Dateien angegeben und data/export/ ist leer.")
+        print("Eingabe aus data/export/: " + ", ".join(Path(f).name for f in a.dateien))
     quellen = [erkenne_und_lies(f) for f in a.dateien]
     alle_alt = json.loads(bo.OUT_JSON.read_text(encoding="utf-8"))
     rep = {"datum": HEUTE, "anzahl_bestand": len(alle_alt), "quellen": [], "konsistenz": None, "bestand2026": None}
