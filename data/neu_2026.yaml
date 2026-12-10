@@ -60,3 +60,35 @@ eintraege:
     beschreibung: "Pure-Python reasoner for the Academic Meta Tool ontology: n-ary role-chain inference with six fuzzy-logic operators, SHACL validation, export to RDF/Turtle, Neo4j Cypher, CSV and interactive HTML graph."
     gehoert_zu: Alpaca FAIR Framework
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: leiza2026-samian-amt
+    typ: Daten/Software
+    titel: "samian-amt: Potform, carrier, centre, actor"
+    untertitel: "A small AMT domain model with role-chain reasoning (working draft)"
+    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    jahr: 2026
+    version: v0.24.0   # laut CHANGELOG.md; kein GitHub-Release/Tag
+    url: https://github.com/leiza-scit/samian-amt
+    lizenz: "?"   # keine LICENSE-Datei im Repo
+    beschreibung: "A deliberately small AMT domain model for the chain Potform - InformationCarrier - ProductionCentre - Actor and the role-chain reasoning on top of it, with the weight rule of the source paper and three real chains from the Samian Research data. Documented as GitHub Pages."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: leiza2026-caa2026-alligator
+    typ: Daten/Software
+    titel: "CAA2026-alligator: Alligator seriation output as RDF knowledge graph with Allen's interval algebra"
+    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    jahr: 2026
+    url: https://github.com/leiza-scit/CAA2026-alligator
+    lizenz: MIT
+    beschreibung: "Converts Alligator seriation output for Arretine ware (terra sigillata) find-spots into a standards-compliant RDF knowledge graph (CIDOC-CRM, GeoSPARQL, OWL-Time), groups sites into shared period clusters and derives temporal cluster analyses with Allen's interval algebra. Accompanies a CAA 2026 contribution."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: leiza2026-caa2026-amt
+    typ: Daten/Software
+    titel: "CAA2026-amt: Potter Attribution @ AMT"
+    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    jahr: 2026
+    url: https://github.com/leiza-scit/CAA2026-amt
+    lizenz: MIT
+    beschreibung: "Jupyter notebook and web demo (README leer, Beschreibung aus Seitentitel und Dateien abgeleitet / bitte prüfen) for potter attribution with the Academic Meta Tool (AMT), accompanying a CAA 2026 contribution."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
