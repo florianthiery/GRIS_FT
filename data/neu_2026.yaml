@@ -586,7 +586,7 @@ eintraege:
 
   - id: n4o2026-derse26-poster-twosides
     typ: Posterpräsentation
-    autoren: [Florian Thiery, Lutz Schubert, Fiona Schenk]
+    autoren: [Florian Thiery, Fiona Schenk, Lutz Schubert]
     titel: "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research"
     jahr: 2026
     veranstaltung: "deRSE26 - 6th Conference for Research Software Engineering in Germany"
