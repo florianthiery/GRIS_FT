@@ -288,6 +288,8 @@ def vergleiche(neu, alt):
 # --------------------------------------------------------------------------- Soll-Abgleich
 def soll_titel(s):
     t = s.get("titel", "")
+    if s.get("typ") == "Vorlesung":   # GRIS-Zitat der Vorlesung enthält den Untertitel nicht
+        return t
     return t + (": " + s["untertitel"] if s.get("untertitel") else "")
 
 
@@ -417,7 +419,11 @@ def pruefe(s, it, how):
         sollf = {f for f in (s.get("flags") or []) if f in ("peer-reviewed", "invited", "international")}
         if sollf:
             add("Flags", ", ".join(sorted(sollf)), ", ".join(sorted(it["flags"])) or "–", sollf <= it["flags"])
-    ven = s.get("veranstaltung") or s.get("zeitschrift") or s.get("sammelwerk")
+    if s.get("typ") == "Vorlesung" and it["quelle"] != "bib":   # Zitat: Autor. Jahr. "Titel." Einrichtung, Ort. Semester.
+        for feld, label in (("ort", "Einrichtung/Ort"), ("semester", "Semester")):
+            if s.get(feld):
+                add(label, s[feld], "im Zitat gefunden" if n2(s[feld]) in n2(it["text"]) else "nicht im Zitat gefunden", n2(s[feld]) in n2(it["text"]))
+    ven = None if s.get("typ") == "Vorlesung" else (s.get("veranstaltung") or s.get("zeitschrift") or s.get("sammelwerk"))
     if ven and it["quelle"] != "bib":
         toks = [n2(w) for w in re.findall(r"\w{4,}", ven)]
         toks = [t for t in toks if t]

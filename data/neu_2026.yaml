@@ -210,7 +210,8 @@ eintraege:
     untertitel: "Part I: From Tables to Linked Data, Part II: Knowledge graphs as a bridge"
     jahr: 2026
     veranstaltung: "International Research School - MOSAIC: Research Data Management in Archaeology"
-    ort: "ROOTS Cluster, Christian-Albrechts-Universität zu Kiel, Kiel"   # ? Schreibweise der Einrichtung bestätigen
+    ort: "Christian-Albrechts Universität zu Kiel, Kiel"   # so in GRIS
+    semester: "Wintersemester 2026/27"
     datum: "2026-12-04"
     url: https://www.uni-kiel.de/de/cluster-roots/detailansicht/news/international-research-school-mosaic
     notiz: "Lecture (Winter School, Teilnehmende: ROOTS Kiel, Winter School Participants). N4O-Quartalsbericht, Kategorie FDM. Maske Vorlesung noch nicht gesehen, Felder vorläufig."
@@ -741,6 +742,7 @@ eintraege:
     jahr: 2026
     veranstaltung: "Modelling in Theory and Practice: Negotiating Object Description Between Standards and Local Features - Perspectives from NFDI4Objects"
     ort: "Universität zu Köln, Köln"
+    semester: "Sommersemester 2026"
     datum: "2026-04-21"
     notiz: "Lehrveranstaltung Universität zu Köln mit Prof. Dr. Øyvind Eide und Lukas Lammers M.Sc. (Gastvortrag). N4O-Quartalsbericht. Maske Vorlesung noch nicht gesehen, Felder vorläufig."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
