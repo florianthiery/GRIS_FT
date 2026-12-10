@@ -43,8 +43,7 @@ eintraege:
     datum: 2026-11-11
     flags: [invited, international]
     webanzeige: "02"
-    status: pruefen
-    hinweis: 'PDF-Zitation zeigt "fatten" statt "flatten" (Ligatur-Verlust beim PDF-Export); im BibTeX korrekt. Im GRIS-Feld Titel prüfen.'
+    status: erfasst   # "fatten" war ein Ligatur-Fehler des PDF-Exports; Excel/BibTeX zeigen "flatten" (geprüft 2026-12-10)
 
   - id: mempel2026-ai-days
     typ: Konferenzbeitrag
