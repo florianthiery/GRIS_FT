@@ -36,6 +36,17 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 
 ## Befehle (Windows cmd, je eine Zeile)
 
+**Schnellübersicht** (Details und die Befehle selbst folgen darunter)
+
+| Ich will … | Befehl-Abschnitt |
+|---|---|
+| nachtragbare Einträge ansehen | „Seiten lokal öffnen“ (`docs\neu.html`, `docs\index.html`) |
+| `neu_2026.yaml` geändert, Seite neu bauen | „Nachtragsseite neu bauen“ |
+| eigenen neuen GRIS-Export prüfen | „Neuen GRIS-Export prüfen (Validator)“ |
+| eigenen Export als Bestand übernehmen + pushen | „Export prüfen und als neuen Bestand übernehmen“ |
+| Export einer weiteren Person (z. B. Allard) in die Gesamtansicht | „Weitere Person in die Gesamtansicht“ |
+
+
 Immer im Repo-Ordner `C:\git\GRIS_FT` arbeiten.
 
 **Neuesten Stand holen**
@@ -79,12 +90,12 @@ Dateien aus einem anderen Ordner gehen auch: `python py\validate.py C:\Pfad\gris
 **Weitere Person in die Gesamtansicht** (z. B. Allard Mees: `Research_Information_System.xlsx`, optional `gris.bib` nach `data\export\AllardMees\` legen; Einträge mit gleichem Titel und Jahr werden zu einem Eintrag mit mehreren Personen zusammengeführt) und ins Repo schieben
 
 ```
-cd /d C:\git\GRIS_FT && python py\personen.py && git add -A && git commit -m "GRIS: Personen aktualisiert" && git push
+cd /d C:\git\GRIS_FT && git pull && python py\personen.py && git add -A && git commit -m "GRIS: Personen aktualisiert" && git push
 ```
 
 Neue Person: Eintrag in `data\personen.yaml` ergänzen (id = Ordnername, Kürzel, Name) und Ordner anlegen.
 
-**GRIS-Gesamtübersicht ohne Validierung neu bauen** (BibTeX nach `data\gris_export.bib` kopieren)
+**GRIS-Gesamtübersicht aus dem PDF neu bauen** (Sonderfall: BibTeX nach `data\gris_export.bib` kopieren; Achtung: ersetzt `gris_alle.json` durch den PDF-Stand, normalerweise stattdessen `validate.py --uebernehmen` mit der xlsx nehmen)
 
 ```
 pdftotext Research_Information_System.pdf data\_raw.txt && python py\build_overview.py
