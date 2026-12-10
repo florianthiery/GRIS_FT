@@ -128,8 +128,7 @@ eintraege:
     datum: 2026-05-13 bis 2026-05-17
     flags: [invited, international]
     webanzeige: "02"
-    status: pruefen
-    hinweis: 'PDF zeigt "Méthodies" statt "Méthodes" (Tippfehler im GRIS-Titel, steht so auch im BibTeX).'
+    status: erfasst   # "Méthodies" im Titel bewusst so gelassen (Flo, 2026-12-10)
 
   - id: cramer2026-qskos-wiesbaden
     typ: Posterpräsentation
@@ -167,8 +166,7 @@ eintraege:
     flags: [peer-reviewed]
     access: closed
     webanzeige: "02"
-    status: pruefen
-    hinweis: 'Titel "Dater le conquête" (grammatisch: "la conquête") – steht so im GRIS und im BibTeX.'
+    status: erfasst   # "Dater le conquête" bewusst so gelassen (Flo, 2026-12-10)
 
   - id: mees2026-networking-empire
     typ: Zeitschriftenaufsatz
