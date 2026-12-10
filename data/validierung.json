@@ -1,20 +1,14 @@
 {
  "datum": "2026-12-10",
- "anzahl_bestand": 269,
+ "anzahl_bestand": 274,
  "quellen": [
   {
    "datei": "gris.bib",
    "art": "bib",
    "anzahl": 274,
-   "anzahl_alt": 269,
-   "gleich": 269,
-   "neu": [
-    "2026 · — · RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
-    "2026 · — · Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Informat",
-    "2026 · — · Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeologi",
-    "2026 · — · Bridging Humanities and Geosciences",
-    "2026 · — · Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowle"
-   ],
+   "anzahl_alt": 274,
+   "gleich": 274,
+   "neu": [],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -26,15 +20,9 @@
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
    "anzahl": 274,
-   "anzahl_alt": 269,
-   "gleich": 269,
-   "neu": [
-    "2026 · Posterpräsentation · RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
-    "2026 · Posterpräsentation · Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Informat",
-    "2026 · Posterpräsentation · Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeologi",
-    "2026 · Vorlesung · Bridging Humanities and Geosciences",
-    "2026 · Vorlesung · Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowle"
-   ],
+   "anzahl_alt": 274,
+   "gleich": 274,
+   "neu": [],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,

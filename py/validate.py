@@ -479,7 +479,34 @@ th{background:#e9edf6;text-align:left;padding:6px 8px}td{padding:6px 8px;border-
 .chip{display:inline-block;font-size:11px;padding:1px 8px;border-radius:9px;margin:1px 3px 1px 0}
 .ok{background:#dcfce7;color:#166534}.pr{background:#fef3c7;color:#92400e}.no{background:#fee2e2;color:#991b1b}.in{background:#e6eaf4;color:#333}
 .kpi{display:flex;gap:10px;flex-wrap:wrap}.kpi div{background:#fff;border:1px solid #d9dde6;border-radius:8px;padding:8px 14px}.kpi b{font-size:20px;display:block}
-.sub{color:#667;font-size:12px}"""
+.sub{color:#667;font-size:12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fff;border:1px solid #d9dde6;border-radius:6px;padding:8px 10px;margin-bottom:10px}
+.bar label{display:flex;flex-direction:column;font-size:12px;color:#555;gap:2px}
+button{padding:4px 9px;border:1px solid #b9c0cf;background:#fff;border-radius:4px;cursor:pointer}button.sb:not(.on){opacity:.45}
+select,input[type=search]{padding:4px 6px;border:1px solid #b9c0cf;border-radius:4px;font-size:13px}
+details.st{background:#fff;border:1px solid #d9dde6;border-radius:6px;margin-bottom:10px}details.st>summary{padding:8px 10px;cursor:pointer;font-weight:600}
+details.st table{margin:0;border:0}"""
+
+FILTER_JS = """<script>
+const sel = new Set(["pruefen","fehlt","ok"]);
+const q = id => document.getElementById(id);
+function filt(){
+  const t = q('ft').value, s = q('fq').value.trim().toLowerCase();
+  const cnt = {pruefen:0, fehlt:0, ok:0}, tot = {pruefen:0, fehlt:0, ok:0};
+  document.querySelectorAll('tr.r').forEach(r => {
+    const st = r.dataset.s; tot[st]++;
+    const show = sel.has(st) && (!t || r.dataset.t === t) && (!s || r.innerText.toLowerCase().includes(s));
+    r.style.display = show ? '' : 'none'; if (show) cnt[st]++;
+  });
+  document.querySelectorAll('.n').forEach(e => { const k = e.dataset.n; e.textContent = (cnt[k] === tot[k] ? tot[k] : cnt[k] + ' / ' + tot[k]); });
+  document.querySelectorAll('details.st').forEach(d => d.style.display = sel.has(d.dataset.s) && cnt[d.dataset.s] > 0 ? '' : 'none');
+  q('fc').textContent = (cnt.pruefen + cnt.fehlt + cnt.ok) + ' von ' + (tot.pruefen + tot.fehlt + tot.ok) + ' angezeigt';
+}
+document.querySelectorAll('button.sb').forEach(b => b.onclick = () => { const k = b.dataset.s; sel.has(k) ? sel.delete(k) : sel.add(k); b.classList.toggle('on', sel.has(k)); filt(); });
+q('ft').onchange = filt; q('fq').oninput = filt;
+q('fr').onclick = () => { sel.clear(); ['pruefen','fehlt','ok'].forEach(k => sel.add(k)); document.querySelectorAll('button.sb').forEach(b => b.classList.add('on')); q('ft').value = ''; q('fq').value = ''; filt(); };
+filt();
+</script>"""
 
 
 def h(s):
@@ -491,15 +518,27 @@ def html_bericht(rep):
          f"<header><h1>GRIS – Validierung des Exports ({h(rep['datum'])})</h1><a href='neu.html'>→ noch nachzutragen</a><a href='index.html'>→ Übersicht</a></header><main>",
          f"<div class='kpi'><div><b>{rep['soll_ok']}</b>angekommen</div><div><b>{rep['soll_pruefen']}</b>angekommen, prüfen</div>"
          f"<div><b>{rep['soll_fehlt']}</b>fehlen noch</div></div>"]
-    o.append("<h2>Nachtragsliste 2026</h2><table><tr><th>Status</th><th>Eintrag</th><th>Typ</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
     cls = {"ok": ("ok", "angekommen"), "pruefen": ("pr", "prüfen"), "fehlt": ("no", "fehlt noch")}
-    for s in rep["soll"]:
-        c, t = cls[s["status"]]
-        ab = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
-                         + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "") for x in s["checks"] if not x["ok"])
-        o.append(f"<tr><td><span class='chip {c}'>{t}</span></td><td><b>{h(s['titel'])}</b><div class='sub'>{h(s['id'])}</div></td>"
-                 f"<td>{h(s['typ'])}</td><td>{h(s['wie'])}</td><td>{ab}</td></tr>")
-    o.append("</table>")
+    reihe = [("pruefen", "Angekommen, bitte prüfen", True), ("fehlt", "Fehlt noch", True), ("ok", "Angekommen", False)]
+    typen = sorted({s["typ"] or "" for s in rep["soll"]})
+    o.append("<h2>Nachtragsliste 2026</h2>")
+    o.append("<div class='bar'><span>Status:</span>" +
+             "".join(f"<button class='sb on' data-s='{k}'><span class='chip {cls[k][0]}'>{cls[k][1]}</span> <span class='n' data-n='{k}'></span></button>" for k, _, _ in reihe) +
+             "<label>Typ <select id='ft'><option value=''>alle</option>" + "".join(f"<option>{h(t)}</option>" for t in typen) + "</select></label>"
+             "<label>Suche <input type='search' id='fq' placeholder='Titel, ID, Abweichung …'></label>"
+             "<button id='fr'>Zurücksetzen</button><span class='sub' id='fc'></span></div>")
+    for k, titel, offen in reihe:
+        rows = [s for s in rep["soll"] if s["status"] == k]
+        c, t = cls[k]
+        o.append(f"<details class='st' data-s='{k}'{' open' if offen else ''}><summary><span class='chip {c}'>{t}</span> {h(titel)} <span class='sub n' data-n='{k}'></span></summary>")
+        o.append("<table><tr><th>Eintrag</th><th>Typ</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
+        for s_ in rows:
+            ab = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
+                             + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "") for x in s_["checks"] if not x["ok"])
+            o.append(f"<tr class='r' data-s='{k}' data-t='{h(s_['typ'] or '')}'><td><b>{h(s_['titel'])}</b><div class='sub'>{h(s_['id'])}</div></td>"
+                     f"<td>{h(s_['typ'])}</td><td>{h(s_['wie'])}</td><td>{ab}</td></tr>")
+        o.append("</table></details>")
+    o.append(FILTER_JS)
     for q in rep["quellen"]:
         o.append(f"<h2>{h(q['datei'])} <span class='sub'>({h(q['art'])}, {q['anzahl']} Einträge, Bestand vorher {q['anzahl_alt']})</span></h2>")
         o.append(f"<div class='kpi'><div><b>{q['gleich']}</b>unverändert</div><div><b>{len(q['neu'])}</b>neu</div>"
