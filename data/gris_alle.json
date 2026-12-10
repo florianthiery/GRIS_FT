@@ -3351,8 +3351,8 @@
   "doi": "10.5281/zenodo.18175408",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen",
   "serie": "tagungsbandfossgiskonferenz",
   "nr": 182
  },
@@ -4047,8 +4047,8 @@
   "doi": "10.24407/KXP:197468637X",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland",
   "serie": "tagungsbandderdtageindresden",
   "nr": 220
  },
@@ -4991,8 +4991,8 @@
   "doi": "10.24407/KXP:1974687031",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "From Pocket to Knowledge Graph: Low-Cost 3D Capturing with Smartphones and Semantic FAIR Modelling in the SquirrelBase",
   "serie": "tagungsbandderdtageindresden",
   "nr": 271
  },
@@ -5122,8 +5122,8 @@
   "doi": "10.5281/zenodo.18957128",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
   "serie": "caadigitalhorizons",
   "nr": 278
  },
