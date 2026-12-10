@@ -113,3 +113,38 @@ eintraege:
     url: https://github.com/leiza-rse/IPSDatedSites
     lizenz: "MIT (Code), CC BY 4.0 (Daten)"
     beschreibung: "Exports the dating of archaeological findspots by samian potters' stamps from the Samian Research / IPS database into RDF (CIDOC CRM, OWL-Time, PROV-O) and reconstructs the published figure from that RDF by SPARQL; the round-trip reconstruction serves as the completeness test of the model."
+
+  - id: n4o2026-wikibase-static
+    typ: Daten/Software
+    titel: "wikibase-static: Static, read-only HTML demonstrators for Wikibase instances"
+    autoren: [Florian Thiery]
+    jahr: 2026
+    version: v0.33.0   # neuester Tag (CITATION.cff nennt noch 0.29.0)
+    url: https://github.com/n4o-rse/wikibase-static
+    lizenz: MIT
+    beschreibung: "Archives an existing Wikibase (for example on Wikibase Cloud) through its public API, or builds a dummy Wikibase from CSV, and publishes it as a static site that looks and navigates like a Wikibase, with search, maps and an in-browser SPARQL page, deployable on GitHub Pages."
+    notiz: "Keine eigene DOI/Zenodo-Version gefunden."
+
+  - id: n4o2026-oer-sparqling-archaeology
+    typ: Daten/Software
+    titel: "SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice"
+    untertitel: "Examples from NFDI4Objects Task Area 2, TRAIL 2.5 and 2.8"
+    autoren: [Florian Thiery]
+    jahr: 2026
+    version: v0.9.1
+    doi: 10.5281/zenodo.19650452   # ? Concept- oder Versions-DOI nicht geprüft
+    url: https://n4o-rse.github.io/oer-001-sparqling-archaeology/
+    lizenz: "CC BY-SA 4.0 (Inhalt), MIT (Code)"
+    beschreibung: "An Open Educational Resource (OER) introducing archaeologists to the practical use of archaeological Knowledge Graphs: querying, analysing and visualising Linked Open Data with SPARQL, Python and QGIS (Wikidata, NFDI4Objects Knowledge Graph), fuzzy reasoning with the Academic Meta Tool (AMT) and the SPARQLing Unicorn QGIS plugin."
+    notiz: "Repository: https://github.com/n4o-rse/oer-001-sparqling-archaeology (Release 2026-04-19)."
+
+  - id: n4o2026-ta2-prov-tools-services-matrix
+    typ: Daten/Software
+    titel: "Matrix: Tools und Services für Sammlungs- und Provenienzforschung"
+    autoren: [Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lang, Florian Thiery, Sarah Wagner, Gabriele Zöllner]   # Reihenfolge laut CITATION.cff (alphabetisch) - ggf. anpassen
+    jahr: 2026
+    version: v2.0
+    doi: 10.5281/zenodo.17151594   # Concept-DOI (Version 1 = 10.5281/zenodo.17151595)
+    url: https://github.com/n4o-rse/ta2-prov-tools-services-matrix
+    lizenz: "CC BY 4.0 (Daten), MIT (Code)"
+    beschreibung: "Catalogue of services and tools for research collections and provenance research (version 2: 276 entries, eight resource types, seven contexts), compiled by the Temporary Working Group 'Services and Tools for Research Collections and Provenance Research' in NFDI4Objects."
