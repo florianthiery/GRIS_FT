@@ -277,13 +277,29 @@ def soll_titel(s):
     return t + (": " + s["untertitel"] if s.get("untertitel") else "")
 
 
+_TYP_BESTAND = None
+
+
+def typ_im_bestand(titel):
+    """Ressourcentyp eines Titels laut zuletzt übernommenem Bestand (für bib-Einträge, die keinen Typ tragen)."""
+    global _TYP_BESTAND
+    if _TYP_BESTAND is None:
+        _TYP_BESTAND = {}
+        try:
+            for e in json.loads(bo.OUT_JSON.read_text(encoding="utf-8")):
+                _TYP_BESTAND.setdefault(n2(zitat_titel(e["zitation"])), set()).add(e["typ"])
+        except Exception:
+            pass
+    t = _TYP_BESTAND.get(n2(titel), set())
+    return next(iter(t)) if len(t) == 1 else ""
+
+
 def kandidaten(s, items):
     """Alle plausiblen Treffer eines Soll-Eintrags: Liste (Score, Index, Art)."""
     doi = clean_doi(s.get("doi", ""))
     tn, kopf = n2(soll_titel(s)), n2(s.get("titel", "").split(":")[0])
     jahr = s.get("jahr")
     out = []
-    mit_typ = {n2(x["titel"]) for x in items if x["typ"] and x["titel"]}   # Titel, die eine Quelle mit Ressourcentyp (xlsx/pdf) kennt
     for i, it in enumerate(items):
         tx = n2(it["text"])
         ti = n2(it["titel"])
@@ -294,7 +310,8 @@ def kandidaten(s, items):
         elif tn and tn in tx:
             # gleicher Titel, aber anderes Jahr UND anderer Ressourcentyp (ohne DOI-Treffer): anderer Beitrag
             # (z. B. Vortrag 2025 vs. Tagungsband-Beitrag 2026, oder Poster einer anderen Veranstaltung) -> kein Treffer
-            if not ok_jahr and s.get("typ") and ((it["typ"] and it["typ"] != s["typ"]) or (not it["typ"] and n2(it["titel"]) in mit_typ)):
+            it_typ = it["typ"] or typ_im_bestand(it["titel"])
+            if not ok_jahr and s.get("typ") and it_typ and it_typ != s["typ"]:
                 continue
             sc, h = 0.98, "Titel"
         elif ok_jahr and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
@@ -612,7 +629,8 @@ def main():
 
     # BibTeX <-> PDF
     pdfq = [q for q in quellen if q["art"] in ("pdf", "xlsx")]
-    if bibs and pdfq:
+    teil = {q["datei"] for q in rep["quellen"] if q["teilexport"]}
+    if bibs and pdfq and pdfq[0]["datei"] not in teil and bibs[0]["datei"] not in teil:
         fb, fp = konsistenz(bibs[0]["items"], pdfq[0]["items"])
         rep["konsistenz"] = {"bib_ohne_pdf": [rzeile(x) for x in fb], "pdf_ohne_bib": [rzeile(x) for x in fp]}
 
