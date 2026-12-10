@@ -238,8 +238,55 @@ def ansicht(entries):
     return entries
 
 
+PERSONEN_YAML = ROOT / "data" / "personen.yaml"
+PERSONEN_DIR = ROOT / "data" / "personen"
+
+
+def lade_personen():
+    import yaml
+    if not PERSONEN_YAML.exists():
+        return [{"id": "FlorianThiery", "kuerzel": "FT", "name": "Florian Thiery", "hauptperson": True}]
+    return yaml.safe_load(PERSONEN_YAML.read_text(encoding="utf-8"))["personen"]
+
+
+def hauptperson():
+    return next((p["id"] for p in lade_personen() if p.get("hauptperson")), lade_personen()[0]["id"])
+
+
+def _eintrag_key(e):
+    m = re.search(r'"(.+?)"', e["zitation"])
+    t = norm(m.group(1)) if m else norm(e["zitation"])[:100]
+    return (t, e.get("jahr"))
+
+
+def zusammenfuehren(entries):
+    """Hauptperson-Einträge + Einträge der übrigen Personen (data/personen/<id>.json);
+    gleicher Titel + Jahr = derselbe Eintrag (laut GRIS-Export identisch) -> ein Eintrag mit mehreren Personen."""
+    haupt = hauptperson()
+    for e in entries:
+        e["personen"] = [haupt]
+    index = {_eintrag_key(e): e for e in entries}
+    nr = max([e.get("nr", 0) for e in entries] + [0])
+    for pr in lade_personen():
+        f = PERSONEN_DIR / (pr["id"] + ".json")
+        if pr["id"] == haupt or not f.exists():
+            continue
+        for e in json.loads(f.read_text(encoding="utf-8")):
+            k = _eintrag_key(e)
+            if k in index:
+                if pr["id"] not in index[k]["personen"]:
+                    index[k]["personen"].append(pr["id"])
+            else:
+                nr += 1
+                e["nr"], e["personen"] = nr, [pr["id"]]
+                entries.append(e)
+                index[k] = e
+    return entries
+
+
 def build_html(entries):
-    entries = ansicht(entries)
+    entries = ansicht(zusammenfuehren(entries))
+    personen = lade_personen()
     years = sorted({e["jahr"] for e in entries if e["jahr"]}, reverse=True)
     aut = Counter(a for e in entries for a in e["autoren"])
     quel = Counter(e["quelle"] for e in entries if e["quelle"])
@@ -255,6 +302,7 @@ def build_html(entries):
                .replace("/*YEARS*/[]", json.dumps(years))
                .replace("/*TYPES*/[]", json.dumps(types, ensure_ascii=False))
                .replace("/*ACCESS*/[]", json.dumps(accesses))
+               .replace("/*PERSONEN*/[]", json.dumps(personen, ensure_ascii=False))
                .replace("/*TYPEN*/{}", json.dumps(RESSOURCENTYP_BAUM, ensure_ascii=False))
                .replace("/*AUTOREN*/[]", json.dumps(aut.most_common(), ensure_ascii=False))
                .replace("/*QUELLEN*/[]", json.dumps(quel.most_common(), ensure_ascii=False)))

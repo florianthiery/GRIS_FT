@@ -53,6 +53,7 @@
 <header style="display:flex;gap:16px;align-items:baseline"><h1>Research Information System – Florian Thiery <small id="sub"></small></h1><a href="neu.html" style="color:#cdd7ff;font-size:12px">→ noch nachzutragen (2026)</a></header>
 <main>
   <div class="bar">
+    <label id="lPers" style="display:none">Person <select id="fPers"></select></label>
     <label>Jahr von <select id="fVon"></select></label>
     <label>Jahr bis <select id="fBis"></select></label>
     <label>Gruppe <select id="fGrp"><option value="">alle</option></select></label>
@@ -100,7 +101,9 @@ const ACCESS = /*ACCESS*/[];
 const TYPEN = /*TYPEN*/{};
 const AUTOREN = /*AUTOREN*/[];
 const QUELLEN = /*QUELLEN*/[];
+const PERSONEN = /*PERSONEN*/[];
 const GRUPPEN = Object.keys(TYPEN);
+const PNAME = Object.fromEntries(PERSONEN.map(p => [p.id, p])), MEHR = PERSONEN.length > 1;
 const FLAGS = ["peer-reviewed","invited","international","WoS"];
 const $ = id => document.getElementById(id);
 let sortK = "jahr", sortDir = -1;
@@ -109,13 +112,19 @@ const offen = new Set();   // aufgeklappte Gruppen/Untergruppen (Standard: alles
 [...YEARS].reverse().forEach(y => { $("fVon").add(new Option(y, y)); $("fBis").add(new Option(y, y)); });
 $("fVon").insertBefore(new Option("alle", ""), $("fVon").firstChild); $("fBis").insertBefore(new Option("alle", ""), $("fBis").firstChild);
 $("fVon").value = ""; $("fBis").value = "";
+if (MEHR) {
+  $("lPers").style.display = "";
+  $("fPers").add(new Option("alle zusammen", ""));
+  PERSONEN.forEach(p => $("fPers").add(new Option(p.name + " (" + p.kuerzel + ")", p.id)));
+  $("fPers").add(new Option("gemeinsam (bei allen Personen)", "*"));
+}
 GRUPPEN.forEach(g => $("fGrp").add(new Option(g, g)));
 TYPES.forEach(t => $("fTyp").add(new Option(t, t)));
 ACCESS.forEach(a => $("fAcc").add(new Option(a, a)));
-AUTOREN.forEach(([n, c]) => { if (n !== "Florian Thiery") $("fAut").add(new Option(n + " (" + c + ")", n)); });
+AUTOREN.forEach(([n, c]) => { if (!PERSONEN.some(p => p.name === n)) $("fAut").add(new Option(n + " (" + c + ")", n)); });
 QUELLEN.forEach(([n, c]) => { if (c >= 2) $("fQ").add(new Option(n + " (" + c + ")", n)); });
 $("fFlags").innerHTML = FLAGS.map(f => "<label><input type='checkbox' value='" + f + "'> " + f + "</label>").join("");
-$("sub").textContent = " · " + DATA.length + " Einträge · Stand Export 2026-12-09";
+$("sub").textContent = " · " + DATA.length + " Einträge" + (MEHR ? " (" + PERSONEN.map(p => p.kuerzel + " " + DATA.filter(e => e.personen.includes(p.id)).length).join(", ") + ")" : "") + " · Stand Export 2026-12-09";
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 function copy(t){
@@ -129,11 +138,12 @@ const reg = v => { window.__cp.push(v); return window.__cp.length - 1; };
 
 function buildMatrix(){
   let h = "<table class='matrix'><tr><th>Jahr</th>" + TYPES.map(t => "<th>"+esc(t)+"</th>").join("") + "<th>Σ</th></tr>";
+  const MX = {}; filtered(["von","bis","grp","typ"]).forEach(e => { const k = e.jahr + "|" + e.typ; MX[k] = (MX[k] || 0) + 1; });
   YEARS.forEach(y => {
     let sum = 0;
     h += "<tr class='" + (y===2026?"y2026":"") + "'><th>"+y+"</th>";
     TYPES.forEach(t => {
-      const n = MATRIX[y+"|"+t] || 0; sum += n;
+      const n = MX[y+"|"+t] || 0; sum += n;
       h += n ? "<td class='n' data-y='"+y+"' data-t='"+esc(t)+"'>"+n+"</td>" : "<td class='zero'>·</td>";
     });
     h += "<td><b>"+sum+"</b></td></tr>";
@@ -148,13 +158,13 @@ function buildMatrix(){
   });
 }
 
-function filtered(){
-  const von = +$("fVon").value || 0, bis = +$("fBis").value || 9999;
-  const g = $("fGrp").value, t = $("fTyp").value, au = $("fAut").value, qu = $("fQ").value, a = $("fAcc").value, d = $("fDoi").value;
+function filtered(ign = []){
+  const von = ign.includes("von") ? 0 : (+$("fVon").value || 0), bis = ign.includes("bis") ? 9999 : (+$("fBis").value || 9999);
+  const g = ign.includes("grp") ? "" : $("fGrp").value, t = ign.includes("typ") ? "" : $("fTyp").value, pe = MEHR ? $("fPers").value : "", au = $("fAut").value, qu = $("fQ").value, a = $("fAcc").value, d = $("fDoi").value;
   const fl = [...document.querySelectorAll("#fFlags input:checked")].map(x => x.value);
   const q = $("q").value.trim().toLowerCase();
   let rows = DATA.filter(e =>
-    e.jahr >= von && e.jahr <= bis && (!g || e.gruppe === g) && (!t || e.typ === t) &&
+    e.jahr >= von && e.jahr <= bis && (!pe || (pe === "*" ? PERSONEN.every(p => e.personen.includes(p.id)) : e.personen.includes(pe))) && (!g || e.gruppe === g) && (!t || e.typ === t) &&
     (!au || e.autoren.includes(au)) && (!qu || e.quelle === qu) &&
     fl.every(f => e.flags.includes(f)) && (!a || e.access === a) &&
     (!d || (d === "1") === !!e.doi) &&
@@ -175,19 +185,20 @@ function hl(text, q){
 }
 
 function table(list, q){
-  return "<table class='list'><thead><tr><th data-k='jahr' style='width:52px'>Jahr ⇅</th><th data-k='zitation'>Zitation ⇅</th><th style='width:190px'>Flags / Access</th><th style='width:130px'>DOI</th><th data-k='webanzeige' style='width:44px'>Web</th><th style='width:70px'></th></tr></thead><tbody>" +
+  return "<table class='list'><thead><tr><th data-k='jahr' style='width:52px'>Jahr ⇅</th><th data-k='zitation'>Zitation ⇅</th><th style='width:190px'>Flags / Access</th>"+(MEHR ? "<th style='width:70px'>Person</th>" : "")+"<th style='width:130px'>DOI</th><th data-k='webanzeige' style='width:44px'>Web</th><th style='width:70px'></th></tr></thead><tbody>" +
   list.map(e => {
     const chips = e.flags.map(f => "<span class='chip'>"+f+"</span>").join("") +
       (e.access ? "<span class='chip "+e.access.split(" ")[0]+"'>"+esc(e.access)+"</span>" : "") +
       (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "");
     const doi = e.doi ? "<a href='https://doi.org/"+esc(e.doi)+"' target='_blank'>"+esc(e.doi)+"</a>" : "";
     const warn = e.titel_korrigiert ? "<div class='warn'>PDF-Titel weicht ab (Ligatur): " + esc(e.titel_korrigiert) + "</div>" : "";
-    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td><td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
+    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td>"+(MEHR ? "<td>" + e.personen.map(i => "<span class='chip' title='" + esc(PNAME[i].name) + "'>" + esc(PNAME[i].kuerzel) + "</span>").join("") + "</td>" : "")+"<td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
   }).join("") + "</tbody></table>";
 }
 
 function render(){
   window.__cp = [];
+  buildMatrix();
   const rows = filtered(), q = $("q").value.trim();
   $("count").textContent = rows.length + " von " + DATA.length;
   const badge = (n, tot) => "<span class='badge'>" + (n === tot ? tot : n + " / " + tot) + "</span>";
@@ -212,16 +223,16 @@ function render(){
   });
 }
 
-["fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).onchange = render);
+["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).onchange = render);
 $("fFlags").onchange = render;
 $("q").oninput = render;
-$("reset").onclick = () => { ["fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).value=""); document.querySelectorAll("#fFlags input").forEach(c => c.checked = false); $("q").value=""; render(); };
+$("reset").onclick = () => { ["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).value=""); document.querySelectorAll("#fFlags input").forEach(c => c.checked = false); $("q").value=""; render(); };
 $("expAll").onclick = () => { GRUPPEN.forEach(g => { offen.add(g); TYPEN[g].forEach(t => offen.add(g + "/" + t)); }); render(); };
 $("colAll").onclick = () => { offen.clear(); render(); };
 $("csv").onclick = () => {
   const rows = filtered();
-  const cols = ["jahr","gruppe","typ","zitation","access","doi","webanzeige"];
-  const csv = [cols.join(";")].concat(rows.map(e => cols.map(c => '"' + String(e[c] ?? "").replace(/"/g,'""') + '"').join(";"))).join("\r\n");
+  const cols = ["jahr","gruppe","typ","zitation","access","doi","webanzeige","personen"];
+  const csv = [cols.join(";")].concat(rows.map(e => cols.map(c => '"' + String(c === "personen" ? e.personen.join(", ") : (e[c] ?? "")).replace(/"/g,'""') + '"').join(";"))).join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob(["﻿" + csv], {type:"text/csv"}));
   a.download = "gris_auswahl.csv"; a.click();
@@ -233,13 +244,14 @@ $("cA").value = "2025"; $("cB").value = "2026";
 function short(c){ return c.length > 190 ? c.slice(0,190) + " …" : c; }
 function renderCmp(){
   const A = +$("cA").value, B = +$("cB").value, T = $("cT").value, S = $("cS").value;
-  const inB = new Set(DATA.filter(e => e.jahr === B && e.serie).map(e => e.serie));
-  const aRows = DATA.filter(e => e.jahr === A && (!T || e.typ === T));
+  const DP = MEHR && $("fPers").value && $("fPers").value !== "*" ? DATA.filter(e => e.personen.includes($("fPers").value)) : DATA;
+  const inB = new Set(DP.filter(e => e.jahr === B && e.serie).map(e => e.serie));
+  const aRows = DP.filter(e => e.jahr === A && (!T || e.typ === T));
   let html = "", open = 0, total = 0;
   const types = [...new Set(aRows.map(e => e.typ))].sort();
   types.forEach(t => {
     const rows = aRows.filter(e => e.typ === t);
-    const nB = DATA.filter(e => e.jahr === B && e.typ === t).length;
+    const nB = DP.filter(e => e.jahr === B && e.typ === t).length;
     const todo = rows.filter(e => !(e.serie && inB.has(e.serie)));
     open += todo.length; total += rows.length;
     const show = S === "open" ? todo : rows;
@@ -255,7 +267,8 @@ function renderCmp(){
   document.querySelectorAll(".cmpRow").forEach(tr => tr.onclick = () => { $("q").value = tr.dataset.q; $("fVon").value = ""; $("fBis").value = ""; GRUPPEN.forEach(g => offen.add(g)); render(); window.scrollTo({top: $("out").offsetTop - 10, behavior: "smooth"}); });
 }
 ["cA","cB","cT","cS"].forEach(id => $(id).onchange = renderCmp);
-buildMatrix(); render(); renderCmp();
+$("fPers").addEventListener("change", renderCmp);
+render(); renderCmp();
 </script>
 </body>
 </html>

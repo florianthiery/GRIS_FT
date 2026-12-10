@@ -135,7 +135,7 @@ KOPF = {
 }
 
 
-def lies_tabelle(path):
+def lies_tabelle(path, bib_path=None):
     p = Path(path)
     if p.suffix.lower() in (".xlsx", ".xlsm"):
         import openpyxl
@@ -154,12 +154,12 @@ def lies_tabelle(path):
                     if k in alts and name not in kopf:
                         kopf[name] = ci
             if ("zitation" in kopf or "titel" in kopf) and len(kopf) >= 2:
-                return _tabelle_zu_items(rows[hi + 1:], kopf, str(p.name))
+                return _tabelle_zu_items(rows[hi + 1:], kopf, str(p.name), bib_path)
     sys.exit(f"{p.name}: keine Kopfzeile mit Spalten wie Ressourcentyp/Zitation/Titel/Jahr/DOI gefunden. "
              "Bitte Spaltennamen prüfen oder die ersten Zeilen schicken.")
 
 
-def _tabelle_zu_items(rows, kopf, name):
+def _tabelle_zu_items(rows, kopf, name, bib_path=None):
     def g(row, k):
         i = kopf.get(k)
         v = row[i] if i is not None and i < len(row) else None
@@ -182,7 +182,7 @@ def _tabelle_zu_items(rows, kopf, name):
         if g(row, "doi"):
             e["doi_x"] = g(row, "doi")
         entries.append(e)
-    entries = bo.enrich(entries, bo.parse_bib())
+    entries = bo.enrich(entries, bo.parse_bib(bib_path))
     for e in entries:
         if e.get("doi_x") and not e["doi"]:
             e["doi"] = clean_doi(e["doi_x"])
@@ -547,16 +547,21 @@ def main():
         pass
     ap = argparse.ArgumentParser(description="GRIS-Export validieren")
     ap.add_argument("dateien", nargs="*", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv; "
-                    "ohne Angabe: data/export/gris.bib + data/export/Research_Information_System.xlsx")
+                    "ohne Angabe: gris.bib + Research_Information_System.xlsx aus data/export/<Hauptperson>/")
+    ap.add_argument("--person", default=None, help="Ordnername in data/export/ (Standard: Hauptperson aus data/personen.yaml)")
     ap.add_argument("--uebernehmen", action="store_true", help="Export als neuen Bestand übernehmen + neu.html neu bauen")
     a = ap.parse_args()
 
+    haupt = bo.hauptperson()
+    if a.person and a.person != haupt:
+        sys.exit(f"{a.person}: Validierung gibt es nur für {haupt}. Für weitere Personen: python py\\personen.py {a.person}")
     if not a.dateien:
-        a.dateien = [str(p) for p in (DATA / "export" / "gris.bib", DATA / "export" / "Research_Information_System.xlsx",
-                                      DATA / "export" / "Research_Information_System.pdf") if p.exists()]
+        ordner = DATA / "export" / haupt
+        a.dateien = [str(p) for p in (ordner / "gris.bib", ordner / "Research_Information_System.xlsx",
+                                      ordner / "Research_Information_System.pdf") if p.exists()]
         if not a.dateien:
-            sys.exit("Keine Dateien angegeben und data/export/ ist leer.")
-        print("Eingabe aus data/export/: " + ", ".join(Path(f).name for f in a.dateien))
+            sys.exit(f"Keine Dateien angegeben und data/export/{haupt}/ ist leer.")
+        print(f"Eingabe aus data/export/{haupt}/: " + ", ".join(Path(f).name for f in a.dateien))
     quellen = [erkenne_und_lies(f) for f in a.dateien]
     alle_alt = json.loads(bo.OUT_JSON.read_text(encoding="utf-8"))
     rep = {"datum": HEUTE, "anzahl_bestand": len(alle_alt), "quellen": [], "konsistenz": None, "bestand2026": None}

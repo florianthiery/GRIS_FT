@@ -1,0 +1,10 @@
+# Personen der Gesamtansicht (docs/index.html). id = Ordnername in data/export/<id>/
+# hauptperson: true  -> hat Validator, neu.html, data/neu_2026.yaml (nur eine Person)
+personen:
+  - id: FlorianThiery
+    kuerzel: FT
+    name: Florian Thiery
+    hauptperson: true
+  - id: AllardMees
+    kuerzel: AM
+    name: Allard Mees

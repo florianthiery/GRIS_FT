@@ -160,9 +160,495 @@
    "status": "fehlt",
    "wie": "",
    "checks": []
+  },
+  {
+   "id": "n4o2026-chnt31-session",
+   "titel": "Back to the Roots of Open Cultural Data: Semantic Modelling, FAIR, and Community-Driven Knowledge Practices [session]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-mosaic-vorlesung",
+   "titel": "Bridging Humanities and Geosciences: Part I: From Tables to Linked Data, Part II: Knowledge graphs as a bridge",
+   "typ": "Vorlesung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-chnt31-wikikult",
+   "titel": "Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-dmb-herbsttagung",
+   "titel": "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-archeofoss-fdox",
+   "titel": "From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in the Archaeological LOD Cloud",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "mees2026-johd-samian-wikidata",
+   "titel": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
+   "typ": "Zeitschriftenaufsatz",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "thiery2026-johd-stones-wells-tephra",
+   "titel": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
+   "typ": "Zeitschriftenaufsatz",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "tolle2026-caa2025-fuzziness-proceedings",
+   "titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
+   "typ": "Beitrag im Sammelwerk",
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2025,
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Beitrag im Sammelwerk",
+     "ist": "Konferenzbeitrag",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18957128",
+     "ist": "fehlt in GRIS",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Tolle, Gampe, Thiery",
+     "ist": "Reihenfolge weicht ab",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "diamond",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "peer-reviewed",
+     "ist": "international",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA 2025 - Digital Horizons: Embracing Heritage in an Evolving World Proceedings",
+     "ist": "nicht im Zitat gefunden",
+     "ok": false,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Tolle, Gampe, Thiery",
+     "ist": "Tolle, Thiery, Gampe",
+     "ok": false,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph"
+  },
+  {
+   "id": "thiery2026-fossgis-osm-wissensgraphen",
+   "titel": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen",
+   "typ": "Beitrag im Sammelwerk",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "sefidbari2026-eceasst-crosswalk",
+   "titel": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+   "typ": "Zeitschriftenaufsatz",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "eide2026-vagueness-working-paper",
+   "titel": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
+   "typ": "Arbeits- und Diskussionspapier",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-cm-software-marketplace",
+   "titel": "Make Research Software Findable using the Software Marketplace Wikidata [Workshop]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-retreat-no-data-without-software",
+   "titel": "No Data without Software! Research Software Engineering in NFDI4Objects",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-retreat-standardisierung",
+   "titel": "Standardisierung: Normdaten, Vokabulare, Metadaten",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-open-archaeo-hackathon",
+   "titel": "open-archaeo to Wikidata Editathon",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-cw-rse-leibniz",
+   "titel": "RSE in the Leibniz Association",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-cw-rse-nfdi",
+   "titel": "RSE in the NFDI (INFRA-WG-RSE)",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-cw-rse-computational-humanities",
+   "titel": "Research Software Engineering in Computational Humanities",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-jcm-wikikult-toolkit",
+   "titel": "Why and How: WikiKult's Living Toolkit for Open Cultural Data",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-jcm-crossy-crosswalks",
+   "titel": "Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological Knowledge Graph Ecosystem",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-jcm-code-is-data",
+   "titel": "Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-jcm-bb5kbc-sites",
+   "titel": "bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-fdh-smartphone-3d",
+   "titel": "From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D Heritage FAIR",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "goth2026-derse26-part1",
+   "titel": "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
+   "typ": "Herausgeberschaft",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "thiery2026-3dtage-proc-pocket",
+   "titel": "From Pocket to Knowledge Graph: Low-Cost 3D Capturing with Smartphones and Semantic FAIR Modelling in the SquirrelBase",
+   "typ": "Beitrag im Sammelwerk",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "thiery2026-3dtage-proc-fdo",
+   "titel": "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland",
+   "typ": "Beitrag im Sammelwerk",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-3dtage-cultural-heritage-fdo",
+   "titel": "Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland und Schottland",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-3dtage-hosentasche",
+   "titel": "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-derse26-poster-geospatial",
+   "titel": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks",
+   "typ": "Posterpräsentation",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-derse26-poster-twosides",
+   "titel": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research",
+   "typ": "Posterpräsentation",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-derse26-poster-nfdi",
+   "titel": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
+   "typ": "Posterpräsentation",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-derse26-chublets",
+   "titel": "chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-ghent-ars",
+   "titel": "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-fossgis-talk",
+   "titel": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated Knowledge Graph Ecosystem",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-s35-session",
+   "titel": "S35: Chronological Modelling III: a Round Table on Time in Computational Archaeology [session]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-s1-session",
+   "titel": "S1: Hic sunt dracones? Link 'em all! Linked Open Data, Wikidata and CIDOC CRM in Archaeology [session]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-s2-session",
+   "titel": "S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-s33-session",
+   "titel": "S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-wikikult-netzwerktreffen",
+   "titel": "WikiKult Netzwerktreffen 2026",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-wikikult-barcamp",
+   "titel": "Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen",
+   "typ": "Veranstaltung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-koeln-vorlesung",
+   "titel": "Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowledge Graph Ecosystem?",
+   "typ": "Vorlesung",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-federating",
+   "titel": "Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-crosswalking",
+   "titel": "Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowledge Graph Ecosystem",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-dating-conquest",
+   "titel": "Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically sensitive Arretine terra sigillata Services I-II",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-caa-how-sure",
+   "titel": "How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta Tool",
+   "typ": "Konferenzbeitrag",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-textplus-24",
+   "titel": "Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
+   "typ": "Beitrag nicht auf Konferenz",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-ag3d",
+   "titel": "Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase",
+   "typ": "Beitrag nicht auf Konferenz",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-textplus-27",
+   "titel": "Federated Knowledge Graph Ecosystem",
+   "typ": "Beitrag nicht auf Konferenz",
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2025,
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Beitrag nicht auf Konferenz",
+     "ist": "Konferenzbeitrag",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "invited",
+     "ist": "international",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Text+. Show and Tell: Tools, Dienste, Projekte. #27",
+     "ist": "nicht im Zitat gefunden",
+     "ok": false,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster)"
   }
  ],
  "soll_ok": 0,
- "soll_pruefen": 0,
- "soll_fehlt": 15
+ "soll_pruefen": 2,
+ "soll_fehlt": 61
 }
