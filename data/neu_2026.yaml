@@ -264,12 +264,12 @@ eintraege:
     jahr: 2026
     zeitschrift: "Journal of Open Humanities Data"
     verlag: "Ubiquity Press"   # ? Annahme
-    jahrgang: "12"
-    band: "16"   # Heft
-    seiten: "1 - 17"
+    jahrgang: "2026"
+    band: "12"   # JOHD Volume 12 (Webseite); Bib-Export: Band -> volume
+    seiten: "16"   # Page/Article laut Journal-Webseite
     doi: 10.5334/johd.427
     flags: [peer-reviewed]
-    access: gold
+    access: gold   # Ubiquity Press: APC-Journal
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: thiery2026-johd-stones-wells-tephra
@@ -279,12 +279,12 @@ eintraege:
     jahr: 2026
     zeitschrift: "Journal of Open Humanities Data"
     verlag: "Ubiquity Press"   # ? Annahme
-    jahrgang: "12"
-    band: "10"   # Heft
-    seiten: "1 - 16"
+    jahrgang: "2026"
+    band: "12"   # JOHD Volume 12 (Webseite); Bib-Export: Band -> volume
+    seiten: "10"   # Page/Article laut Journal-Webseite
     doi: 10.5334/johd.425
     flags: [peer-reviewed]
-    access: gold
+    access: gold   # Ubiquity Press: APC-Journal
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: tolle2026-caa2025-fuzziness-proceedings
