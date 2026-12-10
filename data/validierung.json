@@ -5,10 +5,16 @@
   {
    "datei": "gris.bib",
    "art": "bib",
-   "anzahl": 274,
+   "anzahl": 279,
    "anzahl_alt": 274,
    "gleich": 274,
-   "neu": [],
+   "neu": [
+    "2026 · — · Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
+    "2026 · — · deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
+    "2026 · — · A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+    "2026 · — · Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata ",
+    "2026 · — · From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -19,10 +25,16 @@
   {
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
-   "anzahl": 274,
+   "anzahl": 279,
    "anzahl_alt": 274,
    "gleich": 274,
-   "neu": [],
+   "neu": [
+    "2026 · Arbeits- und Diskussionspapier · Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
+    "2026 · Herausgeberschaft · Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grand, and Florian Thiery, ed. 202",
+    "2026 · Zeitschriftenaufsatz · A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+    "2026 · Zeitschriftenaufsatz · Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata ",
+    "2026 · Zeitschriftenaufsatz · From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -249,17 +261,133 @@
    "id": "mees2026-johd-samian-wikidata",
    "titel": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
    "typ": "Zeitschriftenaufsatz",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Zeitschriftenaufsatz",
+     "ist": "Zeitschriftenaufsatz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5334/johd.427",
+     "ist": "10.5334/johd.427",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Mees, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "gold",
+     "ist": "diamond",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "peer-reviewed",
+     "ist": "peer-reviewed",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Journal of Open Humanities Data",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Mees, Thiery",
+     "ist": "Mees, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub"
   },
   {
    "id": "thiery2026-johd-stones-wells-tephra",
    "titel": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
    "typ": "Zeitschriftenaufsatz",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Zeitschriftenaufsatz",
+     "ist": "Zeitschriftenaufsatz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5334/johd.425",
+     "ist": "10.5334/johd.425",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schenk, Stefan, Distel, Thiery",
+     "ist": "Reihenfolge weicht ab",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "gold",
+     "ist": "diamond",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "peer-reviewed",
+     "ist": "peer-reviewed",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Journal of Open Humanities Data",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schenk, Stefan, Distel, Thiery",
+     "ist": "Thiery, Schenk, Stefan, Distel, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
   },
   {
    "id": "tolle2026-caa2025-fuzziness-proceedings",
@@ -281,17 +409,119 @@
    "id": "sefidbari2026-eceasst-crosswalk",
    "titel": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
    "typ": "Zeitschriftenaufsatz",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Zeitschriftenaufsatz",
+     "ist": "Zeitschriftenaufsatz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.14279/eceasst.v86.1.2800",
+     "ist": "10.14279/eceasst.v86.1.2800",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Castro",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "diamond",
+     "ist": "diamond",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "peer-reviewed",
+     "ist": "peer-reviewed",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Electronic Communications of the EASST",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Castro",
+     "ist": "Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Castro",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas"
   },
   {
    "id": "eide2026-vagueness-working-paper",
    "titel": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
    "typ": "Arbeits- und Diskussionspapier",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Arbeits- und Diskussionspapier",
+     "ist": "Arbeits- und Diskussionspapier",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.19877824",
+     "ist": "10.5281/zenodo.19877824",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Eide, Gampe, Girotto, Köster, Mees, Thiery, Straten, Tolle",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "diamond",
+     "ist": "diamond",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Eide, Gampe, Girotto, Köster, Mees, Thiery, Straten, Tolle",
+     "ist": "Eide, Gampe, Girotto, Köster, Mees, Thiery, Straten, Tolle",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain"
   },
   {
    "id": "n4o2026-cm-software-marketplace",
@@ -393,9 +623,53 @@
    "id": "goth2026-derse26-part1",
    "titel": "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
    "typ": "Herausgeberschaft",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Herausgeberschaft",
+     "ist": "Herausgeberschaft",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.14279/eceasst.v86.1",
+     "ist": "10.14279/eceasst.v86.1",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery",
+     "ist": "fehlen: Grad",
+     "ok": false,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Access",
+     "soll": "diamond",
+     "ist": "diamond",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery",
+     "ist": "Thiery, Castro, Haupt",
+     "ok": false,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grand, and Florian Thiery, ed. 2026. deRSE26 - Selected Contribu"
   },
   {
    "id": "thiery2026-3dtage-proc-pocket",
@@ -759,7 +1033,7 @@
    "checks": []
   }
  ],
- "soll_ok": 5,
- "soll_pruefen": 0,
- "soll_fehlt": 58
+ "soll_ok": 7,
+ "soll_pruefen": 3,
+ "soll_fehlt": 53
 }
