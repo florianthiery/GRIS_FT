@@ -150,31 +150,22 @@
   "offen": []
  },
  "n4o2026-ta2-prov-tools-services-matrix": {
-  "status": "pruefen",
+  "status": "ok",
   "seit": "2026-12-10",
   "stand": "2026-12-10",
-  "offen": [
-   "Autor*innen: erwartet Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner, GRIS fehlen: Thiery",
-   "Autor*innen (BibTeX): erwartet Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner, GRIS Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner"
-  ]
+  "offen": []
  },
  "bbf2026-beaverbridge-registry": {
-  "status": "pruefen",
+  "status": "ok",
   "seit": "2026-12-10",
   "stand": "2026-12-10",
-  "offen": [
-   "Autor*innen: erwartet Schenk, Thiery, GRIS fehlen: Schenk",
-   "Autor*innen (BibTeX): erwartet Schenk, Thiery, GRIS Thiery"
-  ]
+  "offen": []
  },
  "caadd2026-fw-ontology": {
-  "status": "pruefen",
+  "status": "ok",
   "seit": "2026-12-10",
   "stand": "2026-12-10",
-  "offen": [
-   "Autor*innen: erwartet Tolle, Thiery, GRIS fehlen: Thiery",
-   "Autor*innen (BibTeX): erwartet Tolle, Thiery, GRIS Thiery, Tolle"
-  ]
+  "offen": []
  },
  "rse2026-facem2lod": {
   "status": "ok",

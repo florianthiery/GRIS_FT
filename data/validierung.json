@@ -1,30 +1,14 @@
 {
  "datum": "2026-12-10",
- "anzahl_bestand": 283,
+ "anzahl_bestand": 298,
  "quellen": [
   {
    "datei": "gris.bib",
    "art": "bib",
    "anzahl": 298,
-   "anzahl_alt": 283,
-   "gleich": 283,
-   "neu": [
-    "2026 · — · alligator-engine: Allen Transformer (Version 0.16.0)",
-    "2026 · — · Academic Meta Tool Playground",
-    "2026 · — · alligator-ca: correspondence analysis for the Alligator (Version 0.1.0)",
-    "2026 · — · amt-runner: run the AMT.engine pipeline on a Turtle file (Version 0.6.0)",
-    "2026 · — · AMT.engine: Academic Meta Tool reasoning engine (Version 0.7.0)",
-    "2026 · — · beaverbridge-registry: Registry of static Wikibase instances (Version 1.0.0)",
-    "2026 · — · CAA2026-alligator: Alligator seriation output as RDF knowledge graph with Allen's interval algebra",
-    "2026 · — · CAA2026-amt: Potter Attribution @ AMT",
-    "2026 · — · facem2lod: FACEM ceramic fabrics as Linked Open Data (Version 0.3.0)",
-    "2026 · — · Fuzzy/Wobbly Ontology (fwO)",
-    "2026 · — · IPSDatedSites: findspot datings from samian potters' stamps as linked data (Version 1.0.0)",
-    "2026 · — · Matrix: Tools und Services für Sammlungs- und Provenienzforschung (Version 2.0)",
-    "2026 · — · samian-amt: Potform, carrier, centre, actor (Version 0.24.0)",
-    "2026 · — · SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice (Version 0.9.1)",
-    "2026 · — · wikibase-static: Static, read-only HTML demonstrators for Wikibase instances (Version 0.33.0)"
-   ],
+   "anzahl_alt": 298,
+   "gleich": 298,
+   "neu": [],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -36,25 +20,9 @@
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
    "anzahl": 298,
-   "anzahl_alt": 283,
-   "gleich": 283,
-   "neu": [
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026.  alligator-engine: Allen Transformer (Version 0.16.0). doi: https://do",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. amt-runner: run the AMT.engine pipeline on a Turtle file (Version 0.6.",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. AMT.engine: Academic Meta Tool reasoning engine (Version 0.7.0). doi: ",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. CAA2026-alligator: Alligator seriation output as RDF knowledge graph w",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. CAA2026-amt: Potter Attribution @ AMT. https://github.com/leiza-scit/C",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. IPSDatedSites: findspot datings from samian potters' stamps as linked ",
-    "2026 · Daten/Software · Thiery, Florian, and Allard Mees. 2026. samian-amt: Potform, carrier, centre, actor (Version 0.24.0). https://",
-    "2026 · Daten/Software · Thiery, Florian, and Karsten Tolle. 2026. Fuzzy/Wobbly Ontology (fwO). https://github.com/caa-datadragons/FW_O",
-    "2026 · Daten/Software · Thiery, Florian, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaise",
-    "2026 · Daten/Software · Thiery, Florian, Sophie C. Schmidt, and Allard Mees. 2026. alligator-ca: correspondence analysis for the Allig",
-    "2026 · Daten/Software · Thiery, Florian. 2026. Academic Meta Tool Playground. https://github.com/leiza-rse/amt-playground.",
-    "2026 · Daten/Software · Thiery, Florian. 2026. beaverbridge-registry: Registry of static Wikibase instances (Version 1.0.0). https://g",
-    "2026 · Daten/Software · Thiery, Florian. 2026. facem2lod: FACEM ceramic fabrics as Linked Open Data (Version 0.3.0). https://github.co",
-    "2026 · Daten/Software · Thiery, Florian. 2026. SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice (Version 0.9.1)",
-    "2026 · Daten/Software · Thiery, Florian. 2026. wikibase-static: Static, read-only HTML demonstrators for Wikibase instances (Version 0"
-   ],
+   "anzahl_alt": 298,
+   "gleich": 298,
+   "neu": [],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -64,8 +32,8 @@
   }
  ],
  "konsistenz": {
-  "bib_ohne_pdf": [],
-  "pdf_ohne_bib": []
+  "bib_ohne_xlsx": [],
+  "xlsx_ohne_bib": []
  },
  "bestand2026": {
   "gesamt": 14,
@@ -568,7 +536,7 @@
    "typ": "Daten/Software",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "DOI",
    "checks": [
     {
@@ -594,19 +562,17 @@
     },
     {
      "feld": "Autor*innen",
-     "soll": "Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner",
-     "ist": "fehlen: Thiery",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "soll": "Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
     },
     {
      "feld": "Autor*innen (BibTeX)",
-     "soll": "Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner",
+     "soll": "Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner",
      "ist": "Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lan"
@@ -617,7 +583,7 @@
    "typ": "Daten/Software",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "Titel",
    "checks": [
     {
@@ -636,19 +602,17 @@
     },
     {
      "feld": "Autor*innen",
-     "soll": "Schenk, Thiery",
-     "ist": "fehlen: Schenk",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
     },
     {
      "feld": "Autor*innen (BibTeX)",
-     "soll": "Schenk, Thiery",
+     "soll": "Thiery",
      "ist": "Thiery",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian. 2026. beaverbridge-registry: Registry of static Wikibase instances (Version 1.0.0). https://github.com/beaverbridge-framewo"
@@ -659,7 +623,7 @@
    "typ": "Daten/Software",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "Titel",
    "checks": [
     {
@@ -678,19 +642,17 @@
     },
     {
      "feld": "Autor*innen",
-     "soll": "Tolle, Thiery",
-     "ist": "fehlen: Thiery",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "soll": "Thiery, Tolle",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
     },
     {
      "feld": "Autor*innen (BibTeX)",
-     "soll": "Tolle, Thiery",
+     "soll": "Thiery, Tolle",
      "ist": "Thiery, Tolle",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian, and Karsten Tolle. 2026. Fuzzy/Wobbly Ontology (fwO). https://github.com/caa-datadragons/FW_Ontology."
@@ -1916,8 +1878,8 @@
    "checks": []
   }
  ],
- "soll_ok": 26,
+ "soll_ok": 29,
  "soll_entschieden": 0,
- "soll_pruefen": 3,
+ "soll_pruefen": 0,
  "soll_fehlt": 34
 }
