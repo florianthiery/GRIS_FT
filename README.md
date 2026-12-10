@@ -18,6 +18,7 @@ Arbeitsrepo zum manuellen Nachtragen meiner 2026er Einträge im Research Informa
 | `data/personen.yaml` | Personen der Gesamtansicht (Ordnername = id, Kürzel, Name); `hauptperson: true` hat Validator und `neu.html` |
 | `py/personen.py` | Übernimmt die Exporte weiterer Personen (ohne Validierung) in die Gesamtansicht `docs/index.html` |
 | `data/personen/` | Daraus erzeugte Bestände je weitere Person (`<id>.json`) |
+| `py/abgleich.py` | **Entscheidungsschleife**: Abweichungen zwischen Original (DOI-Metadaten), Soll (`neu_2026.yaml`) und GRIS einzeln entscheiden → `data/abgleich.yaml` |
 | `py/validate.py` | **Validator**: neuer BibTeX/PDF/Excel-Export gegen Bestand und `neu_2026.yaml` prüfen (neu/entfernt/geändert, angekommen/fehlt noch, Feldkontrolle) → `docs/validierung.html` |
 | `data/erfasst.json` | Vom Validator geführt: welche Nachträge laut Export in GRIS angekommen sind |
 | `py/fetch_repo_meta.py` | Holt GitHub-Metadaten für URLs in `neu_2026.yaml` nach `data/repo_meta.json` |
@@ -84,6 +85,19 @@ cd /d C:\git\GRIS_FT && python py\validate.py && start docs\validierung.html
 ```
 cd /d C:\git\GRIS_FT && python py\validate.py --uebernehmen && git add -A && git commit -m "GRIS: Stand aktualisiert" && git push
 ```
+
+### Abweichungen entscheiden (GRIS ist am Ende die Wahrheit, aber nur nach Bestätigung)
+
+Der Validator vergleicht drei Quellen: **Original** (Titel/Autor*innen/Jahr aus den DOI-Metadaten, nur mit `--original`, braucht Internet), **Soll** (`data/neu_2026.yaml`) und **GRIS** (Export). Was in GRIS steht, gilt nicht automatisch als richtig. Jede Abweichung wird einzeln entschieden:
+
+- `g` GRIS stimmt: das YAML wird angepasst (Access, Jahr, Typ, DOI, Flags automatisch, sonst von Hand). Bei Abweichungen vom Original heißt es: bewusst akzeptiert.
+- `o` Original/Soll stimmt: in GRIS korrigieren und neu exportieren. Der Eintrag bleibt „entschieden, Umsetzung offen“, bis der Export passt.
+- Eine Entscheidung gilt nur, solange der GRIS-Wert gleich bleibt. Ändert er sich anders, ist die Abweichung wieder offen.
+
+```
+cd /d C:\git\GRIS_FT && python py\validate.py --original && python py\abgleich.py && python py\validate.py && start docs\validierung.html
+```
+
 
 Dateien aus einem anderen Ordner gehen auch: `python py\validate.py C:\Pfad\gris.txt C:\Pfad\Research_Information_System.xlsx`
 

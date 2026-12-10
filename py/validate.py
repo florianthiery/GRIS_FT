@@ -37,6 +37,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_overview as bo  # noqa: E402
 import kategorien as kat  # noqa: E402
+import abgleich as ab  # noqa: E402
 
 ROOT = bo.ROOT
 DATA = ROOT / "data"
@@ -488,13 +489,16 @@ def konsole(rep):
                     L.append(f"  {t}: {x}")
             if len(q[k]) > 25:
                 L.append(f"  … {len(q[k]) - 25} weitere {t}")
-    L += ["", f"=== Nachtragsliste 2026 (neu_2026.yaml): {rep['soll_ok']} ok, {rep['soll_pruefen']} prüfen, {rep['soll_fehlt']} fehlen noch ==="]
-    sym = {"ok": "OK     ", "pruefen": "PRUEFEN", "fehlt": "FEHLT  "}
+    L += ["", f"=== Nachtragsliste 2026 (neu_2026.yaml): {rep['soll_ok']} ok, {rep['soll_pruefen']} prüfen, {rep.get('soll_entschieden', 0)} entschieden (Umsetzung offen), {rep['soll_fehlt']} fehlen noch ==="]
+    sym = {"ok": "OK     ", "pruefen": "PRUEFEN", "entschieden": "ENTSCH.", "fehlt": "FEHLT  "}
     for s in rep["soll"]:
         L.append(f"  {sym[s['status']]} {s['id']}: {s['titel'][:80]}" + (f"  [{s['wie']}]" if s["wie"] else ""))
         for c in s["checks"]:
-            if not c["ok"]:
-                L.append(f"            - {c['feld']}: erwartet '{c['soll']}', GRIS '{c['ist']}'" + ("  (Hinweis)" if c["stufe"] == "hinweis" else ""))
+            if not c["ok"] or c.get("akzeptiert"):
+                L.append(f"            - {c['feld']}: erwartet '{c['soll']}', GRIS '{c['ist']}'" + ("  (Hinweis)" if c["stufe"] == "hinweis" else "")
+                         + {"gris": "  => GRIS gilt: " + ("Abweichung vom Original akzeptiert" if c.get("akzeptiert") else "YAML anpassen"), "original": "  => Original gilt: in GRIS ändern"}.get(c.get("entscheidung"), ""))
+    if any(s["status"] == "pruefen" for s in rep["soll"]):
+        L += ["", "  -> Abweichungen einzeln entscheiden: python py\\abgleich.py"]
     if rep["bestand2026"]:
         b = rep["bestand2026"]
         L += ["", f"=== Bestand 2026 (gris_2026_stand.yaml): {b['gefunden']} von {b['gesamt']} gefunden ==="]
@@ -524,11 +528,11 @@ details.st{background:#fff;border:1px solid #d9dde6;border-radius:6px;margin-bot
 details.st table{margin:0;border:0}"""
 
 FILTER_JS = """<script>
-const sel = new Set(["pruefen","fehlt","ok"]);
+const sel = new Set(["pruefen","entschieden","fehlt","ok"]);
 const q = id => document.getElementById(id);
 function filt(){
   const t = q('ft').value, s = q('fq').value.trim().toLowerCase();
-  const cnt = {pruefen:0, fehlt:0, ok:0}, tot = {pruefen:0, fehlt:0, ok:0};
+  const cnt = {pruefen:0, entschieden:0, fehlt:0, ok:0}, tot = {pruefen:0, entschieden:0, fehlt:0, ok:0};
   document.querySelectorAll('tr.r').forEach(r => {
     const st = r.dataset.s; tot[st]++;
     const show = sel.has(st) && (!t || r.dataset.t === t) && (!s || r.innerText.toLowerCase().includes(s));
@@ -536,11 +540,11 @@ function filt(){
   });
   document.querySelectorAll('.n').forEach(e => { const k = e.dataset.n; e.textContent = (cnt[k] === tot[k] ? tot[k] : cnt[k] + ' / ' + tot[k]); });
   document.querySelectorAll('details.st').forEach(d => d.style.display = sel.has(d.dataset.s) && cnt[d.dataset.s] > 0 ? '' : 'none');
-  q('fc').textContent = (cnt.pruefen + cnt.fehlt + cnt.ok) + ' von ' + (tot.pruefen + tot.fehlt + tot.ok) + ' angezeigt';
+  q('fc').textContent = (cnt.pruefen + cnt.entschieden + cnt.fehlt + cnt.ok) + ' von ' + (tot.pruefen + tot.entschieden + tot.fehlt + tot.ok) + ' angezeigt';
 }
 document.querySelectorAll('button.sb').forEach(b => b.onclick = () => { const k = b.dataset.s; sel.has(k) ? sel.delete(k) : sel.add(k); b.classList.toggle('on', sel.has(k)); filt(); });
 q('ft').onchange = filt; q('fq').oninput = filt;
-q('fr').onclick = () => { sel.clear(); ['pruefen','fehlt','ok'].forEach(k => sel.add(k)); document.querySelectorAll('button.sb').forEach(b => b.classList.add('on')); q('ft').value = ''; q('fq').value = ''; filt(); };
+q('fr').onclick = () => { sel.clear(); ['pruefen','entschieden','fehlt','ok'].forEach(k => sel.add(k)); document.querySelectorAll('button.sb').forEach(b => b.classList.add('on')); q('ft').value = ''; q('fq').value = ''; filt(); };
 filt();
 </script>"""
 
@@ -553,9 +557,11 @@ def html_bericht(rep):
     o = [f"<!DOCTYPE html><html lang='de'><head><meta charset='utf-8'><title>GRIS Validierung</title><style>{CSS}</style></head><body>",
          f"<header><h1>GRIS – Validierung des Exports ({h(rep['datum'])})</h1><a href='neu.html'>→ noch nachzutragen</a><a href='index.html'>→ Übersicht</a></header><main>",
          f"<div class='kpi'><div><b>{rep['soll_ok']}</b>angekommen</div><div><b>{rep['soll_pruefen']}</b>angekommen, prüfen</div>"
-         f"<div><b>{rep['soll_fehlt']}</b>fehlen noch</div></div>"]
-    cls = {"ok": ("ok", "angekommen"), "pruefen": ("pr", "prüfen"), "fehlt": ("no", "fehlt noch")}
-    reihe = [("pruefen", "Angekommen, bitte prüfen", True), ("fehlt", "Fehlt noch", True), ("ok", "Angekommen", False)]
+         f"<div><b>{rep.get('soll_entschieden', 0)}</b>entschieden, Umsetzung offen</div><div><b>{rep['soll_fehlt']}</b>fehlen noch</div></div>"]
+    cls = {"ok": ("ok", "angekommen"), "pruefen": ("pr", "prüfen"), "entschieden": ("in", "entschieden"), "fehlt": ("no", "fehlt noch")}
+    reihe = [("pruefen", "Angekommen, bitte prüfen (Abweichung noch nicht entschieden: python py\\abgleich.py)", True),
+             ("entschieden", "Entschieden – Umsetzung offen (GRIS ändern oder YAML anpassen)", True),
+             ("fehlt", "Fehlt noch", True), ("ok", "Angekommen", False)]
     typen = sorted({s["typ"] or "" for s in rep["soll"]})
     o.append("<h2>Nachtragsliste 2026</h2>")
     o.append("<div class='bar'><span>Status:</span>" +
@@ -569,10 +575,12 @@ def html_bericht(rep):
         o.append(f"<details class='st' data-s='{k}'{' open' if offen else ''}><summary><span class='chip {c}'>{t}</span> {h(titel)} <span class='sub n' data-n='{k}'></span></summary>")
         o.append("<table><tr><th>Eintrag</th><th>Typ</th><th>Kategorie</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
         for s_ in rows:
-            ab = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
-                             + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "") for x in s_["checks"] if not x["ok"])
+            ab_ = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
+                              + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "")
+                              + {"gris": " <span class='chip ok'>GRIS gilt" + (" (Abweichung vom Original akzeptiert)" if x.get("akzeptiert") else " → YAML anpassen") + "</span>", "original": " <span class='chip pr'>Original gilt → in GRIS ändern</span>"}.get(x.get("entscheidung"), "")
+                              for x in s_["checks"] if not x["ok"] or x.get("akzeptiert"))
             o.append(f"<tr class='r' data-s='{k}' data-t='{h(s_['typ'] or '')}'><td><b>{h(s_['titel'])}</b><div class='sub'>{h(s_['id'])}</div></td>"
-                     f"<td>{h(s_['typ'])}</td><td title='{h(s_.get('kat_pfad', ''))}'>{h(s_.get('kat') or '–')}</td><td>{h(s_['wie'])}</td><td>{ab}</td></tr>")
+                     f"<td>{h(s_['typ'])}</td><td title='{h(s_.get('kat_pfad', ''))}'>{h(s_.get('kat') or '–')}</td><td>{h(s_['wie'])}</td><td>{ab_}</td></tr>")
         o.append("</table></details>")
     o.append(FILTER_JS)
     for q in rep["quellen"]:
@@ -628,9 +636,10 @@ def uebernehmen(quellen, rep):
     p = DATA / "erfasst.json"
     alt = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
     for s in rep["soll"]:
-        if s["status"] in ("ok", "pruefen"):
-            alt[s["id"]] = {"status": s["status"], "seit": alt.get(s["id"], {}).get("seit", HEUTE), "stand": HEUTE,
-                            "offen": [f"{c['feld']}: erwartet {c['soll']}, GRIS {c['ist']}" for c in s["checks"] if not c["ok"] and c["stufe"] == "fehler"]}
+        if s["status"] in ("ok", "pruefen", "entschieden"):
+            alt[s["id"]] = {"status": "ok" if s["status"] == "ok" else "pruefen", "seit": alt.get(s["id"], {}).get("seit", HEUTE), "stand": HEUTE,
+                            "offen": [f"{c['feld']}: erwartet {c['soll']}, GRIS {c['ist']}" + {"gris": " (entschieden: YAML anpassen)", "original": " (entschieden: in GRIS ändern)"}.get(c.get("entscheidung"), "")
+                                      for c in s["checks"] if not c["ok"] and c["stufe"] == "fehler"]}
         else:
             alt.pop(s["id"], None)
     p.write_text(json.dumps(alt, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -649,6 +658,7 @@ def main():
     ap.add_argument("dateien", nargs="*", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv; "
                     "ohne Angabe: gris.bib + Research_Information_System.xlsx aus data/export/<Hauptperson>/")
     ap.add_argument("--person", default=None, help="Ordnername in data/export/ (Standard: Hauptperson aus data/personen.yaml)")
+    ap.add_argument("--original", action="store_true", help="zusätzlich Titel/Autor*innen/Jahr gegen die DOI-Metadaten (doi.org) prüfen (braucht Internet, Cache: data/original_cache.json)")
     ap.add_argument("--uebernehmen", action="store_true", help="Export als neuen Bestand übernehmen + neu.html neu bauen")
     a = ap.parse_args()
 
@@ -693,8 +703,34 @@ def main():
                     r["checks"] += [dict(c, feld="Autor*innen (BibTeX)") for c in aut]
                     if any(not c["ok"] for c in aut):
                         r["status"] = "pruefen"
+    # Original (DOI-Metadaten) gegen GRIS; offline nur mit Cache
+    if a.original or (DATA / "original_cache.json").exists():
+        for s, r in zip(soll, ergebnis):
+            if r["status"] == "fehlt":
+                continue
+            it, how = zuordnen([s], items).get(0, (None, ""))
+            oc = ab.original_checks(s, it, nachname)
+            r["checks"] += oc
+            if any(not c["ok"] for c in oc):
+                r["status"] = "pruefen"
+    # Entscheidungen (data/abgleich.yaml): entschiedene Abweichungen zählen nicht mehr als "offen prüfen"
+    dec = ab.lade()
+    for r in ergebnis:
+        if r["status"] != "pruefen":
+            continue
+        fehl = [c for c in r["checks"] if not c["ok"] and c["stufe"] == "fehler"]
+        for c in fehl:
+            c["entscheidung"] = ab.gilt(dec, r["id"], c)
+            if c["entscheidung"] == "gris" and c["feld"].endswith("(Original)"):
+                c["ok"], c["akzeptiert"] = True, True   # GRIS gilt trotz Abweichung vom Original: bewusst akzeptiert
+        fehl = [c for c in fehl if not c["ok"]]
+        if not fehl:
+            r["status"] = "ok"
+        elif all(c["entscheidung"] for c in fehl):
+            r["status"] = "entschieden"
     rep["soll"] = ergebnis
     rep["soll_ok"] = sum(r["status"] == "ok" for r in ergebnis)
+    rep["soll_entschieden"] = sum(r["status"] == "entschieden" for r in ergebnis)
     rep["soll_pruefen"] = sum(r["status"] == "pruefen" for r in ergebnis)
     rep["soll_fehlt"] = sum(r["status"] == "fehlt" for r in ergebnis)
 
