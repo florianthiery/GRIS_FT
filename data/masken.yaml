@@ -308,6 +308,24 @@ masken:
     tabs: *id001
     rechts:
     - kategorien
+  Vorlesung:
+    quelle: "VORLÄUFIG (Maske noch nicht gesehen): abgeleitet aus Veranstaltung/Beitrag nicht auf Konferenz; Bestand: Vorlesung 2023 mit Institution und Semester im Zitat"
+    vollstaendig: false
+    felder:
+    - autoren
+    - titel
+    - untertitel
+    - jahr
+    - startdatum
+    - enddatum
+    - adressatenkreis
+    - hauptveranstaltung
+    - ausrichtung
+    - veranstaltungsort
+    - notiz
+    tabs: *id001
+    rechts:
+    - kategorien
   Zeitschriftenaufsatz:
     quelle: Screenshot "Dater le conquête romaine ..." (SFECAG 2026)
     felder:

@@ -187,3 +187,31 @@ eintraege:
     lizenz: MIT
     beschreibung: "Python pipeline that harvests the fabric descriptions of the FACEM database (facem.at) and models them as Linked Open Data with CIDOC CRM and its extensions, bridged to the geo-lod palaeoclimate model."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  # --- aus den N4O-Quartalsberichten ------------------------------------------------
+  - id: n4o2026-chnt31-session
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Nadine Alpino, Andreas Noback]
+    titel: "Back to the Roots of Open Cultural Data: Semantic Modelling, FAIR, and Community-Driven Knowledge Practices [session]"   # Schreibweise "[session]" wie bei CHNT30/CAA-Sessions
+    jahr: 2026
+    veranstaltung: "Conference on Cultural Heritage and New Technologies (CHNT31)"   # ? Bestand nennt "CHNT31" bzw. "CHNT30"; Langform oder Kurzform?
+    ort: "Icomos Austria, Wien"   # ? wie beim bestehenden CHNT31-Eintrag; Ort der Session bestätigen
+    datum: "2026-11-12"
+    veranstaltungstyp: Tagung   # ? Annahme
+    anzahl: 1
+    flags: [international]   # ? Annahme (CHNT international)
+    notiz: "N4O-Quartalsbericht, Kategorie Cultural Heritage."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-mosaic-vorlesung
+    typ: Vorlesung
+    autoren: [Florian Thiery]
+    titel: "Bridging Humanities and Geosciences"
+    untertitel: "Part I: From Tables to Linked Data, Part II: Knowledge graphs as a bridge"
+    jahr: 2026
+    veranstaltung: "International Research School - MOSAIC: Research Data Management in Archaeology"
+    ort: "ROOTS Cluster, Christian-Albrechts-Universität zu Kiel, Kiel"   # ? Schreibweise der Einrichtung bestätigen
+    datum: "2026-12-04"
+    url: https://www.uni-kiel.de/de/cluster-roots/detailansicht/news/international-research-school-mosaic
+    notiz: "Lecture (Winter School, Teilnehmende: ROOTS Kiel, Winter School Participants). N4O-Quartalsbericht, Kategorie FDM. Maske Vorlesung noch nicht gesehen, Felder vorläufig."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
