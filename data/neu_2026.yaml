@@ -517,6 +517,34 @@ eintraege:
     notiz: "Band 86 Nr. 1, veröffentlicht 02.11.2026, CC BY 4.0. Preface: 'Preface to the First Volume of the deRSE26 Post-Proceedings', doi:10.14279/eceasst.v86.1.2845. Konferenz: deRSE26, Universität Stuttgart."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
+  - id: thiery2026-3dtage-proc-pocket
+    typ: Beitrag im Sammelwerk
+    autoren: [Florian Thiery]
+    titel: "From Pocket to Knowledge Graph: Low-Cost 3D Capturing with Smartphones and Semantic FAIR Modelling in the SquirrelBase"
+    jahr: 2026
+    sammelwerk: "Tagungsband der 23. 3D-Tage 2026 in Dresden"
+    herausgeber: [L. Hildebrandt, F. Maiwald, D. Schneider, T. Sieberth]   # ? nur Initialen laut Zitat; Vornamen ergänzen
+    verlag: "Deutsche Gesellschaft für Photogrammetrie, Fernerkundung und Geoinformation (DGPF) e.V."
+    seiten: "150-157"
+    access: diamond
+    proceedings: ja
+    doi: 10.24407/KXP:1974687031
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: thiery2026-3dtage-proc-fdo
+    typ: Beitrag im Sammelwerk
+    autoren: [Florian Thiery, Megan Nichole Kasten, Anne-Karoline Distel, Peter A. Thiery]
+    titel: "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland"
+    jahr: 2026
+    sammelwerk: "Tagungsband der 23. 3D-Tage 2026 in Dresden"
+    herausgeber: [L. Hildebrandt, F. Maiwald, D. Schneider, T. Sieberth]   # ? nur Initialen laut Zitat; Vornamen ergänzen
+    verlag: "Deutsche Gesellschaft für Photogrammetrie, Fernerkundung und Geoinformation (DGPF) e.V."
+    seiten: "142-149"
+    access: diamond
+    proceedings: ja
+    doi: 10.24407/KXP:197468637X
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
   # ---- Q1 (N4O-Quartalsbericht) ----
 
   - id: n4o2026-3dtage-cultural-heritage-fdo
