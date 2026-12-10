@@ -374,14 +374,29 @@ def pruefe(s, it, how):
         if it["autoren"]:
             ist = [nachname(a) for a in it["autoren"]]
             add("Autor*innen", ", ".join(aut), ", ".join(ist), [n2(x) for x in aut] == [n2(x) for x in ist])
+        elif s.get("typ") == "Herausgeberschaft":
+            pass   # im GRIS-Zitat stehen nur die Herausgeber*innen; Autor*innen werden über BibTeX geprüft
         else:
-            tx, pos, miss = n2(it["text"]), [], []
-            for a in aut:
-                i = tx.find(n2(a))
-                (pos if i >= 0 else miss).append(i if i >= 0 else a)
-            ok = not miss and pos == sorted(pos)
+            tx, pos, miss, ab = n2(it["text"]), [], [], 0
+            for a in aut:          # der Reihe nach suchen, damit gleiche Nachnamen (zweimal Thiery) nicht auf dieselbe Stelle zeigen
+                i = tx.find(n2(a), ab)
+                if i >= 0:
+                    pos.append(i); ab = i + 1
+                else:
+                    miss.append(a)
+            ok = not miss
             add("Autor*innen", ", ".join(aut),
                 "alle in Zitation, Reihenfolge passt" if ok else ("fehlen: " + ", ".join(m for m in miss if isinstance(m, str)) if miss else "Reihenfolge weicht ab"), ok)
+    herg = [nachname(a) for a in s.get("herausgeber") or []] if s.get("typ") == "Herausgeberschaft" else []
+    if herg and it["quelle"] != "bib":
+        tx, miss, ab = n2(it["text"]), [], 0
+        for a in herg:
+            i = tx.find(n2(a), ab)
+            if i >= 0:
+                ab = i + 1
+            else:
+                miss.append(a)
+        add("Herausgeber*innen", ", ".join(herg), "alle in Zitation, Reihenfolge passt" if not miss else "fehlen: " + ", ".join(miss), not miss)
     if it["access"] is not None and s.get("access"):
         add("Access", s["access"], it["access"] or "–", str(s["access"]).lower() == (it["access"] or ""))
     if it["flags"] is not None:

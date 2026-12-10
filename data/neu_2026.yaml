@@ -505,7 +505,8 @@ eintraege:
 
   - id: goth2026-derse26-part1
     typ: Herausgeberschaft
-    autoren: [Florian Goth, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, Florian Thiery]   # Herausgeber*innen im Feld Autor*innen (wie deRSE25); Reihenfolge laut Preface (ECEASST)
+    herausgeber: [Florian Goth, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, Florian Thiery]   # Reihenfolge laut Preface (ECEASST)
+    autoren: [Florian Thiery, Leyla Jael Castro, Carina Haupt]   # wie deRSE25: Autor*innen = Beitragende des Bandes (laut GRIS-Eintrag)
     titel: "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)"
     jahr: 2026
     reihe: "Electronic Communications of the EASST"

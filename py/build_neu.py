@@ -50,7 +50,7 @@ def autoren_gris(a):
 
 def zitat(e):
     if e.get("typ") == "Herausgeberschaft":   # Muster deRSE25: "Autor, ed. 2025. Titel. Reihe Band. Ort: Verlag. doi: ... Access: diamond"
-        a = autoren_gris(e.get("autoren", []))
+        a = autoren_gris(e.get("herausgeber") or e.get("autoren", []))
         teile = [f"{a}, ed." if a else "", f"{e.get('jahr', '')}.", f"{e.get('titel', '')}."]
         if e.get("reihe"):
             teile.append(f"{e['reihe']} {e.get('band', '')}".strip() + ".")
