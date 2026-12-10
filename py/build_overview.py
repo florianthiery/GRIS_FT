@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""GRIS-Export (PDF-Text + BibTeX) -> data/gris_alle.json + docs/index.html (filterbare Übersicht).
+"""Gesamtübersicht: data/gris_alle.json (+ data/personen/*.json) -> docs/index.html.
 
-Aufruf (Windows cmd, im Repo-Root):
-    pdftotext Research_Information_System.pdf data\\_raw.txt && python py\\build_overview.py
+Die Daten kommen aus dem Excel-Export (py/validate.py --uebernehmen bzw. py/personen.py).
+Nur HTML neu bauen (Windows cmd, im Repo-Root):
+    python py\\build_overview.py
 """
+import html
 import json
 import re
-import html
+import sys
 from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "_raw.txt"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kategorien  # noqa: E402
 BIB = ROOT / "data" / "gris_export.bib"
 OUT_JSON = ROOT / "data" / "gris_alle.json"
 OUT_HTML = ROOT / "docs" / "index.html"
@@ -22,56 +25,6 @@ TYPES = [
     "Daten/Software", "Herausgeberschaft", "Konferenzbeitrag", "Posterpräsentation",
     "Sonstiges", "Veranstaltung", "Vorlesung", "Zeitschriftenaufsatz",
 ]
-
-
-def join_lines(lines):
-    out = ""
-    for ln in lines:
-        ln = ln.strip()
-        if not ln:
-            continue
-        if out and (out.endswith("-") or out.endswith("/")):
-            out += ln
-        else:
-            out += (" " if out else "") + ln
-    return out
-
-
-def parse_pdf(raw=None):
-    lines = Path(raw or RAW).read_text(encoding="utf-8").splitlines()
-    clean = []
-    for ln in lines:
-        s = ln.strip().replace("\f", "")
-        if s in ("Research Information System", "Ressourcentyp", "Zitation", "Jahr Webanzeige Löschen"):
-            continue
-        clean.append(s)
-    text = "\n".join(clean)
-    # Typ-Bezeichnung durch Seitenumbruch/Spaltenlayout getrennt ("Beitrag nicht auf" ... später "Konferenz")
-    text = re.sub(r"(?m)^Beitrag nicht auf\n(?!\s*Konferenz)", "Beitrag nicht auf Konferenz\n", text)
-    text = re.sub(r"(?m)(?<!Beitrag nicht auf\n)^Konferenz\n", "", text)
-    # Ressourcentyp-Beginn: Typ (evtl. mit Zeilenumbruch) am Zeilenanfang
-    type_alt = "|".join(re.escape(t).replace(r"\ ", r"\s+") for t in sorted(TYPES, key=len, reverse=True))
-    pat = re.compile(rf"(?m)^({type_alt})(?=[ \t]|\n)[ \t]*\n?")
-    pos = [(m.start(), m.end(), re.sub(r"\s+", " ", m.group(1))) for m in pat.finditer(text)]
-    pos = [p for p in pos if not text[p[1]:p[1] + 10].startswith("im Rahmen")]  # Falschtreffer im Zitat
-    entries = []
-    for i, (s, e, typ) in enumerate(pos):
-        body = text[e:(pos[i + 1][0] if i + 1 < len(pos) else len(text))]
-        ym = list(re.finditer(r"(?m)^(\d{4}) (\d{2})[ \t]*$", body))
-        m = ym[-1] if ym else None
-        if not m:  # Jahr/Webanzeige steht inline im Zitat (Spaltenlayout)
-            ym = list(re.finditer(r"(?<!\d)((?:19|20)\d{2}) (0\d)(?!\d)", body))
-            m = ym[-1] if ym else None
-        cit = (body[:m.start()] + body[m.end():]) if m else body
-        cit = join_lines(cit.splitlines())
-        if not m:  # Fallback: Jahr aus dem Zitat
-            ym2 = re.search(r"[\s.](?:19|20)\d{2}(?= \(Forthcoming\)|\.)", cit)
-            fy = int(ym2.group(0).strip(". ")) if ym2 else None
-        entries.append({"typ": typ, "zitation": cit,
-                        "jahr": int(m.group(1)) if m else fy,
-                        "webanzeige": m.group(2) if m else "",
-                        "jahr_aus_zitat": not m})
-    return entries
 
 
 def parse_bib(path=None):
@@ -159,28 +112,6 @@ def enrich(entries, bib):
     return entries
 
 
-def fix_ligatures(entries, bib):
-    """PDF verliert die Ligaturen fi/fl/ff. Titel/Zitation anhand des BibTeX ersetzen, wo der Titel nicht passt."""
-    lig = {"fi": "", "fl": "", "ff": "", "ffi": ""}
-    for e in entries:
-        c = e["zitation"]
-        m = re.search(r'"(.+?)"', c)
-        if not m:
-            continue
-        pdf_title = m.group(1)
-        pn = norm(pdf_title)
-        for b in bib:
-            if str(b.get("year")) != str(e["jahr"]):
-                continue
-            bn = norm(b["title_full"])
-            # gleiche Länge-Toleranz: BibTeX-Titel enthält mehr Zeichen (fi,fl) als PDF
-            if abs(len(bn) - len(pn)) <= 6 and SequenceMatcher(None, bn, pn).ratio() > 0.93 and bn != pn:
-                e["zitation"] = c.replace(pdf_title, b["title_full"].rstrip(".") + ".", 1) if False else c
-                e["titel_korrigiert"] = b["title_full"]
-                break
-    return entries
-
-
 RESSOURCENTYP_BAUM = {
     "Publikation": ["Monographie", "Herausgeberschaft", "Zeitschriftenaufsatz", "Beitrag im Sammelwerk",
                     "Arbeits- und Diskussionspapier", "Bibliographie", "Sonstiger Artikel", "Daten/Software"],
@@ -224,7 +155,6 @@ def _quelle_roh(e):
 
 
 def ansicht(entries):
-    import kategorien
     kategorien.fuer_eintraege(entries)
     """Zusatzfelder für die Hauptseite: gruppe, autoren, quelle (Label je Reihe)."""
     labels = {}
@@ -316,19 +246,10 @@ def build_html(entries):
 
 
 def main():
-    bib = parse_bib()
-    entries = enrich(parse_pdf(), bib)
-    entries = fix_ligatures(entries, bib)
-    for i, e in enumerate(entries, 1):
-        e["nr"] = i
-    OUT_JSON.write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8")
+    entries = json.loads(OUT_JSON.read_text(encoding="utf-8"))
     OUT_HTML.parent.mkdir(exist_ok=True)
     OUT_HTML.write_text(build_html(entries), encoding="utf-8")
-    c = Counter(e["typ"] for e in entries)
-    print(f"{len(entries)} Einträge (BibTeX: {len(bib)})")
-    for t, n in sorted(c.items()):
-        print(f"  {n:4d}  {t}")
-    print("ohne Jahr:", sum(1 for e in entries if not e["jahr"]))
+    print(f"{len(entries)} Einträge -> docs/index.html")
 
 
 if __name__ == "__main__":

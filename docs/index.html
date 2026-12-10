@@ -194,8 +194,7 @@ function table(list, q){
       (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "") +
       (e.kategorie ? "<span class='chip' style='background:#ede9fe;color:#4c1d95' title='" + esc(e.kategorie_pfad) + "'>" + esc(e.kategorie) + "</span>" : "");
     const doi = e.doi ? "<a href='https://doi.org/"+esc(e.doi)+"' target='_blank'>"+esc(e.doi)+"</a>" : "";
-    const warn = e.titel_korrigiert ? "<div class='warn'>PDF-Titel weicht ab (Ligatur): " + esc(e.titel_korrigiert) + "</div>" : "";
-    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td>"+(MEHR ? "<td>" + e.personen.map(i => "<span class='chip' title='" + esc(PNAME[i].name) + "'>" + esc(PNAME[i].kuerzel) + "</span>").join("") + "</td>" : "")+"<td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
+    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+"</td><td>"+chips+"</td>"+(MEHR ? "<td>" + e.personen.map(i => "<span class='chip' title='" + esc(PNAME[i].name) + "'>" + esc(PNAME[i].kuerzel) + "</span>").join("") + "</td>" : "")+"<td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
   }).join("") + "</tbody></table>";
 }
 

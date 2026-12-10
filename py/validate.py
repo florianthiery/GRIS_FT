@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Validator: neuer GRIS-Export (BibTeX / PDF / Excel / CSV) gegen Bestand und Nachtragsliste.
+"""Validator: neuer GRIS-Export (BibTeX / Excel / CSV) gegen Bestand und Nachtragsliste.
 
 Prüft
   1. Was ist seit dem letzten Stand NEU / ENTFERNT / GEÄNDERT?
   2. Welche Einträge aus data/neu_2026.yaml sind angekommen (Jahr, Typ, DOI, Autor*innen,
      Access, Flags, Veranstaltung stimmen?) und welche FEHLEN noch?
   3. Ist der Bestand 2026 (data/gris_2026_stand.yaml) noch vollständig?
-  4. Interne Konsistenz (BibTeX vs. PDF, doppelte Cite-Keys, Einträge ohne Jahr/DOI ...)
+  4. Interne Konsistenz (BibTeX vs. Excel, doppelte Cite-Keys, Einträge ohne Jahr/DOI ...)
 
 Aufruf (Windows cmd, im Repo-Root), Dateien in beliebiger Kombination:
     python py\\validate.py                      (nimmt data\\export\\gris.bib + Research_Information_System.xlsx)
-    python py\\validate.py gris.txt Research_Information_System.pdf
+    python py\\validate.py gris.bib Research_Information_System.xlsx
     python py\\validate.py export.xlsx
 Mit --uebernehmen wird der Export zum neuen Bestand (gris_export.bib, gris_alle.json, index.html),
 data/erfasst.json fortgeschrieben und docs/neu.html neu gebaut.
@@ -24,9 +24,7 @@ import html
 import json
 import re
 import shutil
-import subprocess
 import sys
-import tempfile
 import unicodedata
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
@@ -47,7 +45,7 @@ TEIL_EXPORT_ANTEIL = 0.8   # unter 80 % des Bestands gilt ein Upload als Teilexp
 
 # --------------------------------------------------------------------------- Helfer
 def n2(s):
-    """Normalisierung für Vergleiche: ohne Akzente/Satzzeichen, Ligaturen fi/fl/ff entfernt (PDF verliert sie)."""
+    """Normalisierung für Vergleiche: ohne Akzente/Satzzeichen, Ligaturen fi/fl/ff entfernt ."""
     s = unicodedata.normalize("NFKD", s or "").lower()
     s = "".join(c for c in s if not unicodedata.combining(c))
     s = re.sub(r"[^a-z0-9]", "", s)
@@ -101,28 +99,6 @@ def lies_bib(path):
         probleme.append(f"Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): {', '.join(dup[:8])}"
                         + (" …" if len(dup) > 8 else ""))
     return items, probleme
-
-
-def pdf_zu_text(path):
-    tmp = Path(tempfile.mkdtemp()) / "raw.txt"
-    try:
-        subprocess.run(["pdftotext", str(path), str(tmp)], check=True)
-    except FileNotFoundError:
-        sys.exit("pdftotext nicht gefunden. Entweder installieren (Poppler) oder vorher selbst ausführen:\n"
-                 "  pdftotext Research_Information_System.pdf data\\_raw.txt\n"
-                 "und dann die erzeugte data\\_raw.txt an validate.py übergeben.")
-    return tmp
-
-
-def lies_pdf_text(rawpath):
-    entries = bo.enrich(bo.parse_pdf(rawpath), [])
-    probleme = []
-    for e in entries:
-        if not e["jahr"]:
-            probleme.append(f"PDF-Eintrag ohne Jahr: {e['zitation'][:70]}")
-        elif e.get("jahr_aus_zitat"):
-            probleme.append(f"Jahr nur aus dem Zitat abgeleitet: {e['zitation'][:70]}")
-    return [item_aus_entry(e, "pdf") for e in entries], probleme, entries
 
 
 KOPF = {
@@ -199,9 +175,7 @@ def erkenne_und_lies(pfad):
         sys.exit(f"Datei nicht gefunden: {p}")
     suf = p.suffix.lower()
     if suf == ".pdf":
-        raw = pdf_zu_text(p)
-        items, pr, entries = lies_pdf_text(raw)
-        return {"art": "pdf", "datei": p.name, "items": items, "probleme": pr, "entries": entries, "raw": raw}
+        sys.exit(f"{p.name}: PDF wird nicht mehr unterstützt – bitte Research_Information_System.xlsx und gris.bib aus GRIS exportieren.")
     if suf in (".xlsx", ".xlsm", ".csv"):
         items, pr, entries = lies_tabelle(p)
         return {"art": "xlsx", "datei": p.name, "items": items, "probleme": pr, "entries": entries}
@@ -209,10 +183,7 @@ def erkenne_und_lies(pfad):
     if re.search(r"(?m)^@\w+\s*\{", kopf):
         items, pr = lies_bib(p)
         return {"art": "bib", "datei": p.name, "items": items, "probleme": pr, "path": p}
-    if "Ressourcentyp" in kopf or "Research Information System" in kopf:
-        items, pr, entries = lies_pdf_text(p)
-        return {"art": "pdf", "datei": p.name, "items": items, "probleme": pr, "entries": entries, "raw": p}
-    sys.exit(f"{p.name}: Format nicht erkannt (erwartet .bib/.txt mit BibTeX, .pdf, pdftotext-Textdatei, .xlsx oder .csv)")
+    sys.exit(f"{p.name}: Format nicht erkannt (erwartet .bib mit BibTeX, .xlsx oder .csv)")
 
 
 def baseline_items(art):
@@ -220,7 +191,7 @@ def baseline_items(art):
         items, _ = lies_bib(bo.BIB)
         return items
     alt = json.loads(bo.OUT_JSON.read_text(encoding="utf-8"))
-    return [item_aus_entry(e, "pdf") for e in alt]
+    return [item_aus_entry(e, "xlsx") for e in alt]
 
 
 # --------------------------------------------------------------------------- Vergleich Neu <-> Alt
@@ -317,7 +288,7 @@ def kandidaten(s, items):
     doi = clean_doi(s.get("doi", ""))
     tn, kopf = n2(soll_titel(s)), n2(s.get("titel", "").split(":")[0])
     jahr = s.get("jahr")
-    # Typ je Titel aus allen Quellen dieses Laufs (xlsx/pdf tragen Typen, bib nicht) + zuletzt übernommener Bestand
+    # Typ je Titel aus allen Quellen dieses Laufs (xlsx trägt Typen, bib nicht) + zuletzt übernommener Bestand
     typ_je_titel = {n2(x["titel"]): x["typ"] for x in items if x["typ"] and x["titel"]}
     out = []
     for i, it in enumerate(items):
@@ -452,19 +423,19 @@ def soll_abgleich(soll, items):
 
 
 # --------------------------------------------------------------------------- Konsistenz
-def konsistenz(bib_items, pdf_items):
-    fehlt_pdf = []
-    # pdftotext streut "JJJJ NN" (Jahr/Webanzeige) mitten in Zitate; GRIS-Jahr kann vom BibTeX-Jahr abweichen -> nur Titel vergleichen
-    def pdf_n(p):
+def konsistenz(bib_items, xlsx_items):
+    fehlt_xlsx = []
+    # GRIS-Jahr kann vom BibTeX-Jahr abweichen -> nur Titel vergleichen
+    def xlsx_n(p):
         return n2(re.sub(r"\b(?:19|20)\d{2} \d{2}\b", " ", p["text"]))
-    pdf_tx = [pdf_n(p) for p in pdf_items]
+    xlsx_tx = [xlsx_n(p) for p in xlsx_items]
     for b in bib_items:
         tn = n2(b["titel"])
-        if not any(tn in tx for tx in pdf_tx):
-            fehlt_pdf.append(b)
+        if not any(tn in tx for tx in xlsx_tx):
+            fehlt_xlsx.append(b)
     bib_tn = [n2(b["titel"]) for b in bib_items]
-    fehlt_bib = [p for p, tx in zip(pdf_items, pdf_tx) if not any(tn in tx for tn in bib_tn)]
-    return fehlt_pdf, fehlt_bib
+    fehlt_bib = [p for p, tx in zip(xlsx_items, xlsx_tx) if not any(tn in tx for tn in bib_tn)]
+    return fehlt_xlsx, fehlt_bib
 
 
 # --------------------------------------------------------------------------- Bericht
@@ -506,8 +477,8 @@ def konsole(rep):
             L.append(f"  FEHLT im Export: {x}")
     if rep["konsistenz"]:
         k = rep["konsistenz"]
-        L += ["", f"=== BibTeX <-> PDF: {len(k['bib_ohne_pdf'])} nur in BibTeX, {len(k['pdf_ohne_bib'])} nur im PDF ==="]
-        L += [f"  nur BibTeX: {x}" for x in k["bib_ohne_pdf"][:15]] + [f"  nur PDF:    {x}" for x in k["pdf_ohne_bib"][:15]]
+        L += ["", f"=== BibTeX <-> Excel: {len(k['bib_ohne_xlsx'])} nur in BibTeX, {len(k['xlsx_ohne_bib'])} nur in Excel ==="]
+        L += [f"  nur BibTeX: {x}" for x in k["bib_ohne_xlsx"][:15]] + [f"  nur Excel:  {x}" for x in k["xlsx_ohne_bib"][:15]]
     return "\n".join(L)
 
 
@@ -604,9 +575,9 @@ def html_bericht(rep):
             o.append("<table>" + "".join(f"<tr><td><span class='chip no'>fehlt im Export</span> {h(x)}</td></tr>" for x in b["weg"]) + "</table>")
     k = rep["konsistenz"]
     if k:
-        o.append(f"<h2>BibTeX ↔ PDF</h2><p>{len(k['bib_ohne_pdf'])} nur in BibTeX, {len(k['pdf_ohne_bib'])} nur im PDF.</p><table>")
-        o += [f"<tr><td><span class='chip in'>nur BibTeX</span> {h(x)}</td></tr>" for x in k["bib_ohne_pdf"]]
-        o += [f"<tr><td><span class='chip in'>nur PDF</span> {h(x)}</td></tr>" for x in k["pdf_ohne_bib"]]
+        o.append(f"<h2>BibTeX ↔ Excel</h2><p>{len(k['bib_ohne_xlsx'])} nur in BibTeX, {len(k['xlsx_ohne_bib'])} nur in Excel.</p><table>")
+        o += [f"<tr><td><span class='chip in'>nur BibTeX</span> {h(x)}</td></tr>" for x in k["bib_ohne_xlsx"]]
+        o += [f"<tr><td><span class='chip in'>nur Excel</span> {h(x)}</td></tr>" for x in k["xlsx_ohne_bib"]]
         o.append("</table>")
     o.append("</main></body></html>")
     return "\n".join(o)
@@ -620,11 +591,7 @@ def uebernehmen(quellen, rep):
                 shutil.copyfile(q["path"], bo.BIB)
             print(f"  übernommen: data/gris_export.bib ({len(q['items'])} Einträge)")
     for q in quellen:
-        if q["art"] == "pdf":
-            if Path(q["raw"]).resolve() != bo.RAW.resolve():
-                shutil.copyfile(q["raw"], bo.RAW)
-            bo.main()
-        elif q["art"] == "xlsx":
+        if q["art"] == "xlsx":
             if len(q["entries"]) < TEIL_EXPORT_ANTEIL * rep["anzahl_bestand"]:
                 print("  Excel ist ein Teilexport -> gris_alle.json bleibt unverändert.")
                 continue
@@ -655,7 +622,7 @@ def main():
     except Exception:
         pass
     ap = argparse.ArgumentParser(description="GRIS-Export validieren")
-    ap.add_argument("dateien", nargs="*", help=".bib/.txt (BibTeX), .pdf (oder pdftotext-Textdatei), .xlsx/.csv; "
+    ap.add_argument("dateien", nargs="*", help=".bib (BibTeX), .xlsx/.csv; "
                     "ohne Angabe: gris.bib + Research_Information_System.xlsx aus data/export/<Hauptperson>/")
     ap.add_argument("--person", default=None, help="Ordnername in data/export/ (Standard: Hauptperson aus data/personen.yaml)")
     ap.add_argument("--original", action="store_true", help="zusätzlich Titel/Autor*innen/Jahr gegen die DOI-Metadaten (doi.org) prüfen (braucht Internet, Cache: data/original_cache.json)")
@@ -667,8 +634,7 @@ def main():
         sys.exit(f"{a.person}: Validierung gibt es nur für {haupt}. Für weitere Personen: python py\\personen.py {a.person}")
     if not a.dateien:
         ordner = DATA / "export" / haupt
-        a.dateien = [str(p) for p in (ordner / "gris.bib", ordner / "Research_Information_System.xlsx",
-                                      ordner / "Research_Information_System.pdf") if p.exists()]
+        a.dateien = [str(p) for p in (ordner / "gris.bib", ordner / "Research_Information_System.xlsx") if p.exists()]
         if not a.dateien:
             sys.exit(f"Keine Dateien angegeben und data/export/{haupt}/ ist leer.")
         print(f"Eingabe aus data/export/{haupt}/: " + ", ".join(Path(f).name for f in a.dateien))
@@ -687,12 +653,12 @@ def main():
             "teilexport": teil, "probleme": q["probleme"]})
         q["_neu_items"] = nur_neu + [g["neu"] for g in geaendert]
 
-    # Soll-Abgleich gegen die Vereinigung aller hochgeladenen Quellen (beste Quelle gewinnt: pdf/xlsx vor bib)
+    # Soll-Abgleich gegen die Vereinigung aller hochgeladenen Quellen (beste Quelle gewinnt: xlsx vor bib)
     soll = yaml.safe_load((DATA / "neu_2026.yaml").read_text(encoding="utf-8")).get("eintraege") or []
-    rang = {"pdf": 0, "xlsx": 0, "bib": 1}
+    rang = {"xlsx": 0, "bib": 1}
     items = [it for q in sorted(quellen, key=lambda q: rang[q["art"]]) for it in q["items"]]
     ergebnis = soll_abgleich(soll, items)
-    # Wenn BibTeX und PDF vorliegen: Autor*innen zusätzlich über BibTeX prüfen
+    # Wenn BibTeX und Excel vorliegen: Autor*innen zusätzlich über BibTeX prüfen
     bibs = [q for q in quellen if q["art"] == "bib"]
     if bibs and len(quellen) > 1:
         for s, r in zip(soll, ergebnis):
@@ -741,12 +707,12 @@ def main():
         weg = [soll_titel(s) for s in stand if not finde(s, items)[0]]
         rep["bestand2026"] = {"gesamt": len(stand), "gefunden": len(stand) - len(weg), "weg": weg}
 
-    # BibTeX <-> PDF
-    pdfq = [q for q in quellen if q["art"] in ("pdf", "xlsx")]
+    # BibTeX <-> Excel
+    xlsxq = [q for q in quellen if q["art"] == "xlsx"]
     teil = {q["datei"] for q in rep["quellen"] if q["teilexport"]}
-    if bibs and pdfq and pdfq[0]["datei"] not in teil and bibs[0]["datei"] not in teil:
-        fb, fp = konsistenz(bibs[0]["items"], pdfq[0]["items"])
-        rep["konsistenz"] = {"bib_ohne_pdf": [rzeile(x) for x in fb], "pdf_ohne_bib": [rzeile(x) for x in fp]}
+    if bibs and xlsxq and xlsxq[0]["datei"] not in teil and bibs[0]["datei"] not in teil:
+        fb, fp = konsistenz(bibs[0]["items"], xlsxq[0]["items"])
+        rep["konsistenz"] = {"bib_ohne_xlsx": [rzeile(x) for x in fb], "xlsx_ohne_bib": [rzeile(x) for x in fp]}
 
     print(konsole(rep))
     (DATA / "validierung.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
