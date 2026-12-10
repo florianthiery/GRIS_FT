@@ -20,6 +20,7 @@ eintraege:
     lizenz: MIT
     beschreibung: "Python port of the alligator Allen Transformer: dates floating intervals from nearest fixed neighbours in correspondence-analysis space, derives Allen interval relations, exports RDF/Turtle, AMT Turtle, Neo4j Cypher and interactive views."
     gehoert_zu: Alpaca FAIR Framework
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: alpaca2026-alligator-ca
     typ: Daten/Software
@@ -32,6 +33,7 @@ eintraege:
     lizenz: MIT
     beschreibung: "Correspondence analysis (R) as step 1 of the Alligator workflow."
     gehoert_zu: Alpaca FAIR Framework
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: alpaca2026-amt-runner
     typ: Daten/Software
@@ -44,6 +46,7 @@ eintraege:
     lizenz: MIT
     beschreibung: "Academic Meta Tool - Reasoning Engine Runner: wrapper around AMT.engine (SHACL validation, fuzzy-logic reasoning, consistency check, export to Turtle, Cypher, CSV, interactive HTML graph, run report)."
     gehoert_zu: Alpaca FAIR Framework
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: alpaca2026-amt-engine
     typ: Daten/Software
@@ -56,3 +59,4 @@ eintraege:
     lizenz: MIT
     beschreibung: "Pure-Python reasoner for the Academic Meta Tool ontology: n-ary role-chain inference with six fuzzy-logic operators, SHACL validation, export to RDF/Turtle, Neo4j Cypher, CSV and interactive HTML graph."
     gehoert_zu: Alpaca FAIR Framework
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
