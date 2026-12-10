@@ -2634,6 +2634,125 @@
   "nr": 143
  },
  {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026.  alligator-engine: Allen Transformer (Version 0.16.0). doi: https://doi.org/10.5281/zenodo.24950492. https://github.com/alpaca-fair-framework/alligator-engine.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.24950492",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "alligatorengineallentransformer",
+  "nr": 144
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. amt-runner: run the AMT.engine pipeline on a Turtle file (Version 0.6.0). doi: https://doi.org/10.5281/zenodo.23669557. https://github.com/alpaca-fair-framework/amt-runner.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.23669557",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "amtrunnerruntheamtenginepipelineonaturtl",
+  "nr": 145
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. AMT.engine: Academic Meta Tool reasoning engine (Version 0.7.0). doi: https://doi.org/10.5281/zenodo.23669466. https://github.com/alpaca-fair-framework/amt-engine.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.23669466",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "amtengineacademicmetatoolreasoningengine",
+  "nr": 146
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. CAA2026-alligator: Alligator seriation output as RDF knowledge graph with Allen's interval algebra. https://github.com/leiza-scit/CAA2026-alligator.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "caa2026alligatoralligatorseriationoutput",
+  "nr": 147
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. CAA2026-amt: Potter Attribution @ AMT. https://github.com/leiza-scit/CAA2026-amt.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "caa2026amtpotterattributionamt",
+  "nr": 148
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. IPSDatedSites: findspot datings from samian potters' stamps as linked data (Version 1.0.0). https://github.com/leiza-rse/IPSDatedSites.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "ipsdatedsitesfindspotdatingsfromsamianpo",
+  "nr": 149
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Allard Mees. 2026. samian-amt: Potform, carrier, centre, actor (Version 0.24.0). https://github.com/leiza-scit/samian-amt.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "samianamtpotformcarriercentreactor",
+  "nr": 150
+ },
+ {
   "typ": "Beitrag nicht auf Konferenz",
   "zitation": "Thiery, Florian, and Anja Gerber. 2025. \"Interdisziplinäre Knowledge Graphen? Ortsdaten im Kontext von NFDI4Objects.\" NFDI4Memory AG Minimaldatensatz Historische Orte, Online, Internet, 2025-01-24. invited",
   "jahr": 2025,
@@ -2650,7 +2769,7 @@
   "bib_match": true,
   "bib_titel": "Interdisziplinäre Knowledge Graphen? Ortsdaten im Kontext von NFDI4Objects",
   "serie": "nfdimemoryagminimaldatensatzhistorischeorte",
-  "nr": 144
+  "nr": 151
  },
  {
   "typ": "Veranstaltung",
@@ -2667,7 +2786,7 @@
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub",
   "serie": "dihmalabworkshop",
-  "nr": 145
+  "nr": 152
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2686,7 +2805,7 @@
   "bib_match": true,
   "bib_titel": "Beyond Digital Boundaries - Working with Wikidata and OpenStreetMap",
   "serie": "ukirelanddigitalhumanitiesassociationannualevent",
-  "nr": 146
+  "nr": 153
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2705,7 +2824,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering within the NFDI (INFRA-WG-RSE)",
   "serie": "stbasenfdiuserconferenceucb",
-  "nr": 147
+  "nr": 154
  },
  {
   "typ": "Posterpräsentation",
@@ -2724,7 +2843,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering within the NFDI (INFRA-WG-RSE)",
   "serie": "derse",
-  "nr": 148
+  "nr": 155
  },
  {
   "typ": "Veranstaltung",
@@ -2741,7 +2860,7 @@
   "bib_match": true,
   "bib_titel": "WG Research Software Engineering",
   "serie": "sektioncommoninfrastructureinfraimnfdiev",
-  "nr": 149
+  "nr": 156
  },
  {
   "typ": "Veranstaltung",
@@ -2758,7 +2877,7 @@
   "bib_match": true,
   "bib_titel": "How to improve the visibility and added value of RSE(s) in NFDI",
   "serie": "derse",
-  "nr": 150
+  "nr": 157
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2777,7 +2896,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering in the NFDI (INFRA-WG-RSE) [Poster]",
   "serie": "derse",
-  "nr": 151
+  "nr": 158
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2796,7 +2915,7 @@
   "bib_match": true,
   "bib_titel": "RSE4Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code’",
   "serie": "ndconferenceonresearchdatainfrastructurecordi",
-  "nr": 152
+  "nr": 159
  },
  {
   "typ": "Posterpräsentation",
@@ -2815,7 +2934,7 @@
   "bib_match": true,
   "bib_titel": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
   "serie": "dersethconferenceforresearchsoftwareengineeringingermany",
-  "nr": 153
+  "nr": 160
  },
  {
   "typ": "Posterpräsentation",
@@ -2834,7 +2953,7 @@
   "bib_match": true,
   "bib_titel": "FOSS N4O Management Hub: Using RSE skills and Open Source Software to propose a heterogenious Management Hub in NFDI4Objects",
   "serie": "derse",
-  "nr": 154
+  "nr": 161
  },
  {
   "typ": "Posterpräsentation",
@@ -2853,7 +2972,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects and the Base4NFDI Services: An Overview",
   "serie": "stbasenfdiuserconferenceucb",
-  "nr": 155
+  "nr": 162
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2872,7 +2991,7 @@
   "bib_match": true,
   "bib_titel": "Saints, Ancestors and Ashes: Open Semantic Networks from Holy Wells and Ogham Inscriptions to the Campanian Ignimbrite",
   "serie": "archeofoss",
-  "nr": 156
+  "nr": 163
  },
  {
   "typ": "Posterpräsentation",
@@ -2891,7 +3010,7 @@
   "bib_match": true,
   "bib_titel": "Let us build a human network on Semantic Modelling and Linked Open Data for object-related FAIRification",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 157
+  "nr": 164
  },
  {
   "typ": "Veranstaltung",
@@ -2908,7 +3027,24 @@
   "bib_match": true,
   "bib_titel": "Sitzung des CC Semantic Modelling and LOD",
   "serie": "nfdiobjectscommunitycluster",
-  "nr": 158
+  "nr": 165
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, and Karsten Tolle. 2026. Fuzzy/Wobbly Ontology (fwO). https://github.com/caa-datadragons/FW_Ontology.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "fuzzywobblyontology",
+  "nr": 166
  },
  {
   "typ": "Daten/Software",
@@ -2925,7 +3061,7 @@
   "bib_match": true,
   "bib_titel": "Linked Open African Red Slip Ware",
   "serie": "linkedopenafricanredslipware",
-  "nr": 159
+  "nr": 167
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2945,7 +3081,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects Community Cluster Research Software Engineering (RSE)",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 160
+  "nr": 168
  },
  {
   "typ": "Veranstaltung",
@@ -2962,7 +3098,7 @@
   "bib_match": true,
   "bib_titel": "Sitzung des CC Research Software Engineering",
   "serie": "nfdiobjectscommunitycluster",
-  "nr": 161
+  "nr": 169
  },
  {
   "typ": "Konferenzbeitrag",
@@ -2981,7 +3117,7 @@
   "bib_match": true,
   "bib_titel": "Jupyter Python Minions - Simplifying SPARQL Queries and Visualisations for Archaeological Data",
   "serie": "derse",
-  "nr": 162
+  "nr": 170
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3000,7 +3136,7 @@
   "bib_match": true,
   "bib_titel": "Keeping it REAL: Sustainability Challenges for Research Software in Computational Archaeology [Poster]",
   "serie": "derse",
-  "nr": 163
+  "nr": 171
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3020,7 +3156,7 @@
   "bib_match": true,
   "bib_titel": "Linked Open Ogham. How to publish and interlink various Ogham Data?",
   "serie": "archeologiaetcalcolatori",
-  "nr": 164
+  "nr": 172
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3039,7 +3175,7 @@
   "bib_match": true,
   "bib_titel": "Linked Pipes @ Linked Pasts 7 - Introduction: Part 1",
   "serie": "linkedpasts",
-  "nr": 165
+  "nr": 173
  },
  {
   "typ": "Veranstaltung",
@@ -3056,7 +3192,24 @@
   "bib_match": true,
   "bib_titel": "Geodata in Linked Open Data and Wikidata in Practice",
   "serie": "opensciencefestival",
-  "nr": 166
+  "nr": 174
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lang, Sarah Wagner, and Gabriele Zöllner. 2026. Matrix: Tools und Services für Sammlungs- und Provenienzforschung (Version 2.0). doi: https://doi.org/10.5281/zenodo.17151594. https://github.com/n4o-rse/ta2-prov-tools-services-matrix.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.17151594",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "matrixtoolsundservicesfrsammlungsundprov",
+  "nr": 175
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3075,7 +3228,7 @@
   "bib_match": true,
   "bib_titel": "Interdisziplinäre Knowledge Graphen? Wieso man eine gemeinsame Object-Ontologie und ein Minimal-Metadatenset benötigt, um FDM in einem Knowledge Graphen zum Leben zu erwecken",
   "serie": "arbeitsgemeinschaftcomputeranwendungenundquantitativemethodeninderarchologie",
-  "nr": 167
+  "nr": 176
  },
  {
   "typ": "Posterpräsentation",
@@ -3094,7 +3247,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects Objects Ontology & Minimal Metadata Set",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 168
+  "nr": 177
  },
  {
   "typ": "Veranstaltung",
@@ -3111,7 +3264,7 @@
   "bib_match": true,
   "bib_titel": "Workshop VI: Harmonisierung und Integration von Konsortialdiensten durch Verknüpfung dezentraler Systeme in NFDI4Objects",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 169
+  "nr": 178
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3130,7 +3283,7 @@
   "bib_match": true,
   "bib_titel": "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem",
   "serie": "bookofabstractsdhd",
-  "nr": 170
+  "nr": 179
  },
  {
   "typ": "Posterpräsentation",
@@ -3149,7 +3302,7 @@
   "bib_match": true,
   "bib_titel": "Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem",
   "serie": "dhdnichtnurtext",
-  "nr": 171
+  "nr": 180
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3168,7 +3321,7 @@
   "bib_match": true,
   "bib_titel": "FAIRes Kulturerbe mit dem Smartphone und SfM? Neue Ideen mit Smartphone-Apps, Open-Source-Tools, Linked Open Data im Wikiversum und OSM",
   "serie": "photogrammetrielaserscanningoptischedmes",
-  "nr": 172
+  "nr": 181
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3187,7 +3340,7 @@
   "bib_match": true,
   "bib_titel": "FAIRes Kulturerbe mit dem Smartphone und SfM? Wie man das durch Smartphone Apps, Open Source Tools und semantische Annotation im Wikiversum und OSM erreichen kann",
   "serie": "oldenburgerdtage",
-  "nr": 173
+  "nr": 182
  },
  {
   "typ": "Posterpräsentation",
@@ -3206,7 +3359,7 @@
   "bib_match": true,
   "bib_titel": "FDM zum materiellen Erbe von rund drei Millionen Jahren Menschheits- und Umweltgeschichte",
   "serie": "forge",
-  "nr": 174
+  "nr": 183
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3225,7 +3378,7 @@
   "bib_match": true,
   "bib_titel": "RSE4Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code’",
   "serie": "proceedingsoftheconferenceonresearchdata",
-  "nr": 175
+  "nr": 184
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3244,7 +3397,7 @@
   "bib_match": true,
   "bib_titel": "How to improve the visibility and added value of RSE(s) in NFDI",
   "serie": "derse",
-  "nr": 176
+  "nr": 185
  },
  {
   "typ": "Veranstaltung",
@@ -3261,7 +3414,7 @@
   "bib_match": true,
   "bib_titel": "Hic sunt dracones - Real-world data-driven knowledge modelling resulting in Semantics and FAIR-LOD based tools and workflows",
   "serie": "universityof",
-  "nr": 177
+  "nr": 186
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3280,7 +3433,7 @@
   "bib_match": true,
   "bib_titel": "How to create a semantically interlinked Cultural Heritage Knowledge Graph from heterogeneous distributed repositories? Examples from Ogham Artefacts, Holy Wells and Cultural Heritage covered with Campanian Ignimbrite tephra",
   "serie": "chnt",
-  "nr": 178
+  "nr": 187
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3297,7 +3450,7 @@
   "bib_match": true,
   "bib_titel": "From Code to Community: FAIR4RS Practices in Computational Archaeology",
   "serie": "electroniccommunicationsoftheeasstdersep",
-  "nr": 179
+  "nr": 188
  },
  {
   "typ": "Posterpräsentation",
@@ -3316,7 +3469,7 @@
   "bib_match": true,
   "bib_titel": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research",
   "serie": "dersethconferenceforresearchsoftwareengineeringingermany",
-  "nr": 180
+  "nr": 189
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3335,7 +3488,7 @@
   "bib_match": true,
   "bib_titel": "Das Research Squirrel Engineers Network: FAIRification Tools und LOD-Projekte aus der Archäoinformatik und den Geowissenschaften",
   "serie": "archologischeinformationen",
-  "nr": 181
+  "nr": 190
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3354,7 +3507,7 @@
   "bib_match": true,
   "bib_titel": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen",
   "serie": "tagungsbandfossgiskonferenz",
-  "nr": 182
+  "nr": 191
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3374,7 +3527,7 @@
   "bib_match": true,
   "bib_titel": "Dealing with doubts: site georeferencing in archaeology and in the geosciences",
   "serie": "archeologiaetcalcolatori",
-  "nr": 183
+  "nr": 192
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3393,7 +3546,7 @@
   "bib_match": true,
   "bib_titel": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
   "serie": "journalofopenhumanitiesdata",
-  "nr": 184
+  "nr": 193
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3412,7 +3565,7 @@
   "bib_match": true,
   "bib_titel": "Low-Cost 3D-Digitalisierung mit SfM in Smartphone Apps. 3D-Modelle zum Mitnehmen und Open Data Publikation mit dem Wikiversum und OSM",
   "serie": "oldenburgerdtage",
-  "nr": 185
+  "nr": 194
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3431,7 +3584,7 @@
   "bib_match": true,
   "bib_titel": "Low-Cost-3D-Digitalisierung mit SfM in Smartphone-Apps - 3D-Modelle “zum Mitnehmen” und eine Open-Data-Publikation mit dem Wikiversium sowie OSM",
   "serie": "photogrammetrielaserscanningoptischedmes",
-  "nr": 186
+  "nr": 195
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3451,7 +3604,7 @@
   "bib_match": true,
   "bib_titel": "A Semi-Automatic Semantic-Model-Based Comparison Workflow for Archaeological Features on Roman Ceramics",
   "serie": "isprsinternationaljournalofgeoinformatio",
-  "nr": 187
+  "nr": 196
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3471,7 +3624,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects Community Cluster Semantic Modelling & Linked Open Data | TWGs: Meta-Index - Wikiversum - Wikibase - Maritimer Thesaurus",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 188
+  "nr": 197
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
@@ -3490,7 +3643,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects - Community Cluster “Semantic Modelling & Linked Open Data”",
   "serie": "nfdiobejctscommunitycluster",
-  "nr": 189
+  "nr": 198
  },
  {
   "typ": "Veranstaltung",
@@ -3507,7 +3660,7 @@
   "bib_match": true,
   "bib_titel": "Workshop III: Linked Open Data am Beispiel von RDF-Daten, Wikidata und Wikibase",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 190
+  "nr": 199
  },
  {
   "typ": "Veranstaltung",
@@ -3524,7 +3677,7 @@
   "bib_match": true,
   "bib_titel": "Hic sunt dracones! Semantics and archaeological Linked Open Data within the FAIRification process and Research Data Lifecycle along the Object Biography [Session]",
   "serie": "caa",
-  "nr": 191
+  "nr": 200
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3543,7 +3696,7 @@
   "bib_match": true,
   "bib_titel": "Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Task Areas Collecting und Protecting",
   "serie": "archologischeinformationen",
-  "nr": 192
+  "nr": 201
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3560,7 +3713,7 @@
   "bib_match": true,
   "bib_titel": "Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Arbeitsbereichen Collecting und Protecting",
   "serie": "verbandstagungdesnwvaev",
-  "nr": 193
+  "nr": 202
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3579,7 +3732,7 @@
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "serie": "oldenburgerdtage",
-  "nr": 194
+  "nr": 203
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3598,7 +3751,7 @@
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "serie": "photogrammetrielaserscanningoptischedmes",
-  "nr": 195
+  "nr": 204
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
@@ -3615,7 +3768,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware digital (ARS3D) - The Portal",
   "serie": "squirrelpapers",
-  "nr": 196
+  "nr": 205
  },
  {
   "typ": "Daten/Software",
@@ -3632,7 +3785,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Ontology",
   "serie": "africanredslipwaredigitalontology",
-  "nr": 197
+  "nr": 206
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3651,7 +3804,7 @@
   "bib_match": true,
   "bib_titel": "Semantic modelling and publishing African Red Slip Ware as Linked Data (preprint)",
   "serie": "proceedingsofthecaa",
-  "nr": 198
+  "nr": 207
  },
  {
   "typ": "Daten/Software",
@@ -3668,7 +3821,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Comparison-Data",
   "serie": "africanredslipwaredigitalcomparisondata",
-  "nr": 199
+  "nr": 208
  },
  {
   "typ": "Daten/Software",
@@ -3685,7 +3838,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Web-Application",
   "serie": "africanredslipwaredigitalwebapplication",
-  "nr": 200
+  "nr": 209
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
@@ -3702,7 +3855,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - How to create a Feature?",
   "serie": "squirrelpapers",
-  "nr": 201
+  "nr": 210
  },
  {
   "typ": "Daten/Software",
@@ -3719,7 +3872,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Graph-Data",
   "serie": "africanredslipwaredigitalgraphdata",
-  "nr": 202
+  "nr": 211
  },
  {
   "typ": "Daten/Software",
@@ -3736,7 +3889,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Features)",
   "serie": "africanredslipwaredigitalimages",
-  "nr": 203
+  "nr": 212
  },
  {
   "typ": "Daten/Software",
@@ -3753,7 +3906,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Objects)",
   "serie": "africanredslipwaredigitalimages",
-  "nr": 204
+  "nr": 213
  },
  {
   "typ": "Daten/Software",
@@ -3770,7 +3923,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Images (Comparisons)",
   "serie": "africanredslipwaredigitalimages",
-  "nr": 205
+  "nr": 214
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3789,7 +3942,7 @@
   "bib_match": true,
   "bib_titel": "Wikibase instances in the Cultural Heritage Domain: Examples from the German humanities NFDI consortia",
   "serie": "culturalheritageandnewtechnologieschnt",
-  "nr": 206
+  "nr": 215
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3808,7 +3961,7 @@
   "bib_match": true,
   "bib_titel": "3D and Research Data Management (RDM): Examples for semantic 3D annotation/modelling in the data qualification process in the NFDI consortia NFDI4Objects (N4O) and NFDI4Culture (N4C)",
   "serie": "oldenburgerdtage",
-  "nr": 207
+  "nr": 216
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3827,7 +3980,7 @@
   "bib_match": true,
   "bib_titel": "Distributed Research Data Knowledge Graphs - Challenges of federated queries using the Wikiverse and OpenStreetMap within the NFDI Knowledge Graph Ecosystem’",
   "serie": "ndconferenceonresearchdatainfrastructurecordi",
-  "nr": 208
+  "nr": 217
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3846,7 +3999,7 @@
   "bib_match": true,
   "bib_titel": "Distributed Research Data Knowledge Graphs - Challenges of federated queries using the Wikiverse and OpenStreetMap within the NFDI Knowledge Graph Ecosystem’",
   "serie": "proceedingsoftheconferenceonresearchdata",
-  "nr": 209
+  "nr": 218
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3865,7 +4018,7 @@
   "bib_match": true,
   "bib_titel": "RDM within Computational Archaeology: The Role of RDM in Archaeological RSE for Data FAIRification while creating FAIR4RS Code",
   "serie": "ndconferenceonresearchdatainfrastructurecordi",
-  "nr": 210
+  "nr": 219
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -3884,7 +4037,7 @@
   "bib_match": true,
   "bib_titel": "RDM within Computational Archaeology: The Role of RDM in Archaeological RSE for Data FAIRification while creating FAIR4RS Code",
   "serie": "proceedingsoftheconferenceonresearchdata",
-  "nr": 211
+  "nr": 220
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
@@ -3903,7 +4056,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects - Community Cluster “Research Software Engineering (RSE)”",
   "serie": "nfdiobejctscommunitycluster",
-  "nr": 212
+  "nr": 221
  },
  {
   "typ": "Posterpräsentation",
@@ -3922,7 +4075,7 @@
   "bib_match": true,
   "bib_titel": "Communities of Practice: Research Software Engineering within NFDI4Objects and the NFDI e.V. section Common Infrastructures applying FAIRification and RDM solutions",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 213
+  "nr": 222
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3941,7 +4094,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering in NFDI4Objects: Community building, implementation of FAIRification Tools and scripting in Computational Archaeology",
   "serie": "derse",
-  "nr": 214
+  "nr": 223
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -3960,7 +4113,7 @@
   "bib_match": true,
   "bib_titel": "FAIR4RS in Action: Lightweight Tooling for Computational Archaeology",
   "serie": "electroniccommunicationsoftheeasst",
-  "nr": 215
+  "nr": 224
  },
  {
   "typ": "Konferenzbeitrag",
@@ -3980,7 +4133,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare",
   "serie": "deutschermuseumsbundfgdokumentationherbsttagung",
-  "nr": 216
+  "nr": 225
  },
  {
   "typ": "Veranstaltung",
@@ -3997,7 +4150,7 @@
   "bib_match": true,
   "bib_titel": "CAA 2021 - Digital Dragons: Hic sunt dracones – Improving knowledge exchange in the Semantic Web with Linked Open and FAIR data (S2 Session)",
   "serie": "cyprusuniversityoftechnology",
-  "nr": 217
+  "nr": 226
  },
  {
   "typ": "Veranstaltung",
@@ -4014,7 +4167,7 @@
   "bib_match": true,
   "bib_titel": "Session: Research Data Management in Cultural Heritage goes Digital – New Technologies along the object biography",
   "serie": "culturalheritageandnewtechnologieschnt",
-  "nr": 218
+  "nr": 227
  },
  {
   "typ": "Posterpräsentation",
@@ -4033,7 +4186,7 @@
   "bib_match": true,
   "bib_titel": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks",
   "serie": "dersethconferenceforresearchsoftwareengineeringingermany",
-  "nr": 219
+  "nr": 228
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -4050,7 +4203,7 @@
   "bib_match": true,
   "bib_titel": "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland",
   "serie": "tagungsbandderdtageindresden",
-  "nr": 220
+  "nr": 229
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4069,7 +4222,7 @@
   "bib_match": true,
   "bib_titel": "Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK",
   "serie": "ukirelanddigitalhumanitiesassociationannualevent",
-  "nr": 221
+  "nr": 230
  },
  {
   "typ": "Veranstaltung",
@@ -4086,7 +4239,7 @@
   "bib_match": true,
   "bib_titel": "Little Minions: Our little minions IV: small tools with major impact",
   "serie": "caain",
-  "nr": 222
+  "nr": 231
  },
  {
   "typ": "Posterpräsentation",
@@ -4105,7 +4258,7 @@
   "bib_match": true,
   "bib_titel": "Little Minions in Archaeology - An open space for RSE software and small scripts in digital archaeology",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 223
+  "nr": 232
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4124,7 +4277,7 @@
   "bib_match": true,
   "bib_titel": "FAIRyland",
   "serie": "chnt",
-  "nr": 224
+  "nr": 233
  },
  {
   "typ": "Daten/Software",
@@ -4141,7 +4294,7 @@
   "bib_match": true,
   "bib_titel": "FAIRyland",
   "serie": "fairyland",
-  "nr": 225
+  "nr": 234
  },
  {
   "typ": "Veranstaltung",
@@ -4158,7 +4311,7 @@
   "bib_match": true,
   "bib_titel": "Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK",
   "serie": "ukirelanddigitalhumanitiesassociationannualevent",
-  "nr": 226
+  "nr": 235
  },
  {
   "typ": "Posterpräsentation",
@@ -4177,7 +4330,24 @@
   "bib_match": true,
   "bib_titel": "Little Minions in Archaeology An open space for RSE software and small scripts in digital archaeology",
   "serie": "sorseinternationalseriesofresearchsoftwareeventssorse",
-  "nr": 227
+  "nr": 236
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian, Sophie C. Schmidt, and Allard Mees. 2026. alligator-ca: correspondence analysis for the Alligator (Version 0.1.0). doi: https://doi.org/10.5281/zenodo.24950475. https://github.com/alpaca-fair-framework/alligator-ca.",
+  "jahr": 2026,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.24950475",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "alligatorcacorrespondenceanalysisforthea",
+  "nr": 237
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4196,7 +4366,7 @@
   "bib_match": true,
   "bib_titel": "Taming the Space: Semantic Modelling using Linked Open Data of Fuzzy Wobbling Geospatial Data from the Archaeological and Geosciences domains",
   "serie": "caa",
-  "nr": 228
+  "nr": 238
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4215,7 +4385,7 @@
   "bib_match": true,
   "bib_titel": "Interdisciplinary Knowledge Graphs: Semantic Modelling using Linked Open Data, Wikibase and the Wikiverse",
   "serie": "culturalheritageandnewtechnologieschnt",
-  "nr": 229
+  "nr": 239
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4234,7 +4404,7 @@
   "bib_match": true,
   "bib_titel": "FAIRifizierung mit Citizen Science? Herausforderungen bei der Integration von archäologischen Daten in das Wikiversum und Open Street Map",
   "serie": "caadeworkshop",
-  "nr": 230
+  "nr": 240
  },
  {
   "typ": "Veranstaltung",
@@ -4251,7 +4421,7 @@
   "bib_match": true,
   "bib_titel": "Workshop: Linked Open Data: Research Tools and Wikidata",
   "serie": "graphnrjointconferencegraphsandnetworksinthefourthdimensiontimeandtemporalityascategoriesofconnectedness",
-  "nr": 231
+  "nr": 241
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -4270,7 +4440,7 @@
   "bib_match": true,
   "bib_titel": "Preprint of Software Review for the Software PointSamplingTool",
   "serie": "archologischeinformationenhttps",
-  "nr": 232
+  "nr": 242
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -4289,7 +4459,7 @@
   "bib_match": true,
   "bib_titel": "3D und FDM: Beispiele für semantische 3D-Annotation und -Modellierung im Datenqualifizierungsprozess in Konsortien der Nationalen Forschungsdateninfrastruktur (NFDI)",
   "serie": "photogrammetrielaserscanningoptischedmes",
-  "nr": 233
+  "nr": 243
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4309,7 +4479,7 @@
   "bib_match": true,
   "bib_titel": "#LinkedPipes - Linked Data Tools and Workflows",
   "serie": "linkedpastsclusteraligninglinkedgeodataandtools",
-  "nr": 234
+  "nr": 244
  },
  {
   "typ": "Daten/Software",
@@ -4326,7 +4496,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - API",
   "serie": "africanredslipwaredigitalapi",
-  "nr": 235
+  "nr": 245
  },
  {
   "typ": "Daten/Software",
@@ -4343,7 +4513,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware Digital (ARS3D) - Comparison-Script",
   "serie": "africanredslipwaredigitalcomparisonscrip",
-  "nr": 236
+  "nr": 246
  },
  {
   "typ": "Daten/Software",
@@ -4360,7 +4530,7 @@
   "bib_match": true,
   "bib_titel": "re3dragon - REsearch REsource REgistry for DataDragons",
   "serie": "re3dragonresearchresourceregistryfordata",
-  "nr": 237
+  "nr": 247
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
@@ -4377,7 +4547,7 @@
   "bib_match": true,
   "bib_titel": "African Red Slip Ware - Additional Iconography Catalogue",
   "serie": "squirrelpapers",
-  "nr": 238
+  "nr": 248
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4396,7 +4566,7 @@
   "bib_match": true,
   "bib_titel": "NAVIS.one - A Maritime Thesaurus based on NAVIS I-III",
   "serie": "workshoponamaritimemetathesaurus",
-  "nr": 239
+  "nr": 249
  },
  {
   "typ": "Daten/Software",
@@ -4413,7 +4583,7 @@
   "bib_match": true,
   "bib_titel": "Linked Archaeological Data Ontology",
   "serie": "linkedarchaeologicaldataontology",
-  "nr": 240
+  "nr": 250
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4432,7 +4602,7 @@
   "bib_match": true,
   "bib_titel": "FAIRifizierung / FAIRification ? Was ist das, brauche ich das und wie mache ich das?",
   "serie": "gemeinsameskolloquiumfrexamenskandidatinneningyptologie",
-  "nr": 241
+  "nr": 251
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4452,7 +4622,7 @@
   "bib_match": true,
   "bib_titel": "Fuzzy & Wobbling - How to tame space and time?",
   "serie": "dn",
-  "nr": 242
+  "nr": 252
  },
  {
   "typ": "Vorlesung",
@@ -4469,7 +4639,7 @@
   "bib_match": true,
   "bib_titel": "Kleinfund-Dokumentation mit der Hilfe von Semantik",
   "serie": "",
-  "nr": 243
+  "nr": 253
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4488,7 +4658,7 @@
   "bib_match": true,
   "bib_titel": "NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare",
   "serie": "herderinstitut",
-  "nr": 244
+  "nr": 254
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4508,7 +4678,7 @@
   "bib_match": true,
   "bib_titel": "Semantic Modelling using LOD techniques of Uncertainty, Vagueness and Ambiguities in the Archaeological Domain",
   "serie": "clarenetworkshop",
-  "nr": 245
+  "nr": 255
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4528,7 +4698,7 @@
   "bib_match": true,
   "bib_titel": "(3D-)Digitalisierung von archäologischen Objekten: Objektbiographien und digitale Workflows am Beispiel der Task Area Collecting von NFDI4Objects",
   "serie": "biodiversiteadienfdibiodiversitycoffeelecture",
-  "nr": 246
+  "nr": 256
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4548,7 +4718,7 @@
   "bib_match": true,
   "bib_titel": "3D-Erfassung und FAIRe Publikation von Cultural Heritage Artefakten - und was das Semantic Web damit zu tun hat",
   "serie": "agdtreffen",
-  "nr": 247
+  "nr": 257
  },
  {
   "typ": "Daten/Software",
@@ -4565,7 +4735,7 @@
   "bib_match": true,
   "bib_titel": "Jupyter Notebooks and Linked Open Data",
   "serie": "jupyternotebooksandlinkedopendata",
-  "nr": 248
+  "nr": 258
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4584,7 +4754,7 @@
   "bib_match": true,
   "bib_titel": "LOD Objects in Action III: TEI/EpiDoc Ogham Data - How to integrate TEI data into the NFDI Knowledge Graph Infrastructure",
   "serie": "textshowandtelltools",
-  "nr": 249
+  "nr": 259
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4603,7 +4773,7 @@
   "bib_match": true,
   "bib_titel": "A sparqling little minion? Linked Open Data in Action with the SPARQLing Unicorn QGIS Plugin",
   "serie": "caa",
-  "nr": 250
+  "nr": 260
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4622,7 +4792,7 @@
   "bib_match": true,
   "bib_titel": "Beyond Digital Boundaries - Linked Open Data and Wikidata with OG(H)AM and Holy Wells",
   "serie": "ukirelanddigitalhumanitiesassociationannualevent",
-  "nr": 251
+  "nr": 261
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4641,7 +4811,7 @@
   "bib_match": true,
   "bib_titel": "Bridging Stones and Volcanoes: Can Semantic Modelling, Visualisation, and Little Minions Bridge Archaeology and Geosciences?",
   "serie": "caalocalchaptermeetingnetherlandsflanders",
-  "nr": 252
+  "nr": 262
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4660,7 +4830,7 @@
   "bib_match": true,
   "bib_titel": "Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster)",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 253
+  "nr": 263
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4680,7 +4850,7 @@
   "bib_match": true,
   "bib_titel": "Citizen Science trifft Linked Open Data: Potenziale und Grenzen digitaler Methodik",
   "serie": "digitalclassicistseminar",
-  "nr": 254
+  "nr": 264
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4699,7 +4869,7 @@
   "bib_match": true,
   "bib_titel": "Data integration Knowledge Graph - MATHS meets CULTURAL HERITAGE (Vortrag)",
   "serie": "dihmalabworkshop",
-  "nr": 255
+  "nr": 265
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4718,7 +4888,7 @@
   "bib_match": true,
   "bib_titel": "How Squirrels can help to feed Wikidata and the Wikibase Ecosystem. Examples from the Wikiprojects “Ogham Stones”, “Holy Wells“, “Linked Reindeers in Alta”, “Linked Open Samian Ware”, and the “fuzzy-sl” Wikibase",
   "serie": "caa",
-  "nr": 256
+  "nr": 266
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4738,7 +4908,7 @@
   "bib_match": true,
   "bib_titel": "How to FAIRify Citizen Science? Using the Wikibase Ecosystem for Volunteered Cultural Heritage Information Systems",
   "serie": "mediawikiusersanddevelopersconferencefall",
-  "nr": 257
+  "nr": 267
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4755,7 +4925,7 @@
   "bib_match": true,
   "bib_titel": "Inschriften und der \"Knowledge Graph … wie CIDOC-CRM als Referenzmodell fungiert …",
   "serie": "workshopobjekttextbild",
-  "nr": 258
+  "nr": 268
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4772,7 +4942,7 @@
   "bib_match": true,
   "bib_titel": "KG Workshop SAMIAN WARE & OGHAM STONES; Workshop “Was kann ein Knowledge Graph?”",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 259
+  "nr": 269
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4791,7 +4961,7 @@
   "bib_match": true,
   "bib_titel": "LOD Objects in Action I: Jupyter Python Notebook Minions - Simplifying LOD SPARQL queries and visualisations for archaeological data",
   "serie": "textshowandtelltools",
-  "nr": 260
+  "nr": 270
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
@@ -4810,7 +4980,7 @@
   "bib_match": true,
   "bib_titel": "LOD Objects in Actions II: SPARQLing Unicorn – Integrating geospatial LOD SPARQL queries for visualisations in QGIS",
   "serie": "textshowandtelltools",
-  "nr": 261
+  "nr": 271
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4829,7 +4999,7 @@
   "bib_match": true,
   "bib_titel": "My Jupyter Python Minion! Jupyter Notebooks to SPARQL query Wikidata and Solid Pods",
   "serie": "caa",
-  "nr": 262
+  "nr": 272
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4848,7 +5018,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering in der NFDI - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code",
   "serie": "caadeworkshop",
-  "nr": 263
+  "nr": 273
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4867,7 +5037,7 @@
   "bib_match": true,
   "bib_titel": "Research Software Engineering in Research Data Infrastructures - The Role of Research Software Engineers in creating FAIR Data with FAIR4RS Code (Votrag)",
   "serie": "dihmalabworkshop",
-  "nr": 264
+  "nr": 274
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4886,7 +5056,7 @@
   "bib_match": true,
   "bib_titel": "Research Squirrel Engineering Community-driven grassroots Research FAIRification Tools (RFAIRT) coded from Humanities and Geosciences [Poster]",
   "serie": "derse",
-  "nr": 265
+  "nr": 275
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4905,7 +5075,7 @@
   "bib_match": true,
   "bib_titel": "Research Squirrel Engineers: How an independent RSE-driven network may help the NFDI",
   "serie": "derse",
-  "nr": 266
+  "nr": 276
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4924,7 +5094,7 @@
   "bib_match": true,
   "bib_titel": "Vom Ogham-Stein zum FAIR/LO(U)D Digital Object: Wie Gigha Brewing und der federated Knowledge Graph historische Artefakte lebendig machen",
   "serie": "caadeworkshop",
-  "nr": 267
+  "nr": 277
  },
  {
   "typ": "Konferenzbeitrag",
@@ -4943,7 +5113,7 @@
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub (Votrag)",
   "serie": "dihmalabworkshop",
-  "nr": 268
+  "nr": 278
  },
  {
   "typ": "Vorlesung",
@@ -4960,7 +5130,7 @@
   "bib_match": true,
   "bib_titel": "Bridging Humanities and Geosciences",
   "serie": "",
-  "nr": 269
+  "nr": 279
  },
  {
   "typ": "Vorlesung",
@@ -4977,7 +5147,7 @@
   "bib_match": true,
   "bib_titel": "Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowledge Graph Ecosystem?",
   "serie": "",
-  "nr": 270
+  "nr": 280
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -4994,7 +5164,92 @@
   "bib_match": true,
   "bib_titel": "From Pocket to Knowledge Graph: Low-Cost 3D Capturing with Smartphones and Semantic FAIR Modelling in the SquirrelBase",
   "serie": "tagungsbandderdtageindresden",
-  "nr": 271
+  "nr": 281
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian. 2026. Academic Meta Tool Playground. https://github.com/leiza-rse/amt-playground.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "academicmetatoolplayground",
+  "nr": 282
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian. 2026. beaverbridge-registry: Registry of static Wikibase instances (Version 1.0.0). https://github.com/beaverbridge-framework/beaverbridge-registry.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "beaverbridgeregistryregistryofstaticwiki",
+  "nr": 283
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian. 2026. facem2lod: FACEM ceramic fabrics as Linked Open Data (Version 0.3.0). https://github.com/Research-Squirrel-Engineers/facem2lod.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "facem2lodfacemceramicfabricsaslinkedopen",
+  "nr": 284
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian. 2026. SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice (Version 0.9.1). doi: https://doi.org/10.5281/zenodo.19650452. https://n4o-rse.github.io/oer-001-sparqling-archaeology/.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "10.5281/zenodo.19650452",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "sparqlingarchaeologyknowledgegraphswikid",
+  "nr": 285
+ },
+ {
+  "typ": "Daten/Software",
+  "zitation": "Thiery, Florian. 2026. wikibase-static: Static, read-only HTML demonstrators for Wikibase instances (Version 0.33.0). https://github.com/n4o-rse/wikibase-static.",
+  "jahr": 2026,
+  "webanzeige": "01",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
+  "flags": [],
+  "access": "",
+  "doi": "",
+  "forthcoming": false,
+  "gris_jahr_abweichung": false,
+  "bib_match": false,
+  "bib_titel": "",
+  "serie": "wikibasestaticstaticreadonlyhtmldemonstr",
+  "nr": 286
  },
  {
   "typ": "Daten/Software",
@@ -5011,7 +5266,7 @@
   "bib_match": true,
   "bib_titel": "Archaeo-Natural Ontology (ArNO) - v0.1",
   "serie": "archaeonaturalontology",
-  "nr": 272
+  "nr": 287
  },
  {
   "typ": "Konferenzbeitrag",
@@ -5030,7 +5285,7 @@
   "bib_match": true,
   "bib_titel": "Poseidon2LOD (Poster)",
   "serie": "nfdiobjectscommunitymeeting",
-  "nr": 273
+  "nr": 288
  },
  {
   "typ": "Konferenzbeitrag",
@@ -5049,7 +5304,7 @@
   "bib_match": true,
   "bib_titel": "Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks",
   "serie": "esciencetageinheidelberg",
-  "nr": 274
+  "nr": 289
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -5068,7 +5323,7 @@
   "bib_match": true,
   "bib_titel": "Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks",
   "serie": "esciencetage",
-  "nr": 275
+  "nr": 290
  },
  {
   "typ": "Konferenzbeitrag",
@@ -5087,7 +5342,7 @@
   "bib_match": true,
   "bib_titel": "FAIRifying Interdisciplinary Heterogeneous Information Networks in the Cultural Heritage Domain",
   "serie": "chnt",
-  "nr": 276
+  "nr": 291
  },
  {
   "typ": "Konferenzbeitrag",
@@ -5106,7 +5361,7 @@
   "bib_match": true,
   "bib_titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
   "serie": "caa",
-  "nr": 277
+  "nr": 292
  },
  {
   "typ": "Beitrag im Sammelwerk",
@@ -5125,7 +5380,7 @@
   "bib_match": true,
   "bib_titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
   "serie": "caadigitalhorizons",
-  "nr": 278
+  "nr": 293
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -5144,7 +5399,7 @@
   "bib_match": true,
   "bib_titel": "Diskussionsbeitrag: Handreichung zur Rezension von Forschungssoftware in der Archäologie und den Altertumswissenschaften",
   "serie": "archologischeinformationen",
-  "nr": 279
+  "nr": 294
  },
  {
   "typ": "Zeitschriftenaufsatz",
@@ -5163,7 +5418,7 @@
   "bib_match": true,
   "bib_titel": "Recommendations for the review of archaeological research software",
   "serie": "archologischeinformationen",
-  "nr": 280
+  "nr": 295
  },
  {
   "typ": "Veranstaltung",
@@ -5180,7 +5435,7 @@
   "bib_match": true,
   "bib_titel": "Our Little Minions pt. VI: small tools with major impact [Session]",
   "serie": "caa",
-  "nr": 281
+  "nr": 296
  },
  {
   "typ": "Veranstaltung",
@@ -5197,7 +5452,7 @@
   "bib_match": true,
   "bib_titel": "CAA 2021 - Digital Crossroads: Our little minions, part 3: small tools with major impact (S13 Session)",
   "serie": "cyprusuniversityoftechnology",
-  "nr": 282
+  "nr": 297
  },
  {
   "typ": "Veranstaltung",
@@ -5214,6 +5469,6 @@
   "bib_match": true,
   "bib_titel": "MediaWiki Users and Developers Conference Fall 2025",
   "serie": "mediawikiusersanddevelopersconferencefall",
-  "nr": 283
+  "nr": 298
  }
 ]

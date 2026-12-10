@@ -82,5 +82,104 @@
   "seit": "2026-12-10",
   "stand": "2026-12-10",
   "offen": []
+ },
+ "alpaca2026-alligator-engine": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "alpaca2026-alligator-ca": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "alpaca2026-amt-runner": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "alpaca2026-amt-engine": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "leiza2026-samian-amt": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "leiza2026-caa2026-alligator": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "leiza2026-caa2026-amt": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "leiza2026-amt-playground": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "leiza2026-ipsdatedsites": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-wikibase-static": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-oer-sparqling-archaeology": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-ta2-prov-tools-services-matrix": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner, GRIS fehlen: Thiery",
+   "Autor*innen (BibTeX): erwartet Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Thiery, Wagner, Zöllner, GRIS Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner"
+  ]
+ },
+ "bbf2026-beaverbridge-registry": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Schenk, Thiery, GRIS fehlen: Schenk",
+   "Autor*innen (BibTeX): erwartet Schenk, Thiery, GRIS Thiery"
+  ]
+ },
+ "caadd2026-fw-ontology": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Tolle, Thiery, GRIS fehlen: Thiery",
+   "Autor*innen (BibTeX): erwartet Tolle, Thiery, GRIS Thiery, Tolle"
+  ]
+ },
+ "rse2026-facem2lod": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
  }
 }
