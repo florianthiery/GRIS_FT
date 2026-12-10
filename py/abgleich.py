@@ -65,12 +65,19 @@ def _cache():
     return json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
 
 
+def _familie(a):
+    """Nachname aus CSL-Autor (family, sonst 'Nachname, Vorname' aus literal)."""
+    return (a.get("family") or (a.get("literal") or "").split(",")[0]).strip()
+
+
 def hole(doi, offline_meldung=[False]):
     """CSL-JSON zur DOI (doi.org, Content Negotiation: Crossref, DataCite, Zenodo ...). None, wenn nicht erreichbar."""
     doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", doi.strip())
     c = _cache()
     if doi in c:
-        return c[doi]
+        o = c[doi]
+        o["autoren"] = [x.split(",")[0].strip() for x in o.get("autoren", [])]   # Cache aus älteren Läufen: 'Nachname, Vorname'
+        return o
     if offline_meldung[0]:   # in diesem Lauf schon gescheitert -> nicht erneut versuchen
         return None
     try:
@@ -84,7 +91,7 @@ def hole(doi, offline_meldung=[False]):
         return None
     t = j.get("title") or ""
     jahr = ((j.get("issued") or j.get("published") or {}).get("date-parts") or [[None]])[0][0]
-    o = {"titel": t if isinstance(t, str) else " ".join(t), "autoren": [a.get("family") or a.get("literal") or "" for a in j.get("author") or []],
+    o = {"titel": t if isinstance(t, str) else " ".join(t), "autoren": [_familie(a) for a in j.get("author") or []],
          "jahr": jahr, "container": j.get("container-title") or "", "volume": j.get("volume") or "", "issue": j.get("issue") or "",
          "seiten": j.get("page") or ""}
     c[doi] = o
@@ -95,7 +102,7 @@ def hole(doi, offline_meldung=[False]):
 def original_checks(s, it, nachname):
     """Original (DOI-Metadaten) gegen GRIS. Rückgabe wie pruefe(): Liste {feld, soll, ist, ok, stufe}."""
     doi = (s.get("doi") or "").strip()
-    if not doi or it is None:
+    if not doi or it is None or s.get("typ") == "Herausgeberschaft":   # Band-/Heft-DOI: Metadaten beschreiben das Heft, nicht den Eintrag
         return []
     o = hole(doi)
     if not o:
@@ -193,7 +200,9 @@ def main():
     for k in erledigt:
         print(f"  erledigt: {k.replace('|', ' – ')}")
         dec.pop(k)
-    print(f"{len(offen)} offene Abweichung(en), {sum(1 for k in dec if k in aktiv)} entschieden und noch nicht umgesetzt.")
+    umzusetzen = sum(1 for k, d in dec.items() if k in aktiv and d.get("umgesetzt") != "akzeptiert")
+    akzeptiert = sum(1 for k, d in dec.items() if k in aktiv and d.get("umgesetzt") == "akzeptiert")
+    print(f"{len(offen)} offene Abweichung(en); entschieden: {umzusetzen} noch umzusetzen, {akzeptiert} bewusst akzeptiert.")
     if a.liste or not offen:
         if erledigt and not a.liste:
             speichere(dec)

@@ -283,6 +283,11 @@ def typ_im_bestand(titel):
     return next(iter(t)) if len(t) == 1 else ""
 
 
+def doi_in(doi, text):
+    """DOI als eigenständige Zeichenfolge im Text (10.14279/eceasst.v86.1 steckt NICHT in ...v86.1.2800)."""
+    return bool(re.search(r"(?<![0-9a-z/_-])" + re.escape(doi.lower()) + r"(?![0-9a-z/_-]|\.[0-9a-z])", text.lower()))
+
+
 def kandidaten(s, items):
     """Alle plausiblen Treffer eines Soll-Eintrags: Liste (Score, Index, Art)."""
     doi = clean_doi(s.get("doi", ""))
@@ -298,7 +303,7 @@ def kandidaten(s, items):
         it_typ = it["typ"] or typ_je_titel.get(ti) or typ_im_bestand(it["titel"])
         typ_passt = not (s.get("typ") and it_typ and it_typ != s["typ"])
         sc, h = 0, ""
-        if doi and (doi == it["doi"] or doi in it["text"].lower()):
+        if doi and (doi == it["doi"] or doi_in(doi, it["text"])):
             sc, h = 1.0, "DOI"
         elif tn and tn in tx:
             # gleicher Titel, aber anderes Jahr UND anderer Ressourcentyp (ohne DOI-Treffer): anderer Beitrag
@@ -351,7 +356,7 @@ def pruefe(s, it, how):
         add("Typ", s.get("typ"), it["typ"], it["typ"] == s.get("typ"))
     soll_doi = clean_doi(s.get("doi", ""))
     if soll_doi:
-        ist = it["doi"] or (soll_doi if soll_doi in it["text"].lower() else "")
+        ist = it["doi"] or (soll_doi if doi_in(soll_doi, it["text"]) else "")
         if ist == soll_doi:
             add("DOI", soll_doi, ist, True)
         elif ist:

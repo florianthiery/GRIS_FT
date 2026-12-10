@@ -42,10 +42,12 @@
   "offen": []
  },
  "sefidbari2026-eceasst-crosswalk": {
-  "status": "ok",
+  "status": "pruefen",
   "seit": "2026-12-10",
   "stand": "2026-12-10",
-  "offen": []
+  "offen": [
+   "Autor*innen (Original): erwartet Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Garcia Castro, GRIS fehlen/Reihenfolge: Garcia Castro"
+  ]
  },
  "eide2026-vagueness-working-paper": {
   "status": "ok",
