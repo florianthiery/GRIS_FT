@@ -256,6 +256,89 @@ eintraege:
     notiz: "N4O-Quartalsbericht. DOI/URL: TBD."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
+  # --- Publikationen aus dem N4O-Quartalsbericht ------------------------------------
+  - id: mees2026-johd-samian-wikidata
+    typ: Zeitschriftenaufsatz
+    autoren: [Allard Mees, Florian Thiery]
+    titel: "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub"
+    jahr: 2026
+    zeitschrift: "Journal of Open Humanities Data"
+    verlag: "Ubiquity Press"   # ? Annahme
+    jahrgang: "12"
+    band: "16"   # Heft
+    seiten: "1 - 17"
+    doi: 10.5334/johd.427
+    flags: [peer-reviewed]
+    access: gold
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: thiery2026-johd-stones-wells-tephra
+    typ: Zeitschriftenaufsatz
+    autoren: [Florian Thiery, Fiona Schenk, Daria Stefan, Anne-Karoline Distel, Peter Thiery]
+    titel: "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
+    jahr: 2026
+    zeitschrift: "Journal of Open Humanities Data"
+    verlag: "Ubiquity Press"   # ? Annahme
+    jahrgang: "12"
+    band: "10"   # Heft
+    seiten: "1 - 16"
+    doi: 10.5334/johd.425
+    flags: [peer-reviewed]
+    access: gold
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: tolle2026-caa2025-fuzziness-proceedings
+    typ: Beitrag im Sammelwerk
+    autoren: [Karsten Tolle, Sebastian Gampe, Florian Thiery]
+    titel: "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph"
+    jahr: 2026
+    sammelwerk: "CAA 2025 - Digital Horizons: Embracing Heritage in an Evolving World Proceedings"
+    reihe: "CAA Proceedings"
+    seiten: "1 - 18"
+    doi: 10.5281/zenodo.18957128
+    flags: [peer-reviewed]
+    access: diamond
+    proceedings: ja
+    notiz: "Zu diesem Titel gibt es in GRIS schon den CAA-2025-Konferenzbeitrag (2025); hier das Proceedings-Paper 2026."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: thiery2026-fossgis-osm-wissensgraphen
+    typ: Beitrag im Sammelwerk
+    autoren: [Florian Thiery, Fiona Schenk, Peter Thiery]
+    titel: "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen"
+    jahr: 2026
+    sammelwerk: "Tagungsband FOSSGIS-Konferenz 2026"
+    doi: 10.5281/zenodo.18175408
+    flags: [peer-reviewed]
+    access: diamond
+    proceedings: ja
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: sefidbari2026-eceasst-crosswalk
+    typ: Zeitschriftenaufsatz
+    autoren: [Maryam Sefidbari, Aida Jafarbigloo, Lu Gan, Ulrik Stervbo, Stephan Druskat, Florian Thiery, Brigitte Mathiak, Astrid Nieße, Oliver Werth, Stephan Ferenz, Leyla Jael Garcia Castro]
+    titel: "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas"
+    jahr: 2026
+    zeitschrift: "Electronic Communications of the EASST"
+    verlag: "Berlin University Publishing Journals"   # wie bei deRSE25
+    verlagsort: Berlin
+    jahrgang: "86"
+    band: "1"
+    doi: 10.14279/ECEASST.V86.1.2800
+    flags: [peer-reviewed]
+    access: diamond
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: eide2026-vagueness-working-paper
+    typ: Arbeits- und Diskussionspapier
+    autoren: [Ø. Eide, Sebastian Gampe, Chiara G. M. Girotto, J. Köster, Allard Mees, Florian Thiery, Mattis thor Straten, Karsten Tolle]   # ? Vornamen von Eide und Köster ergänzen (Quelle nennt nur Initialen)
+    titel: "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain"
+    jahr: 2026
+    verlag: Zenodo
+    doi: 10.5281/zenodo.19877824
+    access: diamond
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
 # Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
 korrekturen:
   - eintrag: "Don't flatten the doubt: Modelling Vagueness, Uncertainty … (CHNT31, 2026-11-11)"
