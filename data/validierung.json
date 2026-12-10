@@ -1467,7 +1467,7 @@
    "typ": "Zeitschriftenaufsatz",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "DOI",
    "checks": [
     {
@@ -1537,9 +1537,10 @@
      "feld": "Autor*innen (Original)",
      "soll": "Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Garcia Castro",
      "ist": "fehlen/Reihenfolge: Garcia Castro",
-     "ok": false,
+     "ok": true,
      "stufe": "fehler",
-     "entscheidung": null
+     "entscheidung": "gris",
+     "akzeptiert": true
     },
     {
      "feld": "Jahr (Original)",
@@ -3823,8 +3824,8 @@
    "gefunden": "Federated Knowledge Graph Ecosystem"
   }
  ],
- "soll_ok": 62,
+ "soll_ok": 63,
  "soll_entschieden": 0,
- "soll_pruefen": 1,
+ "soll_pruefen": 0,
  "soll_fehlt": 0
 }

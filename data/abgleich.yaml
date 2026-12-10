@@ -8,15 +8,6 @@ entscheidungen:
   soll: 'alligator-ca: correspondence analysis for the Alligator (step 1)'
   datum: '2026-12-10'
   umgesetzt: akzeptiert
-- id: goth2026-derse26-part1
-  feld: Titel (Original)
-  gilt: gris
-  ist: A Community-Based Crosswalk Analysis of Research Software Metadata Schemas
-  soll: 'Electronic Communications of the EASST, Vol. 86 No. 1 (2026): deRSE26 - Selected
-    Contributions of the 6th Conference for Research Software Engineering in Germany
-    (Part 1)'
-  datum: '2026-12-10'
-  umgesetzt: akzeptiert
 - id: n4o2026-dmb-herbsttagung
   feld: Autor*innen (Original)
   gilt: gris
@@ -63,20 +54,8 @@ entscheidungen:
 - id: sefidbari2026-eceasst-crosswalk
   feld: Autor*innen (Original)
   gilt: gris
-  ist: 'fehlen/Reihenfolge: Jafarbigloo, Aida, Gan, Lu, Stervbo, Ulrik, Druskat, Stephan,
-    Thiery, Florian, Mathiak, Brigitte, Nieße, Astrid, Werth, Oliver, Ferenz, Stephan,
-    Garcia Castro, Leyla Jael'
-  soll: Sefidbari, Maryam, Jafarbigloo, Aida, Gan, Lu, Stervbo, Ulrik, Druskat, Stephan,
-    Thiery, Florian, Mathiak, Brigitte, Nieße, Astrid, Werth, Oliver, Ferenz, Stephan,
-    Garcia Castro, Leyla Jael
-  datum: '2026-12-10'
-  umgesetzt: akzeptiert
-- id: thiery2026-3dtage-proc-fdo
-  feld: Autor*innen (Original)
-  gilt: gris
-  ist: 'fehlen/Reihenfolge: Kasten, Megan Nichole, Distel, Anne-Karoline, Thiery,
-    Peter Alois'
-  soll: Thiery, Florian, Kasten, Megan Nichole, Distel, Anne-Karoline, Thiery, Peter
-    Alois
+  ist: 'fehlen/Reihenfolge: Garcia Castro'
+  soll: Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth,
+    Ferenz, Garcia Castro
   datum: '2026-12-10'
   umgesetzt: akzeptiert
