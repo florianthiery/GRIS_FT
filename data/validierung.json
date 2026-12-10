@@ -1,17 +1,31 @@
 {
  "datum": "2026-12-10",
- "anzahl_bestand": 312,
+ "anzahl_bestand": 315,
  "quellen": [
   {
    "datei": "gris.bib",
    "art": "bib",
-   "anzahl": 315,
-   "anzahl_alt": 312,
-   "gleich": 312,
+   "anzahl": 332,
+   "anzahl_alt": 315,
+   "gleich": 315,
    "neu": [
-    "2026 · — · Federated Knowledge Graph Ecosystem",
-    "2026 · — · Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
-    "2026 · — · Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase"
+    "2026 · — · bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data",
+    "2026 · — · chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
+    "2026 · — · Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology",
+    "2026 · — · Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowled",
+    "2026 · — · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
+    "2026 · — · Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland un",
+    "2026 · — · Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically ",
+    "2026 · — · Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem",
+    "2026 · — · From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in th",
+    "2026 · — · From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D",
+    "2026 · — · From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
+    "2026 · — · How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta To",
+    "2026 · — · Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult",
+    "2026 · — · Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geogra",
+    "2026 · — · Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
+    "2026 · — · Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated",
+    "2026 · — · Why and How: WikiKult's Living Toolkit for Open Cultural Data"
    ],
    "entfernt": [],
    "geaendert": [],
@@ -23,13 +37,27 @@
   {
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
-   "anzahl": 315,
-   "anzahl_alt": 312,
-   "gleich": 312,
+   "anzahl": 332,
+   "anzahl_alt": 315,
+   "gleich": 315,
    "neu": [
-    "2026 · Beitrag nicht auf Konferenz · Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase",
-    "2026 · Beitrag nicht auf Konferenz · Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
-    "2026 · Beitrag nicht auf Konferenz · Federated Knowledge Graph Ecosystem"
+    "2026 · Konferenzbeitrag · Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
+    "2026 · Konferenzbeitrag · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
+    "2026 · Konferenzbeitrag · Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology",
+    "2026 · Konferenzbeitrag · Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geogra",
+    "2026 · Konferenzbeitrag · Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland un",
+    "2026 · Konferenzbeitrag · Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem",
+    "2026 · Konferenzbeitrag · Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated",
+    "2026 · Konferenzbeitrag · From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in th",
+    "2026 · Konferenzbeitrag · chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
+    "2026 · Konferenzbeitrag · From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D",
+    "2026 · Konferenzbeitrag · How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta To",
+    "2026 · Konferenzbeitrag · From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
+    "2026 · Konferenzbeitrag · bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data",
+    "2026 · Konferenzbeitrag · Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically ",
+    "2026 · Konferenzbeitrag · Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowled",
+    "2026 · Konferenzbeitrag · Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult",
+    "2026 · Konferenzbeitrag · Why and How: WikiKult's Living Toolkit for Open Cultural Data"
    ],
    "entfernt": [],
    "geaendert": [],
@@ -791,9 +819,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Alpino, Trognitz, Thiery, Patterson, Fuchsgruber",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CHNT31",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Alpino, Trognitz, Thiery, Patterson, Fuchsgruber",
+     "ist": "Alpino, Trognitz, Thiery, Patterson, Fuchsgruber",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult"
   },
   {
    "id": "n4o2026-dmb-herbsttagung",
@@ -801,9 +873,60 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.23041879",
+     "ist": "10.5281/zenodo.23041879",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schmidt, Schenk, Straten, Gerber",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Deutscher Museumsbund | FG Dokumentation | Herbsttagung 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schmidt, Schenk, Straten, Gerber",
+     "ist": "Thiery, Schmidt, Schenk, Straten, Gerber",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika"
   },
   {
    "id": "n4o2026-archeofoss-fdox",
@@ -811,9 +934,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Distel, Tharandt",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "ArcheoFOSS 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Distel, Tharandt",
+     "ist": "Thiery, Distel, Tharandt",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in the Archaeological LOD Cloud"
   },
   {
    "id": "mees2026-johd-samian-wikidata",
@@ -1544,9 +1711,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Alpino, Thiery, Trognitz, Patterson, Fuchsgruber",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Alpino, Thiery, Trognitz, Patterson, Fuchsgruber",
+     "ist": "Alpino, Thiery, Trognitz, Patterson, Fuchsgruber",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Why and How: WikiKult's Living Toolkit for Open Cultural Data"
   },
   {
    "id": "n4o2026-jcm-crossy-crosswalks",
@@ -1554,9 +1765,55 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Gerber, Thiery",
+     "ist": "fehlen: Gerber",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Gerber, Thiery",
+     "ist": "Thiery",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    }
+   ],
+   "gefunden": "Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological Knowledge Graph Ecosystem"
   },
   {
    "id": "n4o2026-jcm-code-is-data",
@@ -1564,9 +1821,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology"
   },
   {
    "id": "n4o2026-jcm-bb5kbc-sites",
@@ -1574,9 +1875,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Schmidt, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Schmidt, Thiery",
+     "ist": "Schmidt, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data"
   },
   {
    "id": "n4o2026-fdh-smartphone-3d",
@@ -1584,9 +1929,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Distel",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "FAIR Digital Heritage Conference",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Distel",
+     "ist": "Thiery, Distel",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D Heritage FAIR"
   },
   {
    "id": "goth2026-derse26-part1",
@@ -1770,9 +2159,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18726192",
+     "ist": "10.5281/zenodo.18726192",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Kasten, Distel, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Oldenburger 3D-Tage zu Gast in Dresden",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Kasten, Distel, Thiery",
+     "ist": "Thiery, Kasten, Distel, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland und Schottland"
   },
   {
    "id": "n4o2026-3dtage-hosentasche",
@@ -1780,9 +2213,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18726246",
+     "ist": "10.5281/zenodo.18726246",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Oldenburger 3D-Tage zu Gast in Dresden",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase"
   },
   {
    "id": "n4o2026-derse26-poster-geospatial",
@@ -1952,9 +2429,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18826868",
+     "ist": "10.5281/zenodo.18826868",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schubert",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "deRSE26 - 6th Conference for Research Software Engineering in Germany",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schubert",
+     "ist": "Thiery, Schubert",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "chublets.software - Building a FAIR Software Marketplace for Cultural Heritage"
   },
   {
    "id": "n4o2026-ghent-ars",
@@ -1962,9 +2483,60 @@
    "typ": "Konferenzbeitrag",
    "kat": "ARS3D",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › ARS3D",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.19068907",
+     "ist": "10.5281/zenodo.19068907",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Mees, Rokohl",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "From Kiln to Context, African Red Slip Ware Workshop in Ghent",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Mees, Rokohl",
+     "ist": "Thiery, Mees, Rokohl",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project"
   },
   {
    "id": "n4o2026-fossgis-talk",
@@ -1972,9 +2544,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.19200628",
+     "ist": "10.5281/zenodo.19200628",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schenk, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "FOSSGIS 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schenk, Thiery",
+     "ist": "Thiery, Schenk, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated Knowledge Graph Ecosystem"
   },
   {
    "id": "n4o2026-caa-s35-session",
@@ -2318,9 +2934,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schenk, Stefan, Kasten, Noback, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schenk, Stefan, Kasten, Noback, Thiery",
+     "ist": "Thiery, Schenk, Stefan, Kasten, Noback, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem"
   },
   {
    "id": "n4o2026-caa-crosswalking",
@@ -2328,9 +2988,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Gerber, Thiery, Wagner, Straten, Strohm, Schenk, Stefan, Noback, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Gerber, Thiery, Wagner, Straten, Strohm, Schenk, Stefan, Noback, Thiery",
+     "ist": "Gerber, Thiery, Wagner, Straten, Strohm, Schenk, Stefan, Noback, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowledge Graph Ecosystem"
   },
   {
    "id": "n4o2026-caa-dating-conquest",
@@ -2338,9 +3042,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Mees, Thiery, Pferdehirt",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Mees, Thiery, Pferdehirt",
+     "ist": "Mees, Thiery, Pferdehirt",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically sensitive Arretine terra sigil"
   },
   {
    "id": "n4o2026-caa-how-sure",
@@ -2348,9 +3096,53 @@
    "typ": "Konferenzbeitrag",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Konferenzbeitrag",
+     "ist": "Konferenzbeitrag",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "international",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Mees",
+     "ist": "Thiery, Mees",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta Tool"
   },
   {
    "id": "n4o2026-textplus-24",
@@ -2529,8 +3321,8 @@
    "gefunden": "Federated Knowledge Graph Ecosystem"
   }
  ],
- "soll_ok": 46,
+ "soll_ok": 62,
  "soll_entschieden": 0,
- "soll_pruefen": 0,
- "soll_fehlt": 17
+ "soll_pruefen": 1,
+ "soll_fehlt": 0
 }

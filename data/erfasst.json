@@ -274,5 +274,110 @@
   "seit": "2026-12-10",
   "stand": "2026-12-10",
   "offen": []
+ },
+ "n4o2026-chnt31-wikikult": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-dmb-herbsttagung": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-archeofoss-fdox": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-jcm-wikikult-toolkit": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-jcm-crossy-crosswalks": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Gerber, Thiery, GRIS fehlen: Gerber",
+   "Autor*innen (BibTeX): erwartet Gerber, Thiery, GRIS Thiery"
+  ]
+ },
+ "n4o2026-jcm-code-is-data": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-jcm-bb5kbc-sites": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-fdh-smartphone-3d": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-3dtage-cultural-heritage-fdo": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-3dtage-hosentasche": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-derse26-chublets": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-ghent-ars": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-fossgis-talk": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-caa-federating": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-caa-crosswalking": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-caa-dating-conquest": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-caa-how-sure": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
  }
 }
