@@ -5,6 +5,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "gold",
   "doi": "10.5281/zenodo.13833999",
@@ -17,10 +18,11 @@
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
-  "zitation": "Thiery, Florian, Lutz Schubert, and Allard Mees. 2024. \"NFDI4Objects - Community Cluster “Research Software Engineering (RSE)”.\" In NFDI4Obejcts Community Cluster, doi: https://doi.org/10.5281/zenodo.10512603. peerreviewed Access: type unclear",
+  "zitation": "Thiery, Florian, Lutz Schubert, and Allard Mees. 2024. \"NFDI4Objects - Community Cluster “Research Software Engineering (RSE)”.\" In NFDI4Obejcts Community Cluster, doi: https://doi.org/10.5281/zenodo.10512603. peer-reviewed Access: type unclear",
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -39,6 +41,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -57,6 +60,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/zenodo.6386604",
@@ -73,6 +77,7 @@
   "jahr": 2021,
   "webanzeige": "04",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/zenodo.5642976",
@@ -89,6 +94,7 @@
   "jahr": 2021,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/zenodo.5646897",
@@ -105,6 +111,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "",
@@ -117,10 +124,11 @@
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
-  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David WiggWolf. 2021. \"How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data..\" Persual. https://app.perusall.com/courses/graphsand-networks-in-the-humanities-conference-2022/how_to_handle_vagueness_and_uncertainty_in_graph_etcflorian_mees_tolle_wolf-pdf. peer-reviewed short conference paper Access: closed",
+  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2021. \"How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data..\" Persual. https://app.perusall.com/courses/graphs-and-networks-in-the-humanities-conference-2022/how_to_handle_vagueness_and_uncertainty_in_graph_etc-florian_mees_tolle_wolf-pdf. peer-reviewed short conference paper Access: closed",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -139,6 +147,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/ZENODO.5415571",
@@ -151,10 +160,11 @@
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
-  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David WiggWolf. 2021. \"Nomisma Uncertainty and AMT Vagueness Modelling Approaches.\" Squirrel Papers 3,1, 4-13. Zenodo. doi: https://doi.org/10.5281/ZENODO.5520977. Access: green",
+  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2021. \"Nomisma Uncertainty and AMT Vagueness Modelling Approaches.\" Squirrel Papers 3,1, 4-13. Zenodo. doi: https://doi.org/10.5281/ZENODO.5520977. Access: green",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/ZENODO.5520977",
@@ -167,10 +177,11 @@
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
-  "zitation": "Thiery, Florian, and Allard Mees. 2021. \"re3dragon – A Research Registry Resource API for Data Dragons.\" XIII, 3: Special Supplement, ArcheoFOSS 2021 15th conference, 32-33. doi: https://doi.org/10.5281/zenodo.5702409. peerreviewed Access: green",
+  "zitation": "Thiery, Florian, and Allard Mees. 2021. \"re3dragon – A Research Registry Resource API for Data Dragons.\" XIII, 3: Special Supplement, ArcheoFOSS 2021 15th conference, 32-33. doi: https://doi.org/10.5281/zenodo.5702409. peer-reviewed Access: green",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -181,7 +192,6 @@
   "bib_match": true,
   "bib_titel": "re3dragon – A Research Registry Resource API for Data Dragons",
   "serie": "xiii",
-  "titel_korrigiert": "re3dragon: A REsearch REgistry REsource for Data Dragons",
   "nr": 11
  },
  {
@@ -190,6 +200,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -208,6 +219,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -226,6 +238,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -244,6 +257,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -262,6 +276,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -280,6 +295,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -294,10 +310,11 @@
  },
  {
   "typ": "Arbeits- und Diskussionspapier",
-  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David WiggWolf. 2021. \"TRAIL2.2: Evaluation of fuzziness and wobbliness in numismatics and ceramology.\" doi: https://doi.org/10.5281/zenodo.5654897. peer-reviewed Access: green",
+  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2021. \"TRAIL2.2: Evaluation of fuzziness and wobbliness in numismatics and ceramology.\" doi: https://doi.org/10.5281/zenodo.5654897. peer-reviewed Access: green",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -312,10 +329,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, Anja Gerber, Kristina Fischer, and Lasse Mempel-Länger. 2026. \"Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem.\" In Book of Abstracts DHd 2026: Nicht nur Text, nicht nur Daten, edited by Silke Schwandt, Gabriel Viehhauser, Tara Andrews, and Thomas Wallnig, 668 - 671. doi: https://doi.org/10.5281/zenodo.18591948. peer-reviewed Access: diamond",
+  "zitation": "Thiery, Florian, Anja Gerber, Kristina Fischer, and Lasse Mempel-Länger. 2026. \"Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem.\" In Book of Abstracts - DHd 2026: Nicht nur Text, nicht nur Daten, edited by Silke Schwandt, Gabriel Viehhauser, Tara Andrews, and Thomas Wallnig, 668 - 671. doi: https://doi.org/10.5281/zenodo.18591948. peer-reviewed Access: diamond",
   "jahr": 2026,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -330,10 +348,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "thor Straten, Mattis, Steffen Strohm, Florian Thiery, and Matthias Renz. 2025. \"Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks.\" In EScience-Tage 2025: Research Data Management: Challenges in a Changing World, edited by Vincent Heuveline, 54–76. Heidelberg: heiBOOKS. doi: https://doi.org/10.11588/heibooks.1652.c23914. peer-reviewed Access: gold",
+  "zitation": "thor Straten, Mattis, Steffen Strohm, Florian Thiery, and Matthias Renz. 2025. \"Data-Driven Community Standards for Interdisciplinary Heterogeneous Information Networks.\" In E-Science-Tage 2025: Research Data Management: Challenges in a Changing World, edited by Vincent Heuveline, 54–76. Heidelberg: heiBOOKS. doi: https://doi.org/10.11588/heibooks.1652.c23914. peer-reviewed Access: gold",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -352,6 +371,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -370,6 +390,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -384,10 +405,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Rossenova, Lozana, Fidan Limani, Carsten Fortmann-Grote, Angelika Kaplan, Florian Thiery, Atif Latif, Renat Shigapov, Benjamin Zapilko, Moritz Schubotz, Heike Fliegl, and Tabea Tietz. 2025. \"How are NFDI consortia using Knowledge Graphs? An overview of common functions and challenges by the Working Group “Knowledge Graphs”.\" In Proceedings of the Conference on Research Data Infrastructure 2025, edited by York Sure-Vetter, and Paul Groth, Genève: Zenodo. doi: https://doi.org/10.5281/zenodo.16736077. peerreviewed Access: diamond",
+  "zitation": "Rossenova, Lozana, Fidan Limani, Carsten Fortmann-Grote, Angelika Kaplan, Florian Thiery, Atif Latif, Renat Shigapov, Benjamin Zapilko, Moritz Schubotz, Heike Fliegl, and Tabea Tietz. 2025. \"How are NFDI consortia using Knowledge Graphs? An overview of common functions and challenges by the Working Group “Knowledge Graphs”.\" In Proceedings of the Conference on Research Data Infrastructure 2025, edited by York Sure-Vetter, and Paul Groth, Genève: Zenodo. doi: https://doi.org/10.5281/zenodo.16736077. peer-reviewed Access: diamond",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -402,10 +424,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, Fiona Schenk, Peter Thiery, and Susanne Thiery. 2025. \"Low-Cost-3D-Digitalisierung mit SfM in Smartphone-Apps - 3D-Modelle “zum Mitnehmen” und eine Open-Data-Publikation mit dem Wikiversium sowie OSM.\" In Photogrammetrie – Laserscanning – Optische 3DMesstechnik. Beiträge der Oldenburger 3D-Tage und des BIMtages 2025, edited by Thomas Luhmann, and Till Sieberth, 144–153. Oldenburg (Oldenburg): Wichmann Verlag. peer-reviewed Access: closed",
+  "zitation": "Thiery, Florian, Fiona Schenk, Peter Thiery, and Susanne Thiery. 2025. \"Low-Cost-3D-Digitalisierung mit SfM in Smartphone-Apps - 3D-Modelle “zum Mitnehmen” und eine Open-Data-Publikation mit dem Wikiversium sowie OSM.\" In Photogrammetrie – Laserscanning – Optische 3D-Messtechnik. Beiträge der Oldenburger 3D-Tage und des BIMtages 2025, edited by Thomas Luhmann, and Till Sieberth, 144–153. Oldenburg (Oldenburg): Wichmann Verlag. peer-reviewed Access: closed",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -424,6 +447,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -442,6 +466,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -460,6 +485,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -478,6 +504,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -496,6 +523,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -510,10 +538,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, Allard Mees, Bernhard Weisser, Felix F. Schäfer, Stefanie Baars, Sonja Nolte, Henriette Senst, and Philipp von Rummel. 2023. \"Object-related Research Data Workflows within NFDI4Objects and beyond.\" In 1st Conference on Research Data Infrastructure (CoRDI) Connecting Communities, Conference on Research Data Infrastructure (CoRDI) 1. doi: https://doi.org/10.52825/cordi.v1i.326. peer-reviewed short conference paper Access: gold",
+  "zitation": "Thiery, Florian, Allard Mees, Bernhard Weisser, Felix F. Schäfer, Stefanie Baars, Sonja Nolte, Henriette Senst, and Philipp von Rummel. 2023. \"Object-related Research Data Workflows within NFDI4Objects and beyond.\" In 1st Conference on Research Data Infrastructure (CoRDI) - Connecting Communities, Conference on Research Data Infrastructure (CoRDI) 1. doi: https://doi.org/10.52825/cordi.v1i.326. peer-reviewed short conference paper Access: gold",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -528,10 +557,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"Taming Ambiguity Dealing with doubts in archaeological datasets using LOD.\" In CAA 2018: Human History and Digital Future: The Proceedings of the 46th Annual Conference on Computer Applications and Quantitative Methods in Archaeology,, CAA 2018, 145-159. Tübingen: Universitätsbibliothek Tübingen. doi: https://doi.org/10.15496/publikation-87762. https://publikationen.uni-tuebingen.de/xmlui/handle/10900/146421. peer-reviewed Access: gold",
+  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"Taming Ambiguity - Dealing with doubts in archaeological datasets using LOD.\" In CAA 2018: Human History and Digital Future: The Proceedings of the 46th Annual Conference on Computer Applications and Quantitative Methods in Archaeology,, CAA 2018, 145-159. Tübingen: Universitätsbibliothek Tübingen. doi: https://doi.org/10.15496/publikation-87762. https://publikationen.uni-tuebingen.de/xmlui/handle/10900/146421. peer-reviewed Access: gold",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -550,6 +580,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -560,15 +591,15 @@
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "serie": "photogrammetrielaserscanningoptischedmes",
-  "titel_korrigiert": "ARS3D: Close to the Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "nr": 32
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David WiggWolf. 2022. \"How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data.\" In Pre-Proceedings of Graphs and Networks in the Humanities 2022 (Graphum2022), Amsterdam, The Netherlands (virtual), 3.-4.2.2022 (Session Session 10: Archaeology, Part 10.3), Squirrel Papers 4,1, No.2. Zenodo. doi: https://doi.org/10.5281/zenodo.7184523. Access: closed",
+  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2022. \"How to handle vagueness and uncertainty in graph-based LOD knowledge modelling? Dealing with archaeological numismatic and ceramological real world data.\" In Pre-Proceedings of Graphs and Networks in the Humanities 2022 (Graphum2022), Amsterdam, The Netherlands (virtual), 3.-4.2.2022 (Session Session 10: Archaeology, Part 10.3), Squirrel Papers 4,1, No.2. Zenodo. doi: https://doi.org/10.5281/zenodo.7184523. Access: closed",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "closed",
   "doi": "10.5281/zenodo.7184523",
@@ -585,6 +616,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -599,10 +631,11 @@
  },
  {
   "typ": "Beitrag im Sammelwerk",
-  "zitation": "Thiery, Florian, and Allard Mees. 2022. \"Taming Ambiguity Dealing with doubts in archaeological datasets using LOD (preprint).\" In Proceedings of the CAA 2018, Tübingen, doi: https://doi.org/10.5281/zenodo.7361759. https://zenodo.org/record/1202168#.Y5HO9XbMKUk. peerreviewed Access: green",
+  "zitation": "Thiery, Florian, and Allard Mees. 2022. \"Taming Ambiguity - Dealing with doubts in archaeological datasets using LOD (preprint).\" In Proceedings of the CAA 2018, Tübingen, doi: https://doi.org/10.5281/zenodo.7361759. https://zenodo.org/record/1202168#.Y5HO9XbMKUk. peer-reviewed Access: green",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -621,6 +654,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -639,6 +673,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -657,6 +692,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -675,6 +711,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -693,6 +730,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -712,6 +750,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -731,6 +770,7 @@
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.10978097",
@@ -747,6 +787,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -762,10 +803,11 @@
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
-  "zitation": "Thiery, Florian. 2023. \"FAIRifizierung / FAIRification ? Was ist das, brauche ich das und wie mache ich das?\" Gemeinsames Kolloquium für Examenskandidat*innen in Ägyptologie, altorientalische Philologie und vorderasiatische Archäologie JGU Mainz | 23. November 2023, Johannes GutenbergUniversität Mainz FB 07 / IAW / Klassische Archäologie, Mainz, 2023-11-23 - 2023-11-23. invited",
+  "zitation": "Thiery, Florian. 2023. \"FAIRifizierung / FAIRification ?  Was ist das, brauche ich das und wie mache ich das?\" Gemeinsames Kolloquium für Examenskandidat*innen in Ägyptologie, altorientalische Philologie und vorderasiatische Archäologie JGU Mainz | 23. November 2023, Johannes Gutenberg-Universität Mainz FB 07 / IAW / Klassische Archäologie, Mainz, 2023-11-23 - 2023-11-23. invited",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -780,10 +822,11 @@
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
-  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"LEIZAForschungsdaten in der großen weiten Welt der Citizen Science.\" Wintervorträge der Gesellschaft der Freunde des RGZM, 2023-02-07. invited international",
+  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"LEIZA-Forschungsdaten in der großen weiten Welt der Citizen Science.\" Wintervorträge der Gesellschaft der Freunde des RGZM, 2023-02-07. invited international",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -803,6 +846,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -815,10 +859,11 @@
  },
  {
   "typ": "Beitrag nicht auf Konferenz",
-  "zitation": "Heinz, Guido, Allard Mees, and Florian Thiery. 2020. \" Forschungsdatenbanken und Forschungstools am RGZM: Wozu eigentlich?\" Wintervorträge des RömischGermanischen Zentralmuseums, Römisch-Germanisches Zentralmuseum - Leibniz-Forschungsinstitut für Archäologie, Mainz, 2020-03-10. invited",
+  "zitation": "Heinz, Guido, Allard Mees, and Florian Thiery. 2020. \" Forschungsdatenbanken und Forschungstools am RGZM: Wozu eigentlich?\" Wintervorträge des Römisch-Germanischen Zentralmuseums, Römisch-Germanisches Zentralmuseum - Leibniz-Forschungsinstitut für Archäologie, Mainz, 2020-03-10. invited",
   "jahr": 2020,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -833,10 +878,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "thor Straten, Mattis, and Florian Thiery. 2025. ArchaeoNatural Ontology (ArNO) - v0.1. doi: https://doi.org/10.5281/zenodo.15095413.",
+  "zitation": "thor Straten, Mattis, and Florian Thiery. 2025. Archaeo-Natural Ontology (ArNO) - v0.1. doi: https://doi.org/10.5281/zenodo.15095413.",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.15095413",
@@ -853,6 +899,7 @@
   "jahr": 2025,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.17790290",
@@ -869,6 +916,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -885,6 +933,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -901,6 +950,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -917,6 +967,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.15477358",
@@ -933,6 +984,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -949,6 +1001,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.11064526",
@@ -965,6 +1018,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -981,6 +1035,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.11064284",
@@ -997,6 +1052,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7391278",
@@ -1013,6 +1069,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7391345",
@@ -1029,6 +1086,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7391086",
@@ -1045,6 +1103,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7143098",
@@ -1061,6 +1120,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7143094",
@@ -1077,6 +1137,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7377740",
@@ -1093,6 +1154,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7353771",
@@ -1109,6 +1171,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.7353771",
@@ -1121,10 +1184,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "Thiery, Florian. 2021. African Red Slip Ware Digital (ARS3D) API. doi: https://doi.org/10.17605/OSF.IO/WRJ7K.",
+  "zitation": "Thiery, Florian. 2021. African Red Slip Ware Digital (ARS3D) - API. doi: https://doi.org/10.17605/OSF.IO/WRJ7K.",
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.17605/OSF.IO/WRJ7K",
@@ -1141,6 +1205,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5647827",
@@ -1153,10 +1218,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "Thiery, Florian. 2021. African Red Slip Ware Digital (ARS3D) Comparison-Script. doi: https://doi.org/10.5281/zenodo.5647864.",
+  "zitation": "Thiery, Florian. 2021. African Red Slip Ware Digital (ARS3D) - Comparison-Script. doi: https://doi.org/10.5281/zenodo.5647864.",
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5647864",
@@ -1169,10 +1235,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "Thiery, Florian, Louise Rokohl, Anke Dingler, and Samantha Beck. 2021. African Red Slip Ware Digital (ARS3D) - GraphData. doi: https://doi.org/10.5281/zenodo.5642750.",
+  "zitation": "Thiery, Florian, Louise Rokohl, Anke Dingler, and Samantha Beck. 2021. African Red Slip Ware Digital (ARS3D) - Graph-Data. doi: https://doi.org/10.5281/zenodo.5642750.",
   "jahr": 2021,
   "webanzeige": "04",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5642750",
@@ -1189,6 +1256,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5645253",
@@ -1201,10 +1269,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "Thiery, Florian, Louise Rokohl, Jonas Veller, and Laura Raddatz. 2021. African Red Slip Ware Digital (ARS3D) Images (Features). doi: https://doi.org/10.5281/zenodo.5645236.",
+  "zitation": "Thiery, Florian, Louise Rokohl, Jonas Veller, and Laura Raddatz. 2021. African Red Slip Ware Digital (ARS3D) - Images (Features). doi: https://doi.org/10.5281/zenodo.5645236.",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5645236",
@@ -1217,10 +1286,11 @@
  },
  {
   "typ": "Daten/Software",
-  "zitation": "Thiery, Florian, Louise Rokohl, Jonas Veller, and Laura Raddatz. 2021. African Red Slip Ware Digital (ARS3D) Images (Objects). doi: https://doi.org/10.5281/zenodo.5645179.",
+  "zitation": "Thiery, Florian, Louise Rokohl, Jonas Veller, and Laura Raddatz. 2021. African Red Slip Ware Digital (ARS3D) - Images (Objects). doi: https://doi.org/10.5281/zenodo.5645179.",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5645179",
@@ -1237,6 +1307,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5642891",
@@ -1253,6 +1324,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.17605/OSF.IO/P5TKW",
@@ -1269,6 +1341,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5767082",
@@ -1285,6 +1358,7 @@
   "jahr": 2021,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -1301,6 +1375,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -1317,6 +1392,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5722941",
@@ -1333,6 +1409,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5338740",
@@ -1349,6 +1426,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.5771731",
@@ -1365,6 +1443,7 @@
   "jahr": 2020,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.4305708",
@@ -1381,6 +1460,7 @@
   "jahr": 2020,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -1393,10 +1473,11 @@
  },
  {
   "typ": "Herausgeberschaft",
-  "zitation": "Caspart, René, Florian Goth, Oliver Karras, Jan Linxweiler, Florian Thiery, and Joachim Wuttke, ed. 2025. deRSE25 Selected Contributions of the 5th Conference for Research Software Engineering in Germany. Electronic Communications of the EASST 85. Berlin: Berlin University Publishing Journals. doi: https://doi.org/10.14279/eceasst.v85. Access: diamond",
+  "zitation": "Caspart, René, Florian Goth, Oliver Karras, Jan Linxweiler, Florian Thiery, and Joachim Wuttke, ed. 2025. deRSE25 - Selected Contributions of the 5th Conference for Research Software Engineering in Germany. Electronic Communications of the EASST 85. Berlin: Berlin University Publishing Journals. doi: https://doi.org/10.14279/eceasst.v85. Access: diamond",
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "diamond",
   "doi": "10.14279/eceasst.v85",
@@ -1413,6 +1494,7 @@
   "jahr": 2026,
   "webanzeige": "07",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -1431,6 +1513,7 @@
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -1446,10 +1529,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Mempel-Länger, Lasse, Florian Thiery, and Allard Mees. 2026. \"NLP and Semantic Reasoning in Computational Archaeology and Research Software Engineering: Applied AI Methodologies for Archaeological Research within the LEIZA Department of Scientific IT as contribution to the LEIZA longterm research and competence areas as well as the NFDI universe.\" LEIZA AI Days, Online, Internet, 2026-06-09. invited",
+  "zitation": "Mempel-Länger, Lasse, Florian Thiery, and Allard Mees. 2026. \"NLP and Semantic Reasoning in Computational Archaeology and Research Software Engineering: Applied AI Methodologies for Archaeological Research within the LEIZA Department of Scientific IT as contribution to the LEIZA long-term research and competence areas as well as the NFDI universe.\" LEIZA AI Days, Online, Internet, 2026-06-09. invited",
   "jahr": 2026,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -1466,8 +1550,9 @@
   "typ": "Konferenzbeitrag",
   "zitation": "Mempel-Länger, Lasse, Anja Cramer, Kristina Fischer, Ingrid Stelzner, Benjamin Streubel, Nico Wende, Florian Thiery, and Allard Mees. 2026. \"QSKOS - Development of a plugin for integrating controlled vocabularies into QGIS.\" CAA International Conference 2026, Universität Wien, Wien, 2026-04-01. international",
   "jahr": 2026,
-  "webanzeige": "",
-  "jahr_aus_zitat": true,
+  "webanzeige": "08",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1482,10 +1567,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Mees, Allard, and Florian Thiery. 2026. \"Quantifying Quality in Archaeological Dating Quality-Weighted Time Intervals for Transparent Samian Ware Dating.\" Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026), Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster, 2026-09-18. invited international",
+  "zitation": "Mees, Allard, and Florian Thiery. 2026. \"Quantifying Quality in Archaeological Dating  Quality-Weighted Time Intervals for Transparent Samian Ware Dating.\" Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026), Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster, 2026-09-18. invited international",
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -1505,6 +1591,7 @@
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -1521,6 +1608,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1539,6 +1627,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1557,6 +1646,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1571,10 +1661,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2025. \"Beyond Digital Boundaries - Linked Open Data and Wikidata with OG(H)AM and Holy Wells.\" UKIreland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-18. international",
+  "zitation": "Thiery, Florian. 2025. \"Beyond Digital Boundaries - Linked Open Data and Wikidata with OG(H)AM and Holy Wells.\" UK-Ireland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-18. international",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1593,6 +1684,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1611,6 +1703,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1629,6 +1722,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1643,10 +1737,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2025. \"Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster).\" 2026 08 NFDI4Objects Community Meeting 2025, Deutsches Bergbau-Museum Bochum, Bochum, 2025-10-01. international",
+  "zitation": "Thiery, Florian. 2025. \"Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster).\" NFDI4Objects Community Meeting 2025, Deutsches Bergbau-Museum Bochum, Bochum, 2025-10-01. international",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1665,6 +1760,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1683,6 +1779,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -1701,6 +1798,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -1716,10 +1814,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Megan Kasten, Nora White, and AnneKaroline Distel. 2025. \"Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK.\" UK-Ireland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-18. international",
+  "zitation": "Thiery, Florian, Megan Kasten, Nora White, and Anne-Karoline Distel. 2025. \"Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK.\" UK-Ireland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-18. international",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1738,6 +1837,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1752,10 +1852,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2025. \"Data integration Knowledge Graph MATHS meets CULTURAL HERITAGE (Vortrag).\" DiHMa Lab Workshop, Villa Engler, Berlin, 2025-10-14. international",
+  "zitation": "Thiery, Florian. 2025. \"Data integration Knowledge Graph - MATHS meets CULTURAL HERITAGE (Vortrag).\" DiHMa Lab Workshop, Villa Engler, Berlin, 2025-10-14. international",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1774,6 +1875,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1792,6 +1894,7 @@
   "jahr": 2025,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1810,6 +1913,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1828,6 +1932,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1846,6 +1951,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1864,6 +1970,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1882,6 +1989,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1900,6 +2008,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1918,6 +2027,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1936,6 +2046,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1954,6 +2065,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -1972,6 +2084,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -1991,6 +2104,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2009,6 +2123,7 @@
   "jahr": 2025,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2027,6 +2142,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -2043,6 +2159,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2062,6 +2179,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2080,6 +2198,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -2092,10 +2211,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Stefan, Daria, Florian Thiery, and Stephen Stead. 2025. \"Linked Inscriptions: Modelling Cultural Heritage with CIDOCCRM Crosswalking TEI/EpiDoc and Wikidata into Interoperable FAIR Knowledge Graphs.\" CHNT30, Rathaus Wien, Wien, 2025-11-04. international",
+  "zitation": "Stefan, Daria, Florian Thiery, and Stephen Stead. 2025. \"Linked Inscriptions: Modelling Cultural Heritage with CIDOC-CRM Crosswalking TEI/EpiDoc and Wikidata into Interoperable FAIR Knowledge Graphs.\" CHNT30, Rathaus Wien, Wien, 2025-11-04. international",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2114,6 +2234,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2132,6 +2253,7 @@
   "jahr": 2025,
   "webanzeige": "06",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -2140,7 +2262,6 @@
   "bib_match": true,
   "bib_titel": "Managing Complexity: A Digital Management System for Experimental Archaeology",
   "serie": "annualmeetingoftheexar",
-  "titel_korrigiert": "Managing complexity: a digital management system for experimental archeology",
   "nr": 124
  },
  {
@@ -2149,6 +2270,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2167,6 +2289,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2185,6 +2308,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2203,6 +2327,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2221,6 +2346,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2239,6 +2365,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2257,6 +2384,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2275,6 +2403,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2293,6 +2422,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2311,6 +2441,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2329,6 +2460,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2347,6 +2479,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2365,6 +2498,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2383,6 +2517,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2401,6 +2536,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2411,7 +2547,6 @@
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub (Votrag)",
   "serie": "dihmalabworkshop",
-  "titel_korrigiert": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub",
   "nr": 139
  },
  {
@@ -2420,6 +2555,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2434,10 +2570,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Lozana Rossenova, and Zoe Schubert. 2024. \"3D and Research Data Management (RDM): Examples for semantic 3D annotation/modelling in the data qualification process in the NFDI consortia NFDI4Objects (N4O) and NFDI4Culture (N4C).\" Oldenburger 3D-Tage, JadeHochschule Oldenburg, Oldenburg (Oldenburg), 2024-01-31. doi: https://doi.org/10.5281/zenodo.10580308. international",
+  "zitation": "Thiery, Florian, Lozana Rossenova, and Zoe Schubert. 2024. \"3D and Research Data Management (RDM): Examples for semantic 3D annotation/modelling in the data qualification process in the NFDI consortia NFDI4Objects (N4O) and NFDI4Culture (N4C).\" Oldenburger 3D-Tage, Jade-Hochschule Oldenburg, Oldenburg (Oldenburg), 2024-01-31. doi: https://doi.org/10.5281/zenodo.10580308. international",
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2456,6 +2593,7 @@
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2470,10 +2608,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Lasse Mempel-Länger, Kristina Fella, Andreas Puhl, Stephanie Baars, Angela Berthold, and Allard Mees. 2024. \"Digitale Services in der Archäologie : Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Arbeitsbereichen Collecting und Protecting.\" Verbandstagung 2024 des NWVA e.V., , Deutsches Bergbaumuseum Bochum, Bochum, 2024-10-09. doi: https://doi.org/10.5281/zenodo.13897160.",
+  "zitation": "Thiery, Florian, Lasse Mempel-Länger, Kristina Fella, Andreas Puhl, Stephanie Baars, Angela Berthold, and Allard Mees. 2024. \"Digitale Services in der Archäologie : Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Arbeitsbereichen Collecting und Protecting.\" Verbandstagung 2024 des NWVA e.V.,  , Deutsches Bergbaumuseum Bochum, Bochum, 2024-10-09. doi: https://doi.org/10.5281/zenodo.13897160.",
   "jahr": 2024,
   "webanzeige": "04",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.13897160",
@@ -2490,6 +2629,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2504,10 +2644,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Anja Gerber, and Fabian Fricke. 2024. \"Interdisziplinäre Knowledge Graphen? Wieso man eine gemeinsame Object-Ontologie und ein MinimalMetadatenset benötigt, um FDM in einem Knowledge Graphen zum Leben zu erwecken.\" Arbeitsgemeinschaft Computer-Anwendungen und Quantitative Methoden in der Archäologie, Westfälische Wilhelms-Universität Münster; Historisches Seminar, Abteilung für Ur- und Frühgeschichtliche Archäologie, Münster, 2024-09-05. doi: https://doi.org/10.5281/zenodo.13364680. international",
+  "zitation": "Thiery, Florian, Anja Gerber, and Fabian Fricke. 2024. \"Interdisziplinäre Knowledge Graphen? Wieso man eine gemeinsame Object-Ontologie und ein Minimal-Metadatenset benötigt, um FDM in einem Knowledge Graphen zum Leben zu erwecken.\" Arbeitsgemeinschaft Computer-Anwendungen und Quantitative Methoden in der Archäologie, Westfälische Wilhelms-Universität Münster; Historisches Seminar, Abteilung für Ur- und Frühgeschichtliche Archäologie, Münster, 2024-09-05. doi: https://doi.org/10.5281/zenodo.13364680. international",
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2526,6 +2667,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2544,6 +2686,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2558,10 +2701,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Mees, Allard, Florian Thiery, Anja Cramer, Katja Hölzl, and Luc de Feraudy. 2024. \"Schwund in römischer Keramik Beispiele einer 3D-Dokumentation, räumliche Vergleiche, semantische Modellierung und regelbasierte Wissensgenierierung.\" Arbeitsgemeinschaft ComputerAnwendungen und Quantitative Methoden in der Archäologie, Westfälische Wilhelms-Universität Münster; Historisches Seminar, Abteilung für Ur- und Frühgeschichtliche Archäologie, Münster, 2024-09-06. international",
+  "zitation": "Mees, Allard, Florian Thiery, Anja Cramer, Katja Hölzl, and Luc de Feraudy. 2024. \"Schwund in römischer Keramik - Beispiele einer 3D-Dokumentation, räumliche Vergleiche, semantische Modellierung und regelbasierte Wissensgenierierung.\" Arbeitsgemeinschaft Computer-Anwendungen und Quantitative Methoden in der Archäologie, Westfälische Wilhelms-Universität Münster; Historisches Seminar, Abteilung für Ur- und Frühgeschichtliche Archäologie, Münster, 2024-09-06. international",
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2580,6 +2724,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2598,6 +2743,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2612,10 +2758,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"Dating Dated Sites Using Correspondence Analysis to handle Chronologies as Graphs.\" GrapHNR 2023. Graphs and Networks in the fourth dimension – time and temporality as categories of connectedness., Akademie der Wissenschaften und Literatur, Mainz, 2023-07-19. invited international",
+  "zitation": "Thiery, Florian, and Allard Mees. 2023. \"Dating Dated Sites - Using Correspondence Analysis to handle Chronologies as Graphs.\" GrapHNR 2023. Graphs and Networks in the fourth dimension – time and temporality as categories of connectedness., Akademie der Wissenschaften und Literatur, Mainz, 2023-07-19. invited international",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2635,6 +2782,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2649,10 +2797,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2023. \"Fuzzy & Wobbling - How to tame space and time?\" Workshop \"Data Quality for Numismatics based on NLP and Neural Networks\" (D4N4), BerlinBrandenburgische Akademie der Wissenschaften, Berlin, 2023-11-30. doi: https://doi.org/10.5281/zenodo.10210120. invited international",
+  "zitation": "Thiery, Florian. 2023. \"Fuzzy & Wobbling - How to tame space and time?\" Workshop \"Data Quality for Numismatics based on NLP and Neural Networks\" (D4N4), Berlin-Brandenburgische Akademie der Wissenschaften, Berlin, 2023-11-30. doi: https://doi.org/10.5281/zenodo.10210120. invited international",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2672,6 +2821,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2687,10 +2837,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2023. \"NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare.\" Workshop \"Wissensordnungen im digitalen Wandel\" im LFV \"Wert der Vergangenheit\" Herder-Institut, Marburg | 05.-06.10.2023, Herder-Institut, Marburg, 2023-10-05. invited",
+  "zitation": "Thiery, Florian. 2023. \"NFDI4Objects | Task Area 2 Forschungsdateninfrastruktur und kontrollierte Vokabulare.\" Workshop \"Wissensordnungen im digitalen Wandel\" im LFV \"Wert der Vergangenheit\" Herder-Institut, Marburg |  05.-06.10.2023, Herder-Institut, Marburg, 2023-10-05. invited",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -2709,6 +2860,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2724,10 +2876,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Karsten Tolle, and Allard Mees. 2023. \"NFDI4Objects Community Cluster Semantic Modelling & Linked Open Data | TWGs: Meta-Index - Wikiversum Wikibase - Maritimer Thesaurus.\" NFDI4Objects Community Meeting, Stiftung Preußischer Kulturbesitz, Berlin, 2023-11-16. doi: https://doi.org/10.5281/zenodo.10112796. invited international",
+  "zitation": "Thiery, Florian, Karsten Tolle, and Allard Mees. 2023. \"NFDI4Objects Community Cluster Semantic Modelling & Linked Open Data | TWGs: Meta-Index - Wikiversum - Wikibase - Maritimer Thesaurus.\" NFDI4Objects Community Meeting, Stiftung Preußischer Kulturbesitz, Berlin, 2023-11-16. doi: https://doi.org/10.5281/zenodo.10112796. invited international",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2747,6 +2900,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2766,6 +2920,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2780,10 +2935,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2023. \"Semantic Modelling using LOD techniques of Uncertainty, Vagueness and Ambiguities in the Archaeological Domain.\" ClaReNet Workshop, RömischGermanische Kommission, Frankfurt/Main, 2023-11-15. doi: https://doi.org/10.5281/zenodo.10114894. invited international",
+  "zitation": "Thiery, Florian. 2023. \"Semantic Modelling using LOD techniques of Uncertainty, Vagueness and Ambiguities in the Archaeological Domain.\" ClaReNet Workshop, Römisch-Germanische Kommission, Frankfurt/Main, 2023-11-15. doi: https://doi.org/10.5281/zenodo.10114894. invited international",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2801,8 +2957,9 @@
   "typ": "Konferenzbeitrag",
   "zitation": "Thiery, Florian, and Allard Mees. 2023. \"Sharing (Linked) Open Data with domain-specific data-driven community hubs on the example of the German National Research Data Infrastructure (NFDI) consortium NFDI4Objects and the data hub archaeology.link.\" ARCHE.FOSS 2023, Università di Torino, Turin, 2023-12-12. invited international",
   "jahr": 2023,
-  "webanzeige": "",
-  "jahr_aus_zitat": true,
+  "webanzeige": "02",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2822,6 +2979,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -2841,6 +2999,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2851,7 +3010,6 @@
   "bib_match": true,
   "bib_titel": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "serie": "oldenburgerdtage",
-  "titel_korrigiert": "Close-to-the-Original-Erfassung archäologischer Objekte und ihre webbasierte semantisch modellierte Bereitstellung zur fachwissenschaftlichen Analyse",
   "nr": 163
  },
  {
@@ -2860,6 +3018,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2874,10 +3033,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Allard Mees, and Kiesling Brady. 2022. \"Challenges in research community building: integrating Terra Sigillata (Samian) Research into the Wikidata community.\" ARCHEO.FOSS XVI | 2022 - Open software, hardware, processes, data and formats in archaeological research (ARCHEO.FOSS XVI | 2022), 2022-09-23. doi: https://doi.org/10.5281/zenodo.7105005. international",
+  "zitation": "Thiery, Florian, Allard Mees, and Kiesling Brady. 2022. \"Challenges in research community building: integrating Terra Sigillata (Samian) Research into the Wikidata community.\"  ARCHEO.FOSS XVI | 2022 - Open software, hardware, processes, data and formats in archaeological research (ARCHEO.FOSS XVI | 2022), 2022-09-23. doi: https://doi.org/10.5281/zenodo.7105005. international",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2892,10 +3052,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David WiggWolf. 2022. \"Handling of vagueness and uncertainty in LOD: Dealing with numismatic and ceramological real world data..\" Graphs and Networks in the Humanities 2022 (Graphum2022), Amsterdam, The Netherlands (virtual), 3.-4.2.2022 (Session Session 10: Archaeology, Part 10.3), Online, Internet, 2022-02-04. doi: https://doi.org/10.5281/zenodo.6043048. international",
+  "zitation": "Thiery, Florian, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2022. \"Handling of vagueness and uncertainty in LOD: Dealing with numismatic and ceramological real world data..\"  Graphs and Networks in the Humanities 2022 (Graphum2022), Amsterdam, The Netherlands (virtual), 3.-4.2.2022 (Session Session 10: Archaeology, Part 10.3), Online, Internet, 2022-02-04. doi: https://doi.org/10.5281/zenodo.6043048. international",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2914,6 +3075,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2928,10 +3090,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian. 2022. \"NAVIS.one - A Maritime Thesaurus based on NAVIS I-III.\" Workshop on a Maritime MetaThesaurus, Online, Internet. doi: https://doi.org/10.5281/zenodo.7382341. international",
+  "zitation": "Thiery, Florian. 2022. \"NAVIS.one - A Maritime Thesaurus based on NAVIS I-III.\" Workshop on a Maritime Meta-Thesaurus, Online, Internet. doi: https://doi.org/10.5281/zenodo.7382341. international",
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2946,10 +3109,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Thiery, Florian, and Allard Mees. 2022. \"NAVIS.one: 2022 02 Challenges and Opportunities for RSE and RDM by designing a common web application from a 1990s online database.\" Joint Chapter Meeting CAA DE/NL/FL Cologne 2022 (JCM2022), Fritz Thyssen Stiftung, Köln, 2022-10-06. doi: https://doi.org/10.5281/zenodo.7142170. international",
-  "jahr": 2023,
+  "zitation": "Thiery, Florian, and Allard Mees. 2022. \"NAVIS.one: Challenges and Opportunities for RSE and RDM by designing a common web application from a 1990s online database.\" Joint Chapter Meeting CAA DE/NL/FL Cologne 2022 (JCM2022), Fritz Thyssen Stiftung, Köln, 2022-10-06. doi: https://doi.org/10.5281/zenodo.7142170. international",
+  "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2957,8 +3121,8 @@
   "doi": "10.5281/zenodo.7142170",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "NAVIS.one: Challenges and Opportunities for RSE and RDM by designing a common web application from a 1990s online database",
   "serie": "jointchaptermeetingcaadenlflcolognejcm",
   "nr": 169
  },
@@ -2968,6 +3132,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -2986,6 +3151,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3005,6 +3171,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3023,6 +3190,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3041,6 +3209,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3059,6 +3228,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3077,6 +3247,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3095,6 +3266,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3105,7 +3277,6 @@
   "bib_match": true,
   "bib_titel": "re3dragon: A REsearch REgistry REsource for Data Dragons",
   "serie": "archeofossxvopensoftware",
-  "titel_korrigiert": "re3dragon – A Research Registry Resource API for Data Dragons",
   "nr": 177
  },
  {
@@ -3114,6 +3285,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3128,10 +3300,11 @@
  },
  {
   "typ": "Konferenzbeitrag",
-  "zitation": "Mees, Allard, and Florian Thiery. 2021. \"RGZM Meta-Index and community-driven vocabularies in the LOD Cloud: Examples from the Department of Scientific IT.\" OnlineWorkshop on Controlled Vocabularies, Deutsches Schifffahrtsmuseum, Bremerhaven. doi: https://doi.org/10.5281/zenodo.5764570. invited international",
+  "zitation": "Mees, Allard, and Florian Thiery. 2021. \"RGZM Meta-Index and community-driven vocabularies in the LOD Cloud: Examples from the Department of Scientific IT.\" Online-Workshop on Controlled Vocabularies, Deutsches Schifffahrtsmuseum, Bremerhaven. doi: https://doi.org/10.5281/zenodo.5764570. invited international",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3142,7 +3315,7 @@
   "gris_jahr_abweichung": false,
   "bib_match": true,
   "bib_titel": "RGZM Meta-Index and community-driven vocabularies in the LOD Cloud: Examples from the Department of Scientific IT",
-  "serie": "onlineworkshoponcontrolledvocabularies",
+  "serie": "workshoponcontrolledvocabularies",
   "nr": 179
  },
  {
@@ -3151,6 +3324,7 @@
   "jahr": 2020,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3170,6 +3344,7 @@
   "jahr": 2020,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3188,6 +3363,7 @@
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3207,6 +3383,7 @@
   "jahr": 2026,
   "webanzeige": "06",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3225,6 +3402,7 @@
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3244,6 +3422,7 @@
   "jahr": 2026,
   "webanzeige": "07",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3256,10 +3435,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Thiery, Florian, Anja Gerber, Kristina Fischer, and Lasse Mempel-Länger. 2026. \"Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem.\" DHd 2026 - Nicht nur Text, nicht nur Daten, Universität Wien, Wien, 2026-02-23 2026-02-27. doi: https://doi.org/10.5281/zenodo.18999657. international",
+  "zitation": "Thiery, Florian, Anja Gerber, Kristina Fischer, and Lasse Mempel-Länger. 2026. \"Wissen FAIR vernetzt: Cross-Walks zwischen der Linked Open Data Cloud und dem Object Core Metadata Profile im NFDI Ecosystem.\" DHd 2026 - Nicht nur Text, nicht nur Daten, Universität Wien, Wien, 2026-02-23 - 2026-02-27. doi: https://doi.org/10.5281/zenodo.18999657. international",
   "jahr": 2026,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3278,6 +3458,7 @@
   "jahr": 2025,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3294,8 +3475,9 @@
   "typ": "Posterpräsentation",
   "zitation": "Rabbani, Ghaus, Allard Mees, João Marreiros, Florian Thiery, Guido Heinz, and Ivan Calandra. 2025. \"Managing Complexity: A Digital Management System for Experimental Archaeology (DMSEA-Workflow tool).\" 7th International Congress of Experimental Archaeology (CONEXP), 2025-10-25. https://www.conexp2025.uliege.be/cms/c_20333181/en/conexp2025-presentation. international",
   "jahr": 2025,
-  "webanzeige": "",
-  "jahr_aus_zitat": true,
+  "webanzeige": "06",
+  "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3314,6 +3496,7 @@
   "jahr": 2025,
   "webanzeige": "06",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.17799998",
@@ -3322,15 +3505,15 @@
   "bib_match": true,
   "bib_titel": "Managing complexity: a digital management system for experimental archeology",
   "serie": "nfdiobjectscommunitymeeting",
-  "titel_korrigiert": "Managing Complexity: A Digital Management System for Experimental Archaeology",
   "nr": 189
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Mees, Allard, Florian Thiery, and Marcel Danau. 2025. \"Marketing différentiel de la céramique sigillée décorée ? 2025 06 Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques..\" Congrès de la Société Française d'Étude de la Céramique Antique en Gaule, Musées Royaux, Bruxelles, 2025-05-29 - 2025-06-01. international",
+  "zitation": "Mees, Allard, Florian Thiery, and Marcel Danau. 2025. \"Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques..\" Congrès de la Société Française d'Étude de la Céramique Antique en Gaule, Musées Royaux, Bruxelles, 2025-05-29 - 2025-06-01. international",
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3338,10 +3521,9 @@
   "doi": "",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques.",
   "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
-  "titel_korrigiert": "Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques.",
   "nr": 190
  },
  {
@@ -3350,6 +3532,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3368,6 +3551,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3386,6 +3570,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3400,10 +3585,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Thiery, Florian, Moritz Mennenga, Ronald Visser, and Brigit Danthine. 2024. \"Little Minions in Archaeology - An open space for RSE software and small scripts in digital archaeology.\" NFDI4Objects Community Meeting, LeibnizZentrum für Archäologie, Mainz, 2024-09-26. international",
+  "zitation": "Thiery, Florian, Moritz Mennenga, Ronald Visser, and Brigit Danthine. 2024. \"Little Minions in Archaeology - An open space for RSE software and small scripts in digital archaeology.\" NFDI4Objects Community Meeting, Leibniz-Zentrum für Archäologie, Mainz, 2024-09-26. international",
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3422,6 +3608,7 @@
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3432,7 +3619,6 @@
   "bib_match": true,
   "bib_titel": "Moules et moulages: Acquisition de connaissances basées sur des règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillées et leurs moulages/surmoulages.",
   "serie": "congrsdelasocitfranaisedtudedelacramiqueantiqueengaule",
-  "titel_korrigiert": "Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages",
   "nr": 195
  },
  {
@@ -3441,6 +3627,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3459,6 +3646,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3477,6 +3665,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3495,6 +3684,7 @@
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3513,6 +3703,7 @@
   "jahr": 2024,
   "webanzeige": "06",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "10.5281/zenodo.13986765",
@@ -3525,10 +3716,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Thiery, Florian, Benjamin Höke, and Christin Keller. 2023. \"FDM zum materiellen Erbe von rund drei Millionen Jahren Menschheits- und Umweltgeschichte.\" FORGE 23, Eberhard Karls Universität Tübingen, Tübingen, 2023-08-04 2023-08-06. international",
+  "zitation": "Thiery, Florian, Benjamin Höke, and Christin Keller. 2023. \"FDM zum materiellen Erbe von rund drei Millionen Jahren Menschheits- und Umweltgeschichte.\" FORGE 23, Eberhard Karls Universität Tübingen, Tübingen, 2023-08-04 - 2023-08-06. international",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3547,6 +3739,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3565,6 +3758,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3584,6 +3778,7 @@
   "jahr": 2023,
   "webanzeige": "06",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited"
   ],
@@ -3602,6 +3797,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3616,10 +3812,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Thiery, Florian, and Allard Mees. 2021. \"How to link the ceramics past? Use Linked Open Pots!\" Linked Pasts 7, Ghent Centre for Digital Humanities, Ghent, 2021-12-13 2021-12-21. doi: https://doi.org/10.5281/zenodo.5729182. https://doi.org/10.5281/zenodo.5776840. international",
+  "zitation": "Thiery, Florian, and Allard Mees. 2021. \"How to link the ceramics past? Use Linked Open Pots!\" Linked Pasts 7, Ghent Centre for Digital Humanities, Ghent, 2021-12-13 - 2021-12-21. doi: https://doi.org/10.5281/zenodo.5729182. https://doi.org/10.5281/zenodo.5776840. international",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3634,10 +3831,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Mees, Allard, and Florian Thiery. 2021. \"Le ressource informatisée Samian Research à Mayence. Une visualiseur et éditeur numérique sur Internet pour une ontologie des typologies de terre sigillée..\" Congrès de la Société Française d'Étude de la Céramique Antique en Gaule, Université de Pau et des Pays de l'Adour (UPPA), Auch, 2021-09-23 2021-09-26. invited international",
+  "zitation": "Mees, Allard, and Florian Thiery. 2021. \"Le ressource informatisée Samian Research à Mayence. Une visualiseur et éditeur numérique sur Internet pour une ontologie des typologies de terre sigillée..\" Congrès de la Société Française d'Étude de la Céramique Antique en Gaule, Université de Pau et des Pays de l'Adour (UPPA), Auch, 2021-09-23 - 2021-09-26. invited international",
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "invited",
    "international"
@@ -3653,10 +3851,11 @@
  },
  {
   "typ": "Posterpräsentation",
-  "zitation": "Thiery, Florian, Ronald Visser, and Moritz Mennenga. 2021. \"Little Minions in Archaeology An open space for RSE software and small scripts in digital archaeology.\" SORSE International Series of Online Research Software Events (SORSE), 2020-09-02 - 2021-03-25. doi: https://doi.org/10.5281/zenodo.4575167. https://doi.org/10.5281/zenodo.4552001. international",
+  "zitation": "Thiery, Florian, Ronald Visser, and Moritz Mennenga. 2021. \"Little Minions in Archaeology An open space for RSE software and small scripts in digital archaeology.\"  SORSE - International Series of Online Research Software Events (SORSE), 2020-09-02 - 2021-03-25. doi: https://doi.org/10.5281/zenodo.4575167. https://doi.org/10.5281/zenodo.4552001. international",
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3675,6 +3874,7 @@
   "jahr": 2020,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "international"
   ],
@@ -3693,6 +3893,7 @@
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3709,6 +3910,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3721,10 +3923,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Thiery, Florian, Nora White, Megan Kasten, and AnneKaroline Distel. 2025. \"Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK [session].\" UK-Ireland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-17 - 2025-06-18.",
+  "zitation": "Thiery, Florian, Nora White, Megan Kasten, and Anne-Karoline Distel. 2025. \"Cultural Heritage beyond boundaries – Open Science and FAIR methods for Ogham and Holy Wells in Ireland and the UK [session].\" UK-Ireland Digital Humanities Association 2025 Annual Event, University of Glasgow, Glasgow, 2025-06-17 - 2025-06-18.",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3741,6 +3944,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3757,6 +3961,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3769,10 +3974,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Wittenborg, Tim, Lozana Rossenova, and Florian Thiery. 2025. \"MediaWiki Users and Developers Conference Fall 2025.\" MediaWiki Users and Developers Conference Fall 2025, Leibnizhaus Guest house of the Hannover Universities, Hannover, 2025-10-28 - 2025-10-30. https://www.semanticmediawiki.org/wiki/MediaWiki_Users_and_Developers_Conference_Fall_2025.",
+  "zitation": "Wittenborg, Tim, Lozana Rossenova, and Florian Thiery. 2025. \"MediaWiki Users and Developers Conference Fall 2025.\" MediaWiki Users and Developers Conference Fall 2025, Leibnizhaus Guest house of the Hannover Universities, Hannover, 2025-10-28 - 2025-10-30. https://www.semantic-mediawiki.org/wiki/MediaWiki_Users_and_Developers_Conference_Fall_2025.",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3789,6 +3995,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3805,6 +4012,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3821,6 +4029,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3837,6 +4046,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3845,15 +4055,15 @@
   "bib_match": true,
   "bib_titel": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub",
   "serie": "dihmalabworkshop",
-  "titel_korrigiert": "Wikidata Editathon Object meets Maths: Wikidata als Knowledge Hub (Votrag)",
   "nr": 219
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Chen, Anne, Kimiko Adler, Katherine Thornton, Florian Thiery, Daria Stefan, and Maxime Guénette. 2025. \"Wikidata/CIDOC property mapping: discovery and planning.\" Linked Pasts Symposium 11, Online, Internet, 2025-12-02 - 2025-12-11. https://linkedpasts.hcommons.org/2025/11/09/linkedpasts-11-programme/#Wikidata.",
+  "zitation": "Chen, Anne, Kimiko Adler, Katherine Thornton, Florian Thiery, Daria Stefan, and Maxime Guénette. 2025. \"Wikidata/CIDOC property mapping: discovery and planning.\" Linked Pasts Symposium 11, Online, Internet, 2025-12-02 - 2025-12-11. https://linkedpasts.hcommons.org/2025/11/09/linked-pasts-11-programme/#Wikidata.",
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3870,6 +4080,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3886,6 +4097,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3902,6 +4114,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3918,6 +4131,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3934,6 +4148,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3950,6 +4165,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3966,6 +4182,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3978,10 +4195,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Thiery, Florian, Karsten Tolle, and Tobias Arera-Rütenik. 2024. \"Workshop III: Linked Open Data am Beispiel von RDFDaten, Wikidata und Wikibase.\" NFDI4Objects Community Meeting, Leibniz-Zentrum für Archäologie, Mainz, 2024-09-25.",
+  "zitation": "Thiery, Florian, Karsten Tolle, and Tobias Arera-Rütenik. 2024. \"Workshop III: Linked Open Data am Beispiel von RDF-Daten, Wikidata und Wikibase.\" NFDI4Objects Community Meeting, Leibniz-Zentrum für Archäologie, Mainz, 2024-09-25.",
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -3998,6 +4216,7 @@
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4010,10 +4229,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Thiery, Florian, Allard Mees, and Guido Heinz. 2023. \"Einführung in RTI-Dokumentation: Einführung in RTIDokumentation für Studenten der JGU im Rahmen einer Lehrveranstaltung zur Kleinfunddokumentation.\" WiSe 23/24, Vorlesung im Rahmen von 07.012.897 P Kleinfunddokumentation und computergestützte Fotografie am Beispiel römischer Tonlampen, Lehrende/r: PD Dr. Matthias Grawehr, Wintersemester 2022/2023, Johannes Gutenberg Universität Mainz, Fachbereich 07 | Klassische Archäologie, Johannes Gutenberg-Universität Mainz FB 07 /IAW / Klassische Archäologie, Mainz, 2023-01-24 2024-01-24.",
+  "zitation": "Thiery, Florian, Allard Mees, and Guido Heinz. 2023. \"Einführung in RTI-Dokumentation: Einführung in RTI-Dokumentation für Studenten der JGU im Rahmen einer Lehrveranstaltung zur Kleinfunddokumentation.\" WiSe 23/24, Vorlesung im Rahmen von 07.012.897 P Kleinfunddokumentation und computergestützte Fotografie am Beispiel römischer Tonlampen, Lehrende/r: PD Dr. Matthias Grawehr, Wintersemester 2022/2023, Johannes Gutenberg Universität Mainz, Fachbereich 07 | Klassische Archäologie, Johannes Gutenberg-Universität Mainz FB 07 / IAW / Klassische Archäologie, Mainz, 2023-01-24 - 2024-01-24.",
   "jahr": 2023,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4026,10 +4246,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Thiery, Florian, Aline Deicke, Julian Jarosch, and Cindarella Petz. 2023. \"GrapHNR 2023: Graphs and Networks in the fourth dimension – time and temporality as categories of connectedness.\" GrapHNR 2023, Akademie der Wissenschaften und Literatur, Mainz, 2023-07-18 2023-07-21.",
+  "zitation": "Thiery, Florian, Aline Deicke, Julian Jarosch, and Cindarella Petz. 2023. \"GrapHNR 2023: Graphs and Networks in the fourth dimension – time and temporality as categories of connectedness.\" GrapHNR 2023, Akademie der Wissenschaften und Literatur, Mainz, 2023-07-18 - 2023-07-21.",
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4046,6 +4267,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4058,10 +4280,11 @@
  },
  {
   "typ": "Veranstaltung",
-  "zitation": "Thiery, Florian, Brigit Danthine, Nicole High-Steskal, Vitale Valeria, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2022. \"Hic sunt dracones - Real-world data-driven knowledge modelling resulting in Semantics and FAIR-LOD based tools and workflows.\" University of Oxford, Oxford, 2022-08-09 2022-08-09.",
+  "zitation": "Thiery, Florian, Brigit Danthine, Nicole High-Steskal, Vitale Valeria, Allard Mees, Karsten Tolle, and David Wigg-Wolf. 2022. \"Hic sunt dracones - Real-world data-driven knowledge modelling resulting in Semantics and FAIR-LOD based tools and workflows.\" University of Oxford, Oxford, 2022-08-09 - 2022-08-09.",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4078,6 +4301,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4094,6 +4318,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4110,6 +4335,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4126,6 +4352,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4142,6 +4369,7 @@
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4158,6 +4386,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4174,6 +4403,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4190,6 +4420,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "",
   "doi": "",
@@ -4202,10 +4433,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Mees, Allard, Florian Thiery, and Barbara Pferdehirt. 2026. \"Dater le conquête romaine de la Germanie par la sigillée, dater la sigillée par la conquête : chronologie reproductible et interrogeable des services I-II arétins.\" Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2026 719-732. peer-reviewed Access: closed",
+  "zitation": "Mees, Allard, Florian Thiery, and Barbara Pferdehirt. 2026. \"Dater le conquête romaine de la Germanie par la sigillée, dater la sigillée par la conquête : chronologie reproductible et interrogeable des services I-II arétins.\"  Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2026 719-732. peer-reviewed Access: closed",
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4224,6 +4456,7 @@
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4242,6 +4475,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4260,6 +4494,7 @@
   "jahr": 2025,
   "webanzeige": "05",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4278,6 +4513,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4292,10 +4528,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Thiery, Florian, and Allard Mees. 2025. \"Dating Dated Sites: Using Correspondence Analysis to handle Chronologies as Graphs.\" Journal of Historical Network Research 2025 (12): 166-196. doi: https://doi.org/10.25517/jhnr.v12il.105. peerreviewed Access: gold",
+  "zitation": "Thiery, Florian, and Allard Mees. 2025. \"Dating Dated Sites: Using Correspondence Analysis to handle Chronologies as Graphs.\" Journal of Historical Network Research 2025 (12): 166-196. doi: https://doi.org/10.25517/jhnr.v12il.105. peer-reviewed Access: gold",
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4314,6 +4551,7 @@
   "jahr": 2025,
   "webanzeige": "05",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "closed",
   "doi": "",
@@ -4326,10 +4564,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Thiery, Florian, Kristina Fella, Lasse Mempel-Länger, and Andreas Puhl. 2025. \"Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Task Areas Collecting und Protecting.\" Archäologische Informationen 2024 (47): 99-114 . doi: https://doi.org/10.11588/ai.2024.1.110393. peer-reviewed Access: gold",
+  "zitation": "Thiery, Florian, Kristina Fella, Lasse Mempel-Länger, and Andreas Puhl. 2025. \"Digitale Services in der Archäologie: Aktuelle Entwicklungen und Angebote aus den NFDI4Objects Task Areas Collecting und Protecting.\" Archäologische Informationen 2024 (47):  99-114 . doi: https://doi.org/10.11588/ai.2024.1.110393. peer-reviewed Access: gold",
   "jahr": 2025,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4348,6 +4587,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "diamond",
   "doi": "",
@@ -4364,6 +4604,7 @@
   "jahr": 2025,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4382,6 +4623,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4392,7 +4634,6 @@
   "bib_match": true,
   "bib_titel": "Marketing différentiel de la ceramique sigillee decoree?: Analyses de diffusion basées sur la modélisation sémantique des correspondances géométriques entre motifs ou des attributions stylistiques",
   "serie": "actesdescongrsdelasocitfranaisedtudedela",
-  "titel_korrigiert": "Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sémantique des (partielles) correspondances géométriques entre motifs ou des attributions stylistiques.",
   "nr": 252
  },
  {
@@ -4401,6 +4642,7 @@
   "jahr": 2025,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4419,6 +4661,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4433,10 +4676,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Thiery, Florian, Fiona Schenk, and Stefanie Baars. 2024. \"Dealing with doubts: site georeferencing in archaeology and in the geosciences.\" Archeologia et Calcolatori 2024 (35,2): 97-106. doi: https://doi.org/10.19282/ac.35.2.2024.11. peerreviewed ISI/Web of Science Access: gold",
+  "zitation": "Thiery, Florian, Fiona Schenk, and Stefanie Baars. 2024. \"Dealing with doubts: site georeferencing in archaeology and in the geosciences.\" Archeologia et Calcolatori 2024 (35,2): 97-106. doi: https://doi.org/10.19282/ac.35.2.2024.11. peer-reviewed ISI/Web of Science Access: gold",
   "jahr": 2024,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed",
    "WoS"
@@ -4452,10 +4696,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Mees, Allard, Florian Thiery, Anja Cramer, Katja Hölzl, and Luc de Feraudy. 2024. \"Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages.\" Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2024 695-700. peer-reviewed Access: closed",
+  "zitation": "Mees, Allard, Florian Thiery, Anja Cramer, Katja Hölzl, and Luc de Feraudy. 2024. \"Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages.\"  Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2024 695-700. peer-reviewed Access: closed",
   "jahr": 2024,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4466,7 +4711,6 @@
   "bib_match": true,
   "bib_titel": "Moules et moulages. Acquisition des connaissances basées sur les règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillée et leurs moulages/surmoulages",
   "serie": "actesdescongrsdelasocitfranaisedtudedela",
-  "titel_korrigiert": "Moules et moulages: Acquisition de connaissances basées sur des règles concernant les liens entre potiers, en utilisant les taux de retrait entre moules et vaisselles et les poinçons originaux de sigillées et leurs moulages/surmoulages.",
   "nr": 256
  },
  {
@@ -4475,6 +4719,7 @@
   "jahr": 2024,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed",
    "WoS"
@@ -4494,6 +4739,7 @@
   "jahr": 2023,
   "webanzeige": "03",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed",
    "WoS"
@@ -4509,10 +4755,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Thiery, Florian, Allard Mees, and Kiesling Brady. 2023. \"Challenges in research community building: integrating terra sigillata (Samian) research into the Wikidata community.\" Archeologia et Calcolatori 2023 (34.1): 157-164. doi: https://doi.org/10.19282/ac.34.1.2023.17. peerreviewed ISI/Web of Science Access: gold",
+  "zitation": "Thiery, Florian, Allard Mees, and Kiesling Brady. 2023. \"Challenges in research community building: integrating terra sigillata (Samian) research into the Wikidata community.\" Archeologia et Calcolatori 2023 (34.1): 157-164. doi: https://doi.org/10.19282/ac.34.1.2023.17. peer-reviewed ISI/Web of Science Access: gold",
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed",
    "WoS"
@@ -4532,6 +4779,7 @@
   "jahr": 2023,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4550,6 +4798,7 @@
   "jahr": 2023,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed",
    "WoS"
@@ -4565,10 +4814,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Mees, Allard, and Florian Thiery. 2022. \"Comparer les poinçons sur céramiques avec des méthodes d’intelligence artificielle et sémantique: Actes du Congrès de ClermontFerrand.\" Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2022 631-636. peerreviewed Access: closed",
+  "zitation": "Mees, Allard, and Florian Thiery. 2022. \"Comparer les poinçons sur céramiques avec des méthodes d’intelligence artificielle et sémantique: Actes du Congrès de Clermont-Ferrand.\" Actes des congrès de la Société française d'étude de la céramique antique en Gaule 2022 631-636. peer-reviewed Access: closed",
   "jahr": 2022,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4583,10 +4833,11 @@
  },
  {
   "typ": "Zeitschriftenaufsatz",
-  "zitation": "Schmidt, Sophie C., Martina Trognitz, and Florian Thiery. 2022. \"Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata.\" MDPI digital 2022 (2,3): 333-364. doi: https://doi.org/10.3390/digital2030019. peerreviewed Access: gold",
+  "zitation": "Schmidt, Sophie C., Martina Trognitz, and Florian Thiery. 2022. \"Practices of Linked Open Data in Archaeology and Their Realisation in Wikidata.\" MDPI digital 2022 (2,3): 333-364. doi: https://doi.org/10.3390/digital2030019. peer-reviewed Access: gold",
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4605,6 +4856,7 @@
   "jahr": 2022,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4623,6 +4875,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [],
   "access": "green",
   "doi": "10.5281/zenodo.5823867",
@@ -4639,6 +4892,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4657,6 +4911,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4675,6 +4930,7 @@
   "jahr": 2021,
   "webanzeige": "01",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],
@@ -4693,6 +4949,7 @@
   "jahr": 2021,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
+  "titel_x": "",
   "flags": [
    "peer-reviewed"
   ],

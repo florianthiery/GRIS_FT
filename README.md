@@ -98,5 +98,6 @@ start docs\validierung.html
 - **Nachtragsliste**: jeder Eintrag aus `neu_2026.yaml` wird über DOI, Titel, Titelkopf oder ähnlichen Titel gefunden und feldweise geprüft (Jahr, Typ, DOI, Autor*innen-Reihenfolge, Access, Flags, Veranstaltung). Status: *angekommen*, *prüfen* (Abweichung) oder *fehlt noch*. Abweichende DOIs gelten nur als Hinweis (Concept- vs. Versions-DOI).
 - **Bestand 2026** (`gris_2026_stand.yaml`) muss vollständig bleiben.
 - **BibTeX ↔ PDF** werden gegeneinander geprüft, wenn beide hochgeladen werden; zusätzlich Hinweise auf doppelte Cite-Keys und Einträge ohne Jahr.
+- **Excel ist die sauberste Quelle** (Jahr und Webanzeige stehen in eigenen Spalten, das PDF-Parsing hat dort Sonderfälle). Bevorzugt `Research_Information_System.xlsx` verwenden.
 - **Excel/CSV**: Kopfzeile wird automatisch gesucht (Spalten wie Ressourcentyp, Zitation, Titel, Jahr, DOI, Autor, Access, Webanzeige).
 - Mit `--uebernehmen` werden angekommene Nachträge in `data/erfasst.json` festgehalten; in `neu.html` erscheinen sie dann mit ✔, bei Abweichungen als „in GRIS prüfen“.

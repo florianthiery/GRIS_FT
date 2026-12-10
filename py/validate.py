@@ -181,7 +181,7 @@ def _tabelle_zu_items(rows, kopf, name):
         if g(row, "doi"):
             e["doi_x"] = g(row, "doi")
         entries.append(e)
-    entries = bo.enrich(entries, [])
+    entries = bo.enrich(entries, bo.parse_bib())
     for e in entries:
         if e.get("doi_x") and not e["doi"]:
             e["doi"] = clean_doi(e["doi_x"])

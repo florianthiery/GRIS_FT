@@ -1,42 +1,58 @@
 {
- "datum": "2026-12-09",
+ "datum": "2026-12-10",
  "anzahl_bestand": 269,
  "quellen": [
   {
-   "datei": "gris_export.bib",
-   "art": "bib",
+   "datei": "d6574c16-Research_Information_System.xlsx",
+   "art": "xlsx",
    "anzahl": 269,
    "anzahl_alt": 269,
-   "gleich": 269,
-   "neu": [],
-   "entfernt": [],
-   "geaendert": [],
+   "gleich": 267,
+   "neu": [
+    "2025 · Posterpräsentation · Marketing différentiel de la céramique sigillée décorée ? Analyses de diffusion basées sur la modélisation sém"
+   ],
+   "entfernt": [
+    "2025 · Posterpräsentation · Marketing différentiel de la céramique sigillée décorée ? 2025 06 Analyses de diffusion basées sur la modélisa"
+   ],
+   "geaendert": [
+    {
+     "neu": "2022 · Konferenzbeitrag · NAVIS.one: Challenges and Opportunities for RSE and RDM by designing a common web application from a 1990s onl",
+     "was": [
+      "Titel/Zitat angepasst"
+     ]
+    },
+    {
+     "neu": "2026 · Konferenzbeitrag · QSKOS - Development of a plugin for integrating controlled vocabularies into QGIS",
+     "was": [
+      "Webanzeige: – → 08"
+     ]
+    },
+    {
+     "neu": "2025 · Konferenzbeitrag · Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge G",
+     "was": [
+      "Zitat geändert"
+     ]
+    },
+    {
+     "neu": "2023 · Konferenzbeitrag · Sharing (Linked) Open Data with domain-specific data-driven community hubs on the example of the German Nation",
+     "was": [
+      "Webanzeige: – → 02"
+     ]
+    },
+    {
+     "neu": "2025 · Posterpräsentation · Managing Complexity: A Digital Management System for Experimental Archaeology (DMSEA-Workflow tool)",
+     "was": [
+      "Webanzeige: – → 06"
+     ]
+    }
+   ],
    "teilexport": false,
    "probleme": [
-    "Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): Thiery2024, Thiery2022, Thiery2021, Mees2021, Thiery2026, Thiery2025, Rossenova2025, Thiery2023 …"
-   ]
-  },
-  {
-   "datei": "_raw.txt",
-   "art": "pdf",
-   "anzahl": 269,
-   "anzahl_alt": 269,
-   "gleich": 269,
-   "neu": [],
-   "entfernt": [],
-   "geaendert": [],
-   "teilexport": false,
-   "probleme": [
-    "Jahr nur aus dem Zitat abgeleitet: Mempel-Länger, Lasse, Anja Cramer, Kristina Fischer, Ingrid Stelzner, ",
-    "Jahr nur aus dem Zitat abgeleitet: Thiery, Florian, and Allard Mees. 2023. \"Sharing (Linked) Open Data wi",
-    "Jahr nur aus dem Zitat abgeleitet: Rabbani, Ghaus, Allard Mees, João Marreiros, Florian Thiery, Guido Hei"
+    "Spaltenzuordnung d6574c16-Research_Information_System.xlsx: jahr, typ, webanzeige, zitation"
    ]
   }
  ],
- "konsistenz": {
-  "bib_ohne_pdf": [],
-  "pdf_ohne_bib": []
- },
+ "konsistenz": null,
  "bestand2026": {
   "gesamt": 14,
   "gefunden": 14,
