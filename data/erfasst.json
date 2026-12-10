@@ -1,1 +1,32 @@
-{}
+{
+ "n4o2026-mosaic-vorlesung": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-derse26-poster-geospatial": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-derse26-poster-twosides": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-derse26-poster-nfdi": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-koeln-vorlesung": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ }
+}

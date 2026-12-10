@@ -5,10 +5,16 @@
   {
    "datei": "gris.bib",
    "art": "bib",
-   "anzahl": 269,
+   "anzahl": 274,
    "anzahl_alt": 269,
    "gleich": 269,
-   "neu": [],
+   "neu": [
+    "2026 · — · RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
+    "2026 · — · Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Informat",
+    "2026 · — · Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeologi",
+    "2026 · — · Bridging Humanities and Geosciences",
+    "2026 · — · Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowle"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -19,10 +25,16 @@
   {
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
-   "anzahl": 269,
+   "anzahl": 274,
    "anzahl_alt": 269,
    "gleich": 269,
-   "neu": [],
+   "neu": [
+    "2026 · Posterpräsentation · RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
+    "2026 · Posterpräsentation · Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Informat",
+    "2026 · Posterpräsentation · Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeologi",
+    "2026 · Vorlesung · Bridging Humanities and Geosciences",
+    "2026 · Vorlesung · Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowle"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -173,9 +185,53 @@
    "id": "n4o2026-mosaic-vorlesung",
    "titel": "Bridging Humanities and Geosciences: Part I: From Tables to Linked Data, Part II: Knowledge graphs as a bridge",
    "typ": "Vorlesung",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titelkopf",
+   "checks": [
+    {
+     "feld": "Titel",
+     "soll": "Bridging Humanities and Geosciences: Part I: From Tables to Linked Data, Part II: Knowledge graphs as a bridge",
+     "ist": "Bridging Humanities and Geosciences",
+     "ok": false,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Vorlesung",
+     "ist": "Vorlesung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "International Research School - MOSAIC: Research Data Management in Archaeology",
+     "ist": "nicht im Zitat gefunden",
+     "ok": false,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Bridging Humanities and Geosciences"
   },
   {
    "id": "n4o2026-chnt31-wikikult",
@@ -221,67 +277,9 @@
    "id": "tolle2026-caa2025-fuzziness-proceedings",
    "titel": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
    "typ": "Beitrag im Sammelwerk",
-   "status": "pruefen",
-   "wie": "Titel",
-   "checks": [
-    {
-     "feld": "Jahr",
-     "soll": 2026,
-     "ist": 2025,
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Typ",
-     "soll": "Beitrag im Sammelwerk",
-     "ist": "Konferenzbeitrag",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "DOI",
-     "soll": "10.5281/zenodo.18957128",
-     "ist": "fehlt in GRIS",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Autor*innen",
-     "soll": "Tolle, Gampe, Thiery",
-     "ist": "Reihenfolge weicht ab",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Access",
-     "soll": "diamond",
-     "ist": "–",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Flags",
-     "soll": "peer-reviewed",
-     "ist": "international",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Veranstaltung/Quelle",
-     "soll": "CAA 2025 - Digital Horizons: Embracing Heritage in an Evolving World Proceedings",
-     "ist": "nicht im Zitat gefunden",
-     "ok": false,
-     "stufe": "hinweis"
-    },
-    {
-     "feld": "Autor*innen (BibTeX)",
-     "soll": "Tolle, Gampe, Thiery",
-     "ist": "Tolle, Thiery, Gampe",
-     "ok": false,
-     "stufe": "fehler"
-    }
-   ],
-   "gefunden": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph"
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
   },
   {
    "id": "thiery2026-fossgis-osm-wissensgraphen",
@@ -447,25 +445,157 @@
    "id": "n4o2026-derse26-poster-geospatial",
    "titel": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks",
    "typ": "Posterpräsentation",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Posterpräsentation",
+     "ist": "Posterpräsentation",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18803485",
+     "ist": "10.5281/zenodo.18803485",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Straten, Strohm, Renz",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "deRSE26 - 6th Conference for Research Software Engineering in Germany",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Straten, Strohm, Renz",
+     "ist": "Thiery, Straten, Strohm, Renz",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks"
   },
   {
    "id": "n4o2026-derse26-poster-twosides",
    "titel": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research",
    "typ": "Posterpräsentation",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Posterpräsentation",
+     "ist": "Posterpräsentation",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18803727",
+     "ist": "10.5281/zenodo.18803727",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Schenk, Schubert",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "deRSE26 - 6th Conference for Research Software Engineering in Germany",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Schenk, Schubert",
+     "ist": "Thiery, Schenk, Schubert",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research"
   },
   {
    "id": "n4o2026-derse26-poster-nfdi",
    "titel": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
    "typ": "Posterpräsentation",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Posterpräsentation",
+     "ist": "Posterpräsentation",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.18803954",
+     "ist": "10.5281/zenodo.18803954",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Flemisch",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "deRSE26 - 6th Conference for Research Software Engineering in Germany",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Flemisch",
+     "ist": "Thiery, Flemisch",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice"
   },
   {
    "id": "n4o2026-derse26-chublets",
@@ -543,9 +673,46 @@
    "id": "n4o2026-koeln-vorlesung",
    "titel": "Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowledge Graph Ecosystem?",
    "typ": "Vorlesung",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Vorlesung",
+     "ist": "Vorlesung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Modelling in Theory and Practice: Negotiating Object Description Between Standards and Local Features - Perspectives from NFDI4Objects",
+     "ist": "nicht im Zitat gefunden",
+     "ok": false,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowledge Graph Ecosystem?"
   },
   {
    "id": "n4o2026-caa-federating",
@@ -599,56 +766,12 @@
    "id": "n4o2026-textplus-27",
    "titel": "Federated Knowledge Graph Ecosystem",
    "typ": "Beitrag nicht auf Konferenz",
-   "status": "pruefen",
-   "wie": "Titel",
-   "checks": [
-    {
-     "feld": "Jahr",
-     "soll": 2026,
-     "ist": 2025,
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Typ",
-     "soll": "Beitrag nicht auf Konferenz",
-     "ist": "Konferenzbeitrag",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Autor*innen",
-     "soll": "Thiery",
-     "ist": "alle in Zitation, Reihenfolge passt",
-     "ok": true,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Flags",
-     "soll": "invited",
-     "ist": "international",
-     "ok": false,
-     "stufe": "fehler"
-    },
-    {
-     "feld": "Veranstaltung/Quelle",
-     "soll": "Text+. Show and Tell: Tools, Dienste, Projekte. #27",
-     "ist": "nicht im Zitat gefunden",
-     "ok": false,
-     "stufe": "hinweis"
-    },
-    {
-     "feld": "Autor*innen (BibTeX)",
-     "soll": "Thiery",
-     "ist": "Thiery",
-     "ok": true,
-     "stufe": "fehler"
-    }
-   ],
-   "gefunden": "Brückenbau zwischen LOD und RSE: Von CIDOC CRM bis Jupyter4NFDI - Ein interdisziplinäres federated Knowledge Graph Ecosystem (Poster)"
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
   }
  ],
- "soll_ok": 0,
- "soll_pruefen": 2,
- "soll_fehlt": 61
+ "soll_ok": 5,
+ "soll_pruefen": 0,
+ "soll_fehlt": 58
 }
