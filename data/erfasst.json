@@ -58,5 +58,29 @@
   "seit": "2026-12-10",
   "stand": "2026-12-10",
   "offen": []
+ },
+ "tolle2026-caa2025-fuzziness-proceedings": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "thiery2026-fossgis-osm-wissensgraphen": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "thiery2026-3dtage-proc-pocket": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "thiery2026-3dtage-proc-fdo": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
  }
 }
