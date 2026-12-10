@@ -60,6 +60,7 @@
     <label>Ressourcentyp <select id="fTyp"><option value="">alle</option></select></label>
     <label>Autor*in <select id="fAut"><option value="">alle</option></select></label>
     <label>Veranstaltung / Zeitschrift / Reihe <select id="fQ"><option value="">alle</option></select></label>
+    <label>Kategorie (nur 2026, Nachtragsliste) <select id="fKat"><option value="">alle</option><option value="-">(nicht bekannt)</option></select></label>
     <label>Access <select id="fAcc"><option value="">alle</option></select></label>
     <label>Mit DOI <select id="fDoi"><option value="">egal</option><option value="1">ja</option><option value="0">nein</option></select></label>
     <label>Flags (alle gewählten)<span class="flagbox" id="fFlags"></span></label>
@@ -121,6 +122,7 @@ if (MEHR) {
 GRUPPEN.forEach(g => $("fGrp").add(new Option(g, g)));
 TYPES.forEach(t => $("fTyp").add(new Option(t, t)));
 ACCESS.forEach(a => $("fAcc").add(new Option(a, a)));
+[...new Set(DATA.map(e => e.kategorie).filter(Boolean))].sort().forEach(k => $("fKat").add(new Option(k, k)));
 AUTOREN.forEach(([n, c]) => { if (!PERSONEN.some(p => p.name === n)) $("fAut").add(new Option(n + " (" + c + ")", n)); });
 QUELLEN.forEach(([n, c]) => { if (c >= 2) $("fQ").add(new Option(n + " (" + c + ")", n)); });
 $("fFlags").innerHTML = FLAGS.map(f => "<label><input type='checkbox' value='" + f + "'> " + f + "</label>").join("");
@@ -160,12 +162,12 @@ function buildMatrix(){
 
 function filtered(ign = []){
   const von = ign.includes("von") ? 0 : (+$("fVon").value || 0), bis = ign.includes("bis") ? 9999 : (+$("fBis").value || 9999);
-  const g = ign.includes("grp") ? "" : $("fGrp").value, t = ign.includes("typ") ? "" : $("fTyp").value, pe = MEHR ? $("fPers").value : "", au = $("fAut").value, qu = $("fQ").value, a = $("fAcc").value, d = $("fDoi").value;
+  const g = ign.includes("grp") ? "" : $("fGrp").value, t = ign.includes("typ") ? "" : $("fTyp").value, pe = MEHR ? $("fPers").value : "", au = $("fAut").value, qu = $("fQ").value, ka = $("fKat").value, a = $("fAcc").value, d = $("fDoi").value;
   const fl = [...document.querySelectorAll("#fFlags input:checked")].map(x => x.value);
   const q = $("q").value.trim().toLowerCase();
   let rows = DATA.filter(e =>
     e.jahr >= von && e.jahr <= bis && (!pe || (pe === "*" ? PERSONEN.every(p => e.personen.includes(p.id)) : e.personen.includes(pe))) && (!g || e.gruppe === g) && (!t || e.typ === t) &&
-    (!au || e.autoren.includes(au)) && (!qu || e.quelle === qu) &&
+    (!au || e.autoren.includes(au)) && (!qu || e.quelle === qu) && (!ka || (ka === "-" ? !e.kategorie : e.kategorie === ka)) &&
     fl.every(f => e.flags.includes(f)) && (!a || e.access === a) &&
     (!d || (d === "1") === !!e.doi) &&
     (!q || (e.zitation + " " + e.typ).toLowerCase().includes(q)));
@@ -189,7 +191,8 @@ function table(list, q){
   list.map(e => {
     const chips = e.flags.map(f => "<span class='chip'>"+f+"</span>").join("") +
       (e.access ? "<span class='chip "+e.access.split(" ")[0]+"'>"+esc(e.access)+"</span>" : "") +
-      (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "");
+      (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "") +
+      (e.kategorie ? "<span class='chip' style='background:#ede9fe;color:#4c1d95' title='" + esc(e.kategorie_pfad) + "'>" + esc(e.kategorie) + "</span>" : "");
     const doi = e.doi ? "<a href='https://doi.org/"+esc(e.doi)+"' target='_blank'>"+esc(e.doi)+"</a>" : "";
     const warn = e.titel_korrigiert ? "<div class='warn'>PDF-Titel weicht ab (Ligatur): " + esc(e.titel_korrigiert) + "</div>" : "";
     return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td>"+(MEHR ? "<td>" + e.personen.map(i => "<span class='chip' title='" + esc(PNAME[i].name) + "'>" + esc(PNAME[i].kuerzel) + "</span>").join("") + "</td>" : "")+"<td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
@@ -223,10 +226,10 @@ function render(){
   });
 }
 
-["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).onchange = render);
+["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fKat","fAcc","fDoi"].forEach(id => $(id).onchange = render);
 $("fFlags").onchange = render;
 $("q").oninput = render;
-$("reset").onclick = () => { ["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).value=""); document.querySelectorAll("#fFlags input").forEach(c => c.checked = false); $("q").value=""; render(); };
+$("reset").onclick = () => { ["fPers","fVon","fBis","fGrp","fTyp","fAut","fQ","fKat","fAcc","fDoi"].forEach(id => $(id).value=""); document.querySelectorAll("#fFlags input").forEach(c => c.checked = false); $("q").value=""; render(); };
 $("expAll").onclick = () => { GRUPPEN.forEach(g => { offen.add(g); TYPEN[g].forEach(t => offen.add(g + "/" + t)); }); render(); };
 $("colAll").onclick = () => { offen.clear(); render(); };
 $("csv").onclick = () => {

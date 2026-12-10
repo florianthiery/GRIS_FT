@@ -224,6 +224,8 @@ def _quelle_roh(e):
 
 
 def ansicht(entries):
+    import kategorien
+    kategorien.fuer_eintraege(entries)
     """Zusatzfelder für die Hauptseite: gruppe, autoren, quelle (Label je Reihe)."""
     labels = {}
     for e in entries:

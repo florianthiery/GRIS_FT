@@ -36,6 +36,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_overview as bo  # noqa: E402
+import kategorien as kat  # noqa: E402
 
 ROOT = bo.ROOT
 DATA = ROOT / "data"
@@ -439,11 +440,11 @@ def soll_abgleich(soll, items):
     for si, s in enumerate(soll):
         it, how = zu.get(si, (None, ""))
         if not it:
-            out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"), "status": "fehlt", "wie": "", "checks": []})
+            out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"), "kat": kat.kurz(s), "kat_pfad": kat.pfad(s), "status": "fehlt", "wie": "", "checks": []})
             continue
         ch = pruefe(s, it, how)
         fehler = [c for c in ch if not c["ok"] and c["stufe"] == "fehler"]
-        out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"),
+        out.append({"id": s["id"], "titel": soll_titel(s), "typ": s.get("typ"), "kat": kat.kurz(s), "kat_pfad": kat.pfad(s),
                     "status": "pruefen" if fehler else "ok", "wie": how, "checks": ch,
                     "gefunden": (it["titel"] or it["text"])[:140]})
     return out
@@ -566,12 +567,12 @@ def html_bericht(rep):
         rows = [s for s in rep["soll"] if s["status"] == k]
         c, t = cls[k]
         o.append(f"<details class='st' data-s='{k}'{' open' if offen else ''}><summary><span class='chip {c}'>{t}</span> {h(titel)} <span class='sub n' data-n='{k}'></span></summary>")
-        o.append("<table><tr><th>Eintrag</th><th>Typ</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
+        o.append("<table><tr><th>Eintrag</th><th>Typ</th><th>Kategorie</th><th>Gefunden über</th><th>Abweichungen</th></tr>")
         for s_ in rows:
             ab = "<br>".join(f"<b>{h(x['feld'])}</b>: erwartet <code>{h(x['soll'])}</code>, GRIS <code>{h(x['ist'])}</code>"
                              + (" <span class='sub'>(Hinweis)</span>" if x["stufe"] == "hinweis" else "") for x in s_["checks"] if not x["ok"])
             o.append(f"<tr class='r' data-s='{k}' data-t='{h(s_['typ'] or '')}'><td><b>{h(s_['titel'])}</b><div class='sub'>{h(s_['id'])}</div></td>"
-                     f"<td>{h(s_['typ'])}</td><td>{h(s_['wie'])}</td><td>{ab}</td></tr>")
+                     f"<td>{h(s_['typ'])}</td><td title='{h(s_.get('kat_pfad', ''))}'>{h(s_.get('kat') or '–')}</td><td>{h(s_['wie'])}</td><td>{ab}</td></tr>")
         o.append("</table></details>")
     o.append(FILTER_JS)
     for q in rep["quellen"]:

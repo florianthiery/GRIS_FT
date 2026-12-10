@@ -6,6 +6,7 @@ Windows cmd, im Repo-Root (eine Zeile):
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 import yaml
@@ -133,6 +134,10 @@ def gris_werte(e, maske_def):
     return g
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kategorien as kat  # noqa: E402
+
+
 def main():
     masken = yaml.safe_load((ROOT / "data" / "masken.yaml").read_text(encoding="utf-8"))
     neu_yaml = yaml.safe_load((ROOT / "data" / "neu_2026.yaml").read_text(encoding="utf-8"))
@@ -173,6 +178,7 @@ def main():
             fehlt = ["in GRIS prüfen: " + x for x in er.get("offen", [])] or ["in GRIS prüfen"]
         e["fehlt"] = fehlt
         e["zitat"] = zitat(e)
+        e["kat_kurz"], e["kat_pfad"] = kat.kurz(e), kat.pfad(e)
     tpl = (ROOT / "py" / "neu_template.html").read_text(encoding="utf-8")
     html = (tpl.replace("/*KORR*/[]", json.dumps(korrekturen, ensure_ascii=False))
                .replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))

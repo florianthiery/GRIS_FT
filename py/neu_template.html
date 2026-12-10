@@ -64,6 +64,7 @@
     <button id="vTile">Kacheln</button><button id="vTab" class="on">Tabelle</button>
     <button id="expAll">alles aufklappen</button><button id="colAll">alles einklappen</button>
     <button id="onlyOpen">nur mit offenen Feldern</button>
+    <label style="margin-left:8px;color:#555">Kategorie <select id="fKat"><option value="">alle</option></select></label>
     <span style="margin-left:8px;color:#555">Status:</span>
     <button class="st on" data-s="ok"><span class="dot ok"></span>in GRIS</button><button class="st on" data-s="pr"><span class="dot pr"></span>prüfen</button><button class="st on" data-s="no"><span class="dot no"></span>fehlt noch</button>
     <span class="sum" id="sum"></span>
@@ -122,24 +123,26 @@ const STT = {ok: "in GRIS angekommen", pr: "in GRIS, bitte prüfen", no: "noch n
 const dot = e => "<span class='dot " + stat(e) + "' title='" + STT[stat(e)] + "'></span>";
 const stSel = new Set(["ok", "pr", "no"]);
 const minis = list => ["ok", "pr", "no"].map(s => { const n = list.filter(e => stat(e) === s).length; return n ? "<span class='mini' title='" + STT[s] + "'><span class='dot " + s + "'></span>" + n + "</span>" : ""; }).join("");
+const katChip = e => "<div style='margin:-2px 0 6px'><span class='chip' style='background:#ede9fe;color:#4c1d95' title='" + esc(e.kat_pfad || "") + "'>Kategorie: " + esc(e.kat_kurz || "– keine –") + "</span></div>";
 function tile(e){
   const chips = e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>offen: " + esc(f) + "</span>").join("") : "<span class='chip ok'>vollständig</span>";
-  return "<div class='tile st-" + stat(e) + "'><h3>" + dot(e) + "<span>" + esc(e.gris.titel) + "</span></h3>" +
+  return "<div class='tile st-" + stat(e) + "'><h3>" + dot(e) + "<span>" + esc(e.gris.titel) + "</span></h3>" + katChip(e) +
     fields(e).map(([k, v, t]) => fieldRow(k, v, t)).join("") +
     "<div class='f'><span class='k'>Zitat (GRIS)</span><span class='v'>" + esc(e.zitat) + "</span><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>⧉</button></div>" +
     "<div style='margin-top:6px'>" + chips + "</div></div>";
 }
 function table(list){
   const wo = e => e.veranstaltung || e.zeitschrift || e.sammelwerk || (e.version ? "Version " + e.version : "") || "";
-  return "<table class='t'><tr><th></th><th>Typ</th><th>Titel</th><th>Autor*innen</th><th>Jahr</th><th>Veranstaltung / Quelle</th><th>Datum</th><th>DOI / URL</th><th>offen</th><th></th></tr>" +
-    list.map(e => "<tr class='r-" + stat(e) + "'><td class='s'>" + dot(e) + "</td><td>" + esc(e.typ) + "</td><td>" + esc(e.titel) + (e.untertitel ? ": " + esc(e.untertitel) : "") + "</td><td>" + esc((e.autoren || []).join("; ")) + "</td><td>" + esc(e.jahr) + "</td><td>" + esc(wo(e)) + "</td><td>" + esc(e.datum || "") + "</td><td>" +
+  return "<table class='t'><tr><th></th><th>Typ</th><th>Titel</th><th>Kategorie</th><th>Autor*innen</th><th>Jahr</th><th>Veranstaltung / Quelle</th><th>Datum</th><th>DOI / URL</th><th>offen</th><th></th></tr>" +
+    list.map(e => "<tr class='r-" + stat(e) + "'><td class='s'>" + dot(e) + "</td><td>" + esc(e.typ) + "</td><td>" + esc(e.titel) + (e.untertitel ? ": " + esc(e.untertitel) : "") + "</td><td title='" + esc(e.kat_pfad || "") + "'>" + esc(e.kat_kurz || "–") + "</td><td>" + esc((e.autoren || []).join("; ")) + "</td><td>" + esc(e.jahr) + "</td><td>" + esc(wo(e)) + "</td><td>" + esc(e.datum || "") + "</td><td>" +
       esc(e.doi ? "doi:" + e.doi : e.url) + "</td><td>" + (e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>" + esc(f) + "</span>").join("") : "<span class='chip ok'>ok</span>") +
       "</td><td><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>Zitat ⧉</button></td></tr>").join("") + "</table>";
 }
 function render(){
   window.__cp = []; // Kopierpuffer neu aufbauen
     let html = "";
-  const rows = DATA.filter(e => (!onlyOpen || e.fehlt.length) && stSel.has(stat(e)));
+  const kf = $("fKat").value;
+  const rows = DATA.filter(e => (!onlyOpen || e.fehlt.length) && stSel.has(stat(e)) && (!kf || (e.kat_kurz || "–") === kf));
   KATS.forEach(k => {
     const list = rows.filter(e => e.gruppe === k);
     const all = DATA.filter(e => e.gruppe === k);
@@ -169,6 +172,8 @@ $("onlyOpen").onclick = () => { onlyOpen = !onlyOpen; $("onlyOpen").classList.to
 function baum(n, d){ if (Array.isArray(n)) return n.map(x => typeof x === "string" ? "<div style='margin-left:"+d*14+"px'>▫ "+esc(x)+"</div>" : baum(x, d)).join("");
   return Object.entries(n).map(([k, v]) => "<div style='margin-left:"+d*14+"px'><b>"+esc(k)+"</b></div>" + baum(v, d+1)).join(""); }
 $("baum").innerHTML = baum(MASKEN.baum, 0) + "<div style='margin-top:8px'><b>Beispiele angehakt:</b>" + Object.entries(MASKEN.beispiele).map(([k,v]) => "<div>" + esc(k) + ": " + esc(v.join(' › ')) + "</div>").join("") + "</div>";
+[...new Set(DATA.map(e => e.kat_kurz || "–"))].sort().forEach(k => $("fKat").add(new Option(k, k)));
+$("fKat").onchange = render;
 render();
 </script>
 </body>
