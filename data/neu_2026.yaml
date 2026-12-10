@@ -145,7 +145,7 @@ eintraege:
   - id: n4o2026-ta2-prov-tools-services-matrix
     typ: Daten/Software
     titel: "Matrix: Tools und Services für Sammlungs- und Provenienzforschung"
-    autoren: [Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lang, Florian Thiery, Sarah Wagner, Gabriele Zöllner]   # Reihenfolge laut CITATION.cff (alphabetisch), laut Flo so
+    autoren: [Florian Thiery, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lang, Sarah Wagner, Gabriele Zöllner]   # GRIS-Reihenfolge (Flo: GRIS stimmt)
     jahr: 2026
     version: v2.0
     doi: 10.5281/zenodo.17151594   # Concept-DOI (Version 1 = 10.5281/zenodo.17151595)
@@ -157,7 +157,7 @@ eintraege:
   - id: bbf2026-beaverbridge-registry
     typ: Daten/Software
     titel: "beaverbridge-registry: Registry of static Wikibase instances"
-    autoren: [Fiona Schenk, Florian Thiery]   # laut CITATION.cff
+    autoren: [Florian Thiery]   # so in GRIS (Flo: GRIS stimmt; CITATION.cff nennt zusätzlich Fiona Schenk)
     jahr: 2026
     version: v1.0.0   # laut CITATION.cff
     url: https://github.com/beaverbridge-framework/beaverbridge-registry
@@ -169,7 +169,7 @@ eintraege:
   - id: caadd2026-fw-ontology
     typ: Daten/Software
     titel: "Fuzzy/Wobbly Ontology (fwO)"
-    autoren: [Karsten Tolle, Florian Thiery]   # laut Flo
+    autoren: [Florian Thiery, Karsten Tolle]   # GRIS-Reihenfolge (Flo: GRIS stimmt)
     jahr: 2026
     url: https://github.com/caa-datadragons/FW_Ontology
     lizenz: CC0 1.0
