@@ -49,6 +49,18 @@ def autoren_gris(a):
 
 
 def zitat(e):
+    if e.get("typ") == "Herausgeberschaft":   # Muster deRSE25: "Autor, ed. 2025. Titel. Reihe Band. Ort: Verlag. doi: ... Access: diamond"
+        a = autoren_gris(e.get("autoren", []))
+        teile = [f"{a}, ed." if a else "", f"{e.get('jahr', '')}.", f"{e.get('titel', '')}."]
+        if e.get("reihe"):
+            teile.append(f"{e['reihe']} {e.get('band', '')}".strip() + ".")
+        if e.get("verlag"):
+            teile.append((f"{e['verlagsort']}: " if e.get("verlagsort") else "") + f"{e['verlag']}.")
+        if e.get("doi"):
+            teile.append(f"doi: https://doi.org/{e['doi']}.")
+        if e.get("access"):
+            teile.append(f"Access: {e['access']}")
+        return " ".join(t for t in teile if t)
     parts = [autoren_gris(e.get("autoren", [])) + "." if e.get("autoren") else "",
              f"{e.get('jahr', '')}.", f"{e.get('titel', '')}."]
     if e.get("version"):
@@ -165,6 +177,7 @@ def main():
     html = (tpl.replace("/*KORR*/[]", json.dumps(korrekturen, ensure_ascii=False))
                .replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
                .replace("/*KATS*/[]", json.dumps(GRUPPEN, ensure_ascii=False))
+               .replace("/*TYPEN*/{}", json.dumps({g.replace("/", "/"): v for g, v in RESSOURCENTYP_BAUM.items()}, ensure_ascii=False))
                .replace("/*MASKEN*/{}", json.dumps({"felder": masken["feldkatalog"], "masken": masken["masken"],
                                                     "baum": masken["kategorien_baum"],
                                                     "beispiele": masken["beispiele_angehakt"]}, ensure_ascii=False)))

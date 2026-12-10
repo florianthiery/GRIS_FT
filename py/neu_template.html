@@ -18,6 +18,9 @@
   .sum { margin-left:auto; font-weight:600; }
   details.cat { margin-bottom:10px; }
   details.cat > summary { cursor:pointer; font-size:15px; color:var(--accent); padding:2px 0; }
+  details.sub { margin:6px 0 6px 14px; background:#fafafa; }
+  details.sub > summary { cursor:pointer; font-size:13px; }
+  details.sub.leer > summary { color:#999; }
   details.cat[open] > summary { margin-bottom:8px; }
   section.cat > h2 { font-size:15px; margin:0 0 6px; color:var(--accent); display:flex; gap:8px; align-items:center; }
   .badge { font-size:11px; background:#e6eaf4; border-radius:9px; padding:1px 8px; font-weight:500; color:#333; }
@@ -68,6 +71,7 @@
 const DATA = /*DATA*/[];
 const KORR = /*KORR*/[];
 const KATS = /*KATS*/[];
+const TYPEN = /*TYPEN*/{};
 const MASKEN = /*MASKEN*/{};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -127,19 +131,24 @@ function render(){
     const all = DATA.filter(e => e.gruppe === k);
     const open = all.filter(e => e.fehlt.length).length;
     html += "<details class='cat' data-k='" + esc(k) + "'" + (offen.has(k) ? " open" : "") + "><summary><b>" + esc(k) + "</b> <span class='badge'>" + all.length + " Eintr." + (open ? " · " + open + " mit offenen Feldern" : "") + "</span></summary>";
-    html += list.length ? (view === "tile" ? "<div class='tiles'>" + list.map(tile).join("") + "</div>" : table(list))
-                        : "<div class='empty'>" + (all.length ? "nichts mit offenen Feldern" : "noch nichts erfasst – bitte nennen, was 2026 hier fehlt") + "</div>";
+    if (!list.length) html += "<div class='empty'>" + (all.length ? "nichts mit offenen Feldern" : "noch nichts erfasst – bitte nennen, was 2026 hier fehlt") + "</div>";
+    (TYPEN[k] || []).concat([...new Set(list.map(e => e.typ))].filter(x => !(TYPEN[k] || []).includes(x))).forEach(typ => {
+      const sl = list.filter(e => e.typ === typ), sa = all.filter(e => e.typ === typ), key = k + "/" + typ;
+      if (!sa.length && !(TYPEN[k] || []).includes(typ)) return;
+      html += "<details class='sub" + (sa.length ? "" : " leer") + "' data-k='" + esc(key) + "'" + (offen.has(key) ? " open" : "") + "><summary>" + esc(typ) + " <span class='badge'>" + sa.length + "</span></summary>" +
+        (sl.length ? (view === "tile" ? "<div class='tiles'>" + sl.map(tile).join("") + "</div>" : table(sl)) : "<div class='empty'>" + (sa.length ? "nichts mit offenen Feldern" : "—") + "</div>") + "</details>";
+    });
     html += "</details>";
   });
   $("out").innerHTML = html;
-  document.querySelectorAll("#out details.cat").forEach(d => d.addEventListener("toggle", () => {
+  document.querySelectorAll("#out details.cat, #out details.sub").forEach(d => d.addEventListener("toggle", () => {
     d.open ? offen.add(d.dataset.k) : offen.delete(d.dataset.k);
   }));
   $("sum").textContent = DATA.length + " neue Einträge · " + DATA.filter(e => e.fehlt.length).length + " mit offenen Feldern";
 }
 $("vTile").onclick = () => { view = "tile"; $("vTile").classList.add("on"); $("vTab").classList.remove("on"); render(); };
 $("vTab").onclick = () => { view = "tab"; $("vTab").classList.add("on"); $("vTile").classList.remove("on"); render(); };
-$("expAll").onclick = () => { KATS.forEach(k => offen.add(k)); render(); };
+$("expAll").onclick = () => { KATS.forEach(k => { offen.add(k); (TYPEN[k] || []).forEach(x => offen.add(k + "/" + x)); }); render(); };
 $("colAll").onclick = () => { offen.clear(); render(); };
 $("onlyOpen").onclick = () => { onlyOpen = !onlyOpen; $("onlyOpen").classList.toggle("on", onlyOpen); render(); };
 function baum(n, d){ if (Array.isArray(n)) return n.map(x => typeof x === "string" ? "<div style='margin-left:"+d*14+"px'>▫ "+esc(x)+"</div>" : baum(x, d)).join("");

@@ -503,6 +503,20 @@ eintraege:
 
 # Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
 
+  - id: goth2026-derse26-part1
+    typ: Herausgeberschaft
+    autoren: [Florian Goth, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, Florian Thiery]   # Herausgeber*innen im Feld Autor*innen (wie deRSE25); Reihenfolge laut Preface (ECEASST)
+    titel: "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)"
+    jahr: 2026
+    reihe: "Electronic Communications of the EASST"
+    band: "86"
+    verlag: "Berlin University Publishing Journals"
+    verlagsort: Berlin
+    access: diamond
+    doi: 10.14279/eceasst.v86.1   # ? Annahme nach Muster deRSE25 (v85); bitte prüfen
+    notiz: "Band 86 Nr. 1, veröffentlicht 02.11.2026, CC BY 4.0. Preface: 'Preface to the First Volume of the deRSE26 Post-Proceedings', doi:10.14279/eceasst.v86.1.2845. Konferenz: deRSE26, Universität Stuttgart."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
   # ---- Q2 (N4O-Quartalsbericht) ----
 
   - id: n4o2026-caa-s35-session
