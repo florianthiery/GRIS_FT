@@ -413,7 +413,7 @@ eintraege:
 
   - id: n4o2026-cw-rse-nfdi
     typ: Veranstaltung
-    autoren: [Florian Thiery, Bernd Flemisch, Corinna Seiwirth]
+    autoren: [Florian Thiery, Bernd Flemisch, Corinna Seiwerth]
     titel: "RSE in the NFDI (INFRA-WG-RSE)"
     jahr: 2026
     veranstaltung: "Collaborations Workshop 2026 of de-RSE"
@@ -679,7 +679,7 @@ eintraege:
 
   - id: n4o2026-caa-s2-session
     typ: Veranstaltung
-    autoren: [Brigit Danthine, Ronald Visser, Florian Thiery]
+    autoren: [Florian Thiery, Brigit Danthine, Ronald Visser]   # GRIS-Reihenfolge
     titel: "S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]"
     jahr: 2026
     veranstaltung: "CAA International Conference 2026"
@@ -694,7 +694,7 @@ eintraege:
 
   - id: n4o2026-caa-s33-session
     typ: Veranstaltung
-    autoren: [Alphaeus Lien-Talks, Florian Thiery]
+    autoren: [Florian Thiery, Alphaeus Lien-Talks]   # GRIS-Reihenfolge
     titel: "S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]"
     jahr: 2026
     veranstaltung: "CAA International Conference 2026"
@@ -723,7 +723,7 @@ eintraege:
 
   - id: n4o2026-wikikult-barcamp
     typ: Veranstaltung
-    autoren: [Anny Gnyp, Florian Thiery]
+    autoren: [Florian Thiery, Anny Gnyp]   # GRIS-Reihenfolge
     titel: "Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen"
     jahr: 2026
     veranstaltung: "WikiKult Netzwerktreffen 2026"

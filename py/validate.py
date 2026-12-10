@@ -305,7 +305,7 @@ def kandidaten(s, items):
             # (z. B. Vortrag 2025 vs. Tagungsband-Beitrag 2026, oder Poster einer anderen Veranstaltung) -> kein Treffer
             if not ok_jahr and not typ_passt:
                 continue
-            sc, h = 0.98, "Titel"
+            sc, h = (0.99 if ti and ti == tn else 0.98), "Titel"   # exakt gleicher Titel schlägt "Titel steckt im Zitat" (z. B. Barcamp innerhalb "WikiKult Netzwerktreffen 2026")
         elif ok_jahr and typ_passt and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
             sc, h = 0.9, "Titelkopf"
         elif ok_jahr and typ_passt and tn and len(tn) >= 12 and (not ti or len(ti) <= 1.6 * len(tn)):
@@ -388,7 +388,7 @@ def pruefe(s, it, how):
         add("Herausgeber*innen", ", ".join(herg), "alle in Zitation, Reihenfolge passt" if not miss else "fehlen: " + ", ".join(miss), not miss)
     if it["access"] is not None and s.get("access"):
         add("Access", s["access"], it["access"] or "–", str(s["access"]).lower() == (it["access"] or ""))
-    if it["flags"] is not None:
+    if it["flags"] is not None and s.get("typ") != "Veranstaltung":   # Veranstaltung: "Internationale Beteiligung" ist im Export nicht sichtbar
         sollf = {f for f in (s.get("flags") or []) if f in ("peer-reviewed", "invited", "international")}
         if sollf:
             add("Flags", ", ".join(sorted(sollf)), ", ".join(sorted(it["flags"])) or "–", sollf <= it["flags"])

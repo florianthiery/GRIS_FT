@@ -96,5 +96,6 @@ cd /d C:\git\GRIS_FT && git pull && python py\validate.py --original && python p
 - **Nachtragsliste**: jeder Eintrag aus `neu_2026.yaml` wird über DOI, Titel, Titelkopf oder ähnlichen Titel gefunden und feldweise geprüft (Jahr, Typ, DOI, Autor*innen-Reihenfolge, Herausgeber*innen, Access, Flags, bei Vorlesungen Einrichtung/Ort und Semester). Status: *angekommen*, *prüfen*, *entschieden* oder *fehlt noch*. Abweichende DOIs gelten nur als Hinweis (Concept- vs. Versions-DOI).
 - **Bestand 2026** (`gris_2026_stand.yaml`) muss vollständig bleiben.
 - **BibTeX ↔ Excel** werden gegeneinander geprüft; zusätzlich Hinweise auf doppelte Cite-Keys und Einträge ohne Jahr.
+- **Flags** (peer-reviewed, invited, international) werden außer bei Veranstaltungen geprüft; „Internationale Beteiligung“ einer Veranstaltung steht nicht im Export.
 - **Kategorien** stehen nicht im GRIS-Export; sie sind nur für die Einträge aus `neu_2026.yaml` bekannt und werden dort nicht gegen GRIS geprüft.
 - Mit `--uebernehmen` werden angekommene Nachträge in `data/erfasst.json` festgehalten; in `neu.html` erscheinen sie dann grün, bei Abweichungen orange.
