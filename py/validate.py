@@ -283,6 +283,7 @@ def kandidaten(s, items):
     tn, kopf = n2(soll_titel(s)), n2(s.get("titel", "").split(":")[0])
     jahr = s.get("jahr")
     out = []
+    mit_typ = {n2(x["titel"]) for x in items if x["typ"] and x["titel"]}   # Titel, die eine Quelle mit Ressourcentyp (xlsx/pdf) kennt
     for i, it in enumerate(items):
         tx = n2(it["text"])
         ti = n2(it["titel"])
@@ -291,6 +292,10 @@ def kandidaten(s, items):
         if doi and (doi == it["doi"] or doi in it["text"].lower()):
             sc, h = 1.0, "DOI"
         elif tn and tn in tx:
+            # gleicher Titel, aber anderes Jahr UND anderer Ressourcentyp (ohne DOI-Treffer): anderer Beitrag
+            # (z. B. Vortrag 2025 vs. Tagungsband-Beitrag 2026, oder Poster einer anderen Veranstaltung) -> kein Treffer
+            if not ok_jahr and s.get("typ") and ((it["typ"] and it["typ"] != s["typ"]) or (not it["typ"] and n2(it["titel"]) in mit_typ)):
+                continue
             sc, h = 0.98, "Titel"
         elif ok_jahr and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
             sc, h = 0.9, "Titelkopf"
