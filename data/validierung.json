@@ -10,14 +10,7 @@
    "gleich": 332,
    "neu": [],
    "entfernt": [],
-   "geaendert": [
-    {
-     "neu": "2026 · — · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
-     "was": [
-      "Autor*innen geändert"
-     ]
-    }
-   ],
+   "geaendert": [],
    "teilexport": false,
    "probleme": [
     "Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): Thiery2024, Thiery2022, Thiery2021, Mees2021, Thiery2026, Thiery2025, Rossenova2025, Thiery2023 …"
@@ -31,14 +24,7 @@
    "gleich": 332,
    "neu": [],
    "entfernt": [],
-   "geaendert": [
-    {
-     "neu": "2026 · Konferenzbeitrag · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
-     "was": [
-      "Zitat geändert"
-     ]
-    }
-   ],
+   "geaendert": [],
    "teilexport": false,
    "probleme": [
     "Spaltenzuordnung Research_Information_System.xlsx: jahr, typ, webanzeige, zitation"
@@ -98,6 +84,27 @@
      "ist": "Thiery, Mees",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "alligator-engine: Allen Transformer",
+     "ist": "Thiery, Florian, and Allard Mees. 2026.  alligator-engine: Allen Transformer (Version 0.16",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian, and Allard Mees. 2026.  alligator-engine: Allen Transformer (Version 0.16.0). doi: https://doi.org/10.5281/zenodo.24950492."
@@ -143,6 +150,29 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Schmidt, Mees",
      "ist": "Thiery, Schmidt, Mees",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "alligator-ca: correspondence analysis for the Alligator (step 1)",
+     "ist": "Thiery, Florian, Sophie C. Schmidt, and Allard Mees. 2026. alligator-ca: correspondence an",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Schmidt, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -192,6 +222,27 @@
      "ist": "Thiery, Mees",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "amt-runner: run the AMT.engine pipeline on a Turtle file",
+     "ist": "Thiery, Florian, and Allard Mees. 2026. amt-runner: run the AMT.engine pipeline on a Turtl",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian, and Allard Mees. 2026. amt-runner: run the AMT.engine pipeline on a Turtle file (Version 0.6.0). doi: https://doi.org/10.52"
@@ -237,6 +288,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Mees",
      "ist": "Thiery, Mees",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "AMT.engine: Academic Meta Tool reasoning engine",
+     "ist": "Thiery, Florian, and Allard Mees. 2026. AMT.engine: Academic Meta Tool reasoning engine (V",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -526,6 +598,31 @@
      "ist": "Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "n4o-rse/oer-001-sparqling-archaeology: v0.9.1",
+     "ist": "Thiery, Florian. 2026. SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Prac",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Florian Thiery",
+     "ist": "fehlen/Reihenfolge: Florian Thiery",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Thiery, Florian. 2026. SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice (Version 0.9.1). doi: https://doi.org/10.5281"
@@ -573,6 +670,31 @@
      "ist": "Thiery, Berthold, Drauschke, Gerber, Gerleigner, Hagel, Kaiser, Klose, Lang, Wagner, Zöllner",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "ta2-prov-tools-services-matrix",
+     "ist": "Thiery, Florian, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Berthold, von Hagel, Zöllner, Thiery",
+     "ist": "fehlen/Reihenfolge: Thiery",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2025,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
     }
    ],
    "gefunden": "Thiery, Florian, Angela Berthold, Jörg Drauschke, Anja Gerber, Georg Gerleigner, Frank von Hagel, Olivia Kaiser, Christoph Klose, Sabine Lan"
@@ -902,6 +1024,29 @@
      "ist": "Thiery, Schmidt, Schenk, Straten, Gerber",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika",
+     "ist": "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Gerber, Schenk, Schmidt, thor Straten",
+     "ist": "fehlen/Reihenfolge: Schenk, Schmidt, thor Straten",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika"
@@ -1024,6 +1169,27 @@
      "ist": "Mees, Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
+     "ist": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Mees, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub"
@@ -1090,6 +1256,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Schenk, Stefan, Distel, Thiery",
      "ist": "Thiery, Schenk, Stefan, Distel, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
+     "ist": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Schenk, Stefan, Distel, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -1160,6 +1347,27 @@
      "ist": "Tolle, Gampe, Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
+     "ist": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Tolle, Gampe, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Fuzziness and Wobbliness in Numismatics and Ceramology: Examples from the NFDI4Objects Knowledge Graph"
@@ -1226,6 +1434,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Schenk, Thiery",
      "ist": "Thiery, Schenk, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen",
+     "ist": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -1296,6 +1525,29 @@
      "ist": "Sefidbari, Jafarbigloo, Gan, Stervbo, Druskat, Thiery, Mathiak, Nieße, Werth, Ferenz, Castro",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+     "ist": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Sefidbari, Maryam, Jafarbigloo, Aida, Gan, Lu, Stervbo, Ulrik, Druskat, Stephan, Thiery, Florian, Mathiak, Brigitte, Nieße, Astrid, Werth, Oliver, Ferenz, Stephan, Garcia Castro, Leyla Jael",
+     "ist": "fehlen/Reihenfolge: Jafarbigloo, Aida, Gan, Lu, Stervbo, Ulrik, Druskat, Stephan, Thiery, Florian, Mathiak, Brigitte, Nieße, Astrid, Werth, Oliver, Ferenz, Stephan, Garcia Castro, Leyla Jael",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas"
@@ -1348,6 +1600,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Eide, Gampe, Girotto, Köster, Mees, Thiery, Straten, Tolle",
      "ist": "Eide, Gampe, Girotto, Köster, Mees, Thiery, Straten, Tolle",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
+     "ist": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Eide, Gampe, Girotto, Köster, Mees, Thiery, thor Straten, Tolle",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -2003,6 +2276,29 @@
      "ist": "Thiery, Castro, Haupt",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Electronic Communications of the EASST, Vol. 86 No. 1 (2026): deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
+     "ist": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Electronic Communications of the EASST",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, and Florian Thiery, ed. 2026. deRSE26 - Selected Contribut"
@@ -2062,6 +2358,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery",
      "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "From pocket to knowledge graph: Low-cost 3D capturing with smartphones and semantic FAIR modelling in the SquirrelBase",
+     "ist": "From Pocket to Knowledge Graph: Low-Cost 3D Capturing with Smartphones and Semantic FAIR Modelling in the SquirrelBase",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Florian",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -2125,6 +2442,29 @@
      "ist": "Thiery, Kasten, Distel, Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Cultural heritage as FAIR digital object? 3D capturing and semantic interlinking of heritage objects in Ireland and Scotland",
+     "ist": "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Florian, Kasten, Megan Nichole, Distel, Anne-Karoline, Thiery, Peter Alois",
+     "ist": "fehlen/Reihenfolge: Kasten, Megan Nichole, Distel, Anne-Karoline, Thiery, Peter Alois",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Cultural Heritage as FAIR Digital Object? 3D Capturing and Semantic Interlinking of Heritage Objects in Ireland and Scotland"
@@ -2177,6 +2517,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Kasten, Distel, Thiery",
      "ist": "Thiery, Kasten, Distel, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland und Schottland",
+     "ist": "Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland und Schottland",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Kasten, Distel, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -2233,6 +2594,27 @@
      "ist": "Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
+     "ist": "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Florian",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase"
@@ -2285,6 +2667,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Straten, Strohm, Renz",
      "ist": "Thiery, Straten, Strohm, Renz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks",
+     "ist": "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, thor Straten, Strohm, Renz",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -2341,6 +2744,27 @@
      "ist": "Thiery, Schenk, Schubert",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research",
+     "ist": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Schenk, Schubert",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research"
@@ -2395,6 +2819,27 @@
      "ist": "Thiery, Flemisch",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
+     "ist": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Flemisch",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice"
@@ -2447,6 +2892,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Schubert",
      "ist": "Thiery, Schubert",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "chublets.software: Building a FAIR Software Marketplace for Cultural Heritage",
+     "ist": "chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Schubert",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -2510,6 +2976,27 @@
      "ist": "Thiery, Mees, Rokohl",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
+     "ist": "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Mees, Rokohl",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project"
@@ -2562,6 +3049,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery, Schenk, Thiery",
      "ist": "Thiery, Schenk, Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated Knowledge Graph Ecosystem",
+     "ist": "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated Knowledge Graph Ecosystem",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery, Schenk, Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
@@ -3177,6 +3685,29 @@
      "ist": "Thiery",
      "ok": true,
      "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Fuzziness / Wobbliness: Linked Open Data und Wikibase in der Praxis",
+     "ist": "Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
+     "ok": true,
+     "stufe": "fehler",
+     "entscheidung": "gris",
+     "akzeptiert": true
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis"
@@ -3236,6 +3767,27 @@
      "feld": "Autor*innen (BibTeX)",
      "soll": "Thiery",
      "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Titel (Original)",
+     "soll": "Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone – 3D Modell – FDO – SquirrelBase",
+     "ist": "Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen (Original)",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Jahr (Original)",
+     "soll": 2026,
+     "ist": 2026,
      "ok": true,
      "stufe": "fehler"
     }
