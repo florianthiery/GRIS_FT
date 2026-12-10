@@ -517,6 +517,104 @@ eintraege:
     notiz: "Band 86 Nr. 1, veröffentlicht 02.11.2026, CC BY 4.0. Preface: 'Preface to the First Volume of the deRSE26 Post-Proceedings', doi:10.14279/eceasst.v86.1.2845. Konferenz: deRSE26, Universität Stuttgart."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
+  # ---- Q1 (N4O-Quartalsbericht) ----
+
+  - id: n4o2026-3dtage-cultural-heritage-fdo
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Megan Nichole Kasten, Anne-Karoline Distel, Peter Thiery]
+    titel: "Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland und Schottland"
+    jahr: 2026
+    veranstaltung: "Oldenburger 3D-Tage zu Gast in Dresden"
+    ort: "Hochschule für Technik und Wirtschaft Dresden, Dresden"
+    datum: "2026-02-26"
+    art_beitrag: Vortrag
+    doi: 10.5281/zenodo.18726192
+    notiz: "Oldenburger 3D-Tage, 25.-26.02.2026, Themenblock AG3D."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-3dtage-hosentasche
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery]
+    titel: "Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase"
+    jahr: 2026
+    veranstaltung: "Oldenburger 3D-Tage zu Gast in Dresden"
+    ort: "Hochschule für Technik und Wirtschaft Dresden, Dresden"
+    datum: "2026-02-26"
+    art_beitrag: Vortrag
+    doi: 10.5281/zenodo.18726246
+    notiz: "Oldenburger 3D-Tage, 25.-26.02.2026, Themenblock AG3D."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-derse26-poster-geospatial
+    typ: Posterpräsentation
+    autoren: [Florian Thiery, Mattis thor Straten, Steffen Strohm, Matthias Renz]
+    titel: "Semantic Modelling and Performance of (Geo-)Spatial Information in Knowledge Graphs and Heterogeneous Information Networks"
+    jahr: 2026
+    veranstaltung: "deRSE26 - 6th Conference for Research Software Engineering in Germany"
+    ort: "Universität Stuttgart, Stuttgart"
+    datum: "2026-03-03"
+    doi: 10.5281/zenodo.18803485
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-derse26-poster-twosides
+    typ: Posterpräsentation
+    autoren: [Florian Thiery, Lutz Schubert, Fiona Schenk]
+    titel: "Two Sides of the RSE Coin: Reproducible and Semantically Interoperable Workflows in Climate and Geoarchaeological Research"
+    jahr: 2026
+    veranstaltung: "deRSE26 - 6th Conference for Research Software Engineering in Germany"
+    ort: "Universität Stuttgart, Stuttgart"
+    datum: "2026-03-03"
+    doi: 10.5281/zenodo.18803727
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-derse26-poster-nfdi
+    typ: Posterpräsentation
+    autoren: [Florian Thiery, Bernd Flemisch]
+    titel: "RSE across the NFDI - Connecting Infrastructure and Community through FAIR4RS Practice"
+    jahr: 2026
+    veranstaltung: "deRSE26 - 6th Conference for Research Software Engineering in Germany"
+    ort: "Universität Stuttgart, Stuttgart"
+    datum: "2026-03-03"
+    doi: 10.5281/zenodo.18803954
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-derse26-chublets
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Lutz Schubert]
+    titel: "chublets.software - Building a FAIR Software Marketplace for Cultural Heritage"
+    jahr: 2026
+    veranstaltung: "deRSE26 - 6th Conference for Research Software Engineering in Germany"
+    ort: "Universität Stuttgart, Stuttgart"
+    datum: "2026-03-04"
+    art_beitrag: Vortrag
+    doi: 10.5281/zenodo.18826868
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-ghent-ars
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Allard Mees, Louise Rokohl]
+    titel: "From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project"
+    jahr: 2026
+    veranstaltung: "From Kiln to Context, African Red Slip Ware Workshop in Ghent"
+    ort: "Universiteit Gent, Gent"
+    datum: "2026-03-21"
+    art_beitrag: Vortrag
+    flags: [international]
+    doi: 10.5281/zenodo.19068907
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","ARS3D"]]
+
+  - id: n4o2026-fossgis-talk
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Fiona Schenk, Peter Thiery]
+    titel: "Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated Knowledge Graph Ecosystem"
+    jahr: 2026
+    veranstaltung: "FOSSGIS 2026"
+    ort: "Georg-August-Universität Göttingen, Göttingen"
+    datum: "2026-03-26"
+    art_beitrag: Vortrag
+    doi: 10.5281/zenodo.19200628
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
   # ---- Q2 (N4O-Quartalsbericht) ----
 
   - id: n4o2026-caa-s35-session
