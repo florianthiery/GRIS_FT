@@ -340,6 +340,167 @@ eintraege:
     notiz: "Preprint (1st draft für die öffentliche Kommentierungsphase), Zenodo, 29.04.2026, CC BY 4.0; NFDI4Objects TWG FuzzyWobblySW."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
+  # --- Q3: Veranstaltungen (N4O-Quartalsbericht) -----------------------------------
+  - id: n4o2026-cm-software-marketplace
+    typ: Veranstaltung
+    autoren: [Florian Thiery]
+    titel: "Make Research Software Findable using the Software Marketplace Wikidata [Workshop]"
+    jahr: 2026
+    veranstaltung: "NFDI4Objects Community Meeting"
+    ort: "Online, Internet"
+    datum: "2026-08-18"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    notiz: "N4O-Quartalsbericht, Kategorie Wikimedia; KPI 2.10, CC RSE, CC LOD, TRAIL 2.5."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-retreat-no-data-without-software
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Karsten Tolle, Allard Mees]
+    titel: "No Data without Software! Research Software Engineering in NFDI4Objects"
+    jahr: 2026
+    veranstaltung: "N4O Team Retreat"
+    ort: "Landesmuseum Mainz, Mainz"
+    datum: "2026-09-01"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://www.nfdi4objects.net/events/n4o_activity_20260831-n4o-team-retreat/
+    notiz: "Mit weiteren Teilnehmenden. N4O-Quartalsbericht, Kategorie RSE / Semantik; TRAIL 2.5, CC RSE. Hinweis: Die N4O-Eventseite nennt als Beginn den 31.08.2026."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-retreat-standardisierung
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Anja Gerber, Lasse Mempel-Länger]
+    titel: "Standardisierung: Normdaten, Vokabulare, Metadaten"
+    jahr: 2026
+    veranstaltung: "N4O Team Retreat"
+    ort: "Landesmuseum Mainz, Mainz"
+    datum: "2026-09-01"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://www.nfdi4objects.net/events/n4o_activity_20260831-n4o-team-retreat/
+    notiz: "Mit weiteren Teilnehmenden. N4O-Quartalsbericht, Kategorie Semantik; TRAIL 2.5, KPI 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-open-archaeo-hackathon
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Ronny Gey]
+    titel: "open-archaeo to Wikidata Editathon"
+    jahr: 2026
+    veranstaltung: "open archaeo Hackathon"
+    ort: "Online, Internet"
+    datum: "2026-08-27"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://github.com/n4o-rse/open-archaeo
+    notiz: "Mit der find.software group. Wikidata-Projekt: https://www.wikidata.org/wiki/Wikidata:WikiProject_chublets-software. N4O-Quartalsbericht, Kategorie RSE; KPI 2.10, CC RSE, CC LOD, TRAIL 2.5. Schreibweise im Bericht: open-archeo."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-cw-rse-leibniz
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Jan Philipp Dietrich, Lavinia Baumstark]
+    titel: "RSE in the Leibniz Association"
+    jahr: 2026
+    veranstaltung: "Collaborations Workshop 2026 of de-RSE"
+    ort: "Tagungszentrum an der Historischen Sternwarte (SUB), Göttingen"
+    datum: "2026-09-23"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://events.hifis.net/event/3249/contributions/24067/
+    notiz: "Mit Teilnehmenden des CW. CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-cw-rse-nfdi
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Bernd Flemisch, Corinna Seiwirth]
+    titel: "RSE in the NFDI (INFRA-WG-RSE)"
+    jahr: 2026
+    veranstaltung: "Collaborations Workshop 2026 of de-RSE"
+    ort: "Tagungszentrum an der Historischen Sternwarte (SUB), Göttingen"
+    datum: "2026-09-23 bis 2026-09-25"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://events.hifis.net/event/3249/contributions/24068/
+    notiz: "Mit Teilnehmenden des CW. CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-cw-rse-computational-humanities
+    typ: Veranstaltung
+    autoren: [Florian Thiery]
+    titel: "Research Software Engineering in Computational Humanities"
+    jahr: 2026
+    veranstaltung: "Collaborations Workshop 2026 of de-RSE"
+    ort: "Tagungszentrum an der Historischen Sternwarte (SUB), Göttingen"
+    datum: "2026-09-23 bis 2026-09-25"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://events.hifis.net/event/3249/contributions/24066/
+    notiz: "Mit Teilnehmenden des CW. CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+
+  # --- Q3: Vorträge ----------------------------------------------------------------
+  - id: n4o2026-jcm-wikikult-toolkit
+    typ: Konferenzbeitrag
+    autoren: [Nadine Alpino, Florian Thiery, Martina Trognitz, Lucy Patterson, Lukas Fuchsgruber]
+    titel: "Why and How: WikiKult's Living Toolkit for Open Cultural Data"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)"
+    ort: "Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster"
+    datum: "2026-09-17"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-jcm-crossy-crosswalks
+    typ: Konferenzbeitrag
+    autoren: [Anja Gerber, Florian Thiery]
+    titel: "Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological Knowledge Graph Ecosystem"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)"
+    ort: "Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster"
+    datum: "2026-09-17"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-jcm-code-is-data
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery]
+    titel: "Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)"
+    ort: "Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster"
+    datum: "2026-09-17"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-jcm-bb5kbc-sites
+    typ: Konferenzbeitrag
+    autoren: [Sophie C. Schmidt, Florian Thiery]
+    titel: "bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data"
+    jahr: 2026
+    veranstaltung: "Joint Chapter Meeting CAA DE/NL/FL Münster 2026 (JCM2026)"
+    ort: "Universität Münster, Ur- und Frühgeschichtliche Archäologie, Münster"
+    datum: "2026-09-18"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
+  - id: n4o2026-fdh-smartphone-3d
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Anne-Karoline Distel]
+    titel: "From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D Heritage FAIR"
+    jahr: 2026
+    veranstaltung: "FAIR Digital Heritage Conference"
+    ort: "LUX, Hochschule Mainz, Mainz"
+    datum: "2026-09-14"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    url: https://ai-mainz.github.io/fair-3d-heritage/assets/abstracts/FDH-0001-abstract.pdf
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
+
 # Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
 korrekturen:
   - eintrag: "Don't flatten the doubt: Modelling Vagueness, Uncertainty … (CHNT31, 2026-11-11)"

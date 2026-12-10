@@ -21,6 +21,20 @@ UNTERTYP = {
     "Veranstaltung": "Organisation/Durchführung", "Vorlesung": "Lehre",
 }
 
+# Ressourcentyp-Baum der GRIS-Maske (Screenshots 2026-12-10): Gruppe -> Typen
+RESSOURCENTYP_BAUM = {
+    "Gutachten": ["Gutachten"],
+    "Lehre": ["Vorlesung", "Seminar", "Übung", "Kolloquium", "Sonstiges"],
+    "Organisation / Durchführung": ["Veranstaltung"],
+    "Publikation": ["Monographie", "Herausgeberschaft", "Zeitschriftenaufsatz", "Beitrag im Sammelwerk",
+                    "Arbeits- und Diskussionspapier", "Bibliographie", "Sonstiger Artikel", "Daten/Software"],
+    "Sonstiges": ["Beiträge oder Interviews in nicht-wissenschaftlichen Medien", "Sonstiges", "Posterpräsentation"],
+    "Vortrag": ["Konferenzbeitrag", "Beitrag nicht auf Konferenz"],
+}
+GRUPPEN = ["Publikation", "Vortrag", "Organisation / Durchführung", "Lehre", "Sonstiges", "Gutachten"]
+TYP2GRUPPE = {typ: g for g, typen in RESSOURCENTYP_BAUM.items() for typ in typen if typ != "Sonstiges"}
+
+
 def autoren_gris(a):
     """GRIS/Chicago: 'Thiery, Florian, and Allard Mees'."""
     if not a:
@@ -118,6 +132,7 @@ def main():
     erfasst = json.loads(er_p.read_text(encoding="utf-8")) if er_p.exists() else {}
     for e in eintraege:
         m = meta.get(e["id"], {})
+        e["gruppe"] = TYP2GRUPPE.get(e["typ"], "Sonstiges")
         e["kategorie"] = e["typ"] if e["typ"] in KATEGORIEN else UNTERTYP.get(e["typ"], "Sonstiges")
         if m:
             e.setdefault("lizenz", "")
@@ -149,7 +164,7 @@ def main():
     tpl = (ROOT / "py" / "neu_template.html").read_text(encoding="utf-8")
     html = (tpl.replace("/*KORR*/[]", json.dumps(korrekturen, ensure_ascii=False))
                .replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
-               .replace("/*KATS*/[]", json.dumps(KATEGORIEN, ensure_ascii=False))
+               .replace("/*KATS*/[]", json.dumps(GRUPPEN, ensure_ascii=False))
                .replace("/*MASKEN*/{}", json.dumps({"felder": masken["feldkatalog"], "masken": masken["masken"],
                                                     "baum": masken["kategorien_baum"],
                                                     "beispiele": masken["beispiele_angehakt"]}, ensure_ascii=False)))

@@ -112,9 +112,10 @@ function tile(e){
     "<div style='margin-top:6px'>" + chips + "</div></div>";
 }
 function table(list){
-  return "<table class='t'><tr><th>Titel</th><th>Autor*innen</th><th>Jahr</th><th>Version</th><th>DOI / URL</th><th>Lizenz</th><th>offen</th><th></th></tr>" +
-    list.map(e => "<tr><td>" + esc(e.titel) + "</td><td>" + esc((e.autoren || []).join("; ")) + "</td><td>" + esc(e.jahr) + "</td><td>" + esc(e.version) + "</td><td>" +
-      esc(e.doi ? "doi:" + e.doi : e.url) + "</td><td>" + esc(e.lizenz) + "</td><td>" + (e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>" + esc(f) + "</span>").join("") : "<span class='chip ok'>ok</span>") +
+  const wo = e => e.veranstaltung || e.zeitschrift || e.sammelwerk || (e.version ? "Version " + e.version : "") || "";
+  return "<table class='t'><tr><th>Typ</th><th>Titel</th><th>Autor*innen</th><th>Jahr</th><th>Veranstaltung / Quelle</th><th>Datum</th><th>DOI / URL</th><th>offen</th><th></th></tr>" +
+    list.map(e => "<tr><td>" + esc(e.typ) + "</td><td>" + (e.erfasst === "ok" ? "✔ " : "") + esc(e.titel) + (e.untertitel ? ": " + esc(e.untertitel) : "") + "</td><td>" + esc((e.autoren || []).join("; ")) + "</td><td>" + esc(e.jahr) + "</td><td>" + esc(wo(e)) + "</td><td>" + esc(e.datum || "") + "</td><td>" +
+      esc(e.doi ? "doi:" + e.doi : e.url) + "</td><td>" + (e.fehlt.length ? e.fehlt.map(f => "<span class='chip'>" + esc(f) + "</span>").join("") : "<span class='chip ok'>ok</span>") +
       "</td><td><button class='cp' onclick='cp(" + reg(e.zitat) + ")'>Zitat ⧉</button></td></tr>").join("") + "</table>";
 }
 function render(){
@@ -122,8 +123,8 @@ function render(){
     let html = "";
   const rows = DATA.filter(e => !onlyOpen || e.fehlt.length);
   KATS.forEach(k => {
-    const list = rows.filter(e => e.kategorie === k);
-    const all = DATA.filter(e => e.kategorie === k);
+    const list = rows.filter(e => e.gruppe === k);
+    const all = DATA.filter(e => e.gruppe === k);
     const open = all.filter(e => e.fehlt.length).length;
     html += "<details class='cat' data-k='" + esc(k) + "'" + (offen.has(k) ? " open" : "") + "><summary><b>" + esc(k) + "</b> <span class='badge'>" + all.length + " Eintr." + (open ? " · " + open + " mit offenen Feldern" : "") + "</span></summary>";
     html += list.length ? (view === "tile" ? "<div class='tiles'>" + list.map(tile).join("") + "</div>" : table(list))

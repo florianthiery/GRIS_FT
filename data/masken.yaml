@@ -350,14 +350,13 @@ masken:
     tabs: *id001
     rechts:
     - kategorien
-ressourcentyp_gruppen:
-- Daten/Software
-- Gutachten
-- Lehre
-- Organisation / Durchführung
-- Publikation
-- Sonstiges
-- Vortrag
+ressourcentyp_baum:   # Screenshots 2026-12-10 (Feld Ressourcentyp)
+  Gutachten: [Gutachten]
+  Lehre: [Vorlesung, Seminar, Übung, Kolloquium, Sonstiges]
+  Organisation / Durchführung: [Veranstaltung]
+  Publikation: [Monographie, Herausgeberschaft, Zeitschriftenaufsatz, Beitrag im Sammelwerk, Arbeits- und Diskussionspapier, Bibliographie, Sonstiger Artikel, Daten/Software]
+  Sonstiges: [Beiträge oder Interviews in nicht-wissenschaftlichen Medien, Sonstiges, Posterpräsentation]
+  Vortrag: [Konferenzbeitrag, Beitrag nicht auf Konferenz]
 kategorien_baum:
   Forschung:
   - Ohne Zuordnung zu FF oder DaFG
