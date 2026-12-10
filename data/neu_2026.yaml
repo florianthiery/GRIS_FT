@@ -215,3 +215,54 @@ eintraege:
     url: https://www.uni-kiel.de/de/cluster-roots/detailansicht/news/international-research-school-mosaic
     notiz: "Lecture (Winter School, Teilnehmende: ROOTS Kiel, Winter School Participants). N4O-Quartalsbericht, Kategorie FDM. Maske Vorlesung noch nicht gesehen, Felder vorläufig."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-chnt31-wikikult
+    typ: Konferenzbeitrag
+    autoren: [Nadine Alpino, Martina Trognitz, Florian Thiery, Lucy Patterson, Lukas Fuchsgruber]
+    titel: "Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult"
+    jahr: 2026
+    veranstaltung: "CHNT31"
+    ort: "Icomos Austria, Wien"   # wie beim bestehenden CHNT31-Eintrag
+    datum: "2026-11-12"
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    notiz: "N4O-Quartalsbericht. DOI/URL: TBD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-dmb-herbsttagung
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Sophie C. Schmidt, Fiona Schenk, Mattis thor Straten, Anja Gerber]
+    titel: "Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geografika"
+    jahr: 2026
+    veranstaltung: "Deutscher Museumsbund | FG Dokumentation | Herbsttagung 2026"   # Schreibweise wie 2023
+    ort: "Zuse-Institut Berlin, Berlin"   # laut Flo
+    datum: "2026-10-05"
+    doi: 10.5281/zenodo.23041879
+    art_beitrag: Vortrag   # ? Annahme
+    flags: [international]   # laut Flo: nicht eingeladen
+    notiz: "N4O-Quartalsbericht."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-archeofoss-fdox
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Anne-Karoline Distel, Louise Tharandt]
+    titel: "From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in the Archaeological LOD Cloud"
+    jahr: 2026
+    veranstaltung: "ArcheoFOSS 2026"
+    ort: "Università di Bologna, Dipartimento di Storia Culture Civiltà, Bologna"   # wie beim bestehenden ArcheoFOSS-Poster
+    datum: "2026-11-30"
+    art_beitrag: Vortrag
+    flags: [international]   # laut Flo: nicht eingeladen
+    notiz: "N4O-Quartalsbericht. DOI/URL: TBD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+# Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
+korrekturen:
+  - eintrag: "Don't flatten the doubt: Modelling Vagueness, Uncertainty … (CHNT31, 2026-11-11)"
+    feld: "DOI"
+    wert: "https://doi.org/10.5281/zenodo.24501298"
+    notiz: "Im GRIS-Eintrag fehlt die DOI (laut N4O-Quartalsbericht vorhanden). Tab 'DOI, URN, URL, ISBN…'."
+  - eintrag: "A Dating Machine for Attributing a Fragmented Collection of Sherds … (ArcheoFOSS 2026, Poster)"
+    feld: "DOI/URL"
+    wert: "TBD (Quartalsbericht)"
+    notiz: "Eintrag existiert schon in GRIS; DOI/URL noch nicht vorhanden."

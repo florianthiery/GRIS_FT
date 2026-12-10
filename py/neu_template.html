@@ -55,12 +55,15 @@
   </div>
 
 
+  <details open id="korr" style="display:none"><summary>Bestehende GRIS-Einträge ergänzen</summary><div id="korrbody"></div></details>
+
   <details><summary>Kategorien-Baum aus der GRIS-Maske (Referenz)</summary><div id="baum" style="font-size:12px"></div></details>
   <div id="out"></div>
 </main>
 <div class="toast" id="toast">kopiert</div>
 <script>
 const DATA = /*DATA*/[];
+const KORR = /*KORR*/[];
 const KATS = /*KATS*/[];
 const MASKEN = /*MASKEN*/{};
 const $ = id => document.getElementById(id);
@@ -72,6 +75,11 @@ function copy(t){
   if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, () => fallback(t, done)); else fallback(t, done);
 }
 function fallback(t, done){ const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); done(); }
+if (KORR.length) {
+  $("korr").style.display = "";
+  $("korrbody").innerHTML = "<table class='t'><tr><th>Eintrag</th><th>Feld</th><th>Wert</th><th>Hinweis</th></tr>" + KORR.map(k =>
+    "<tr><td>" + esc(k.eintrag) + "</td><td>" + esc(k.feld) + "</td><td>" + esc(k.wert) + "</td><td>" + esc(k.notiz || "") + "</td></tr>").join("") + "</table>";
+}
 window.cp = i => copy(window.__cp[i]);
 window.__cp = [];
 const reg = v => { window.__cp.push(v); return window.__cp.length - 1; };

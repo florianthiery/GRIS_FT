@@ -109,7 +109,9 @@ def gris_werte(e, maske_def):
 
 def main():
     masken = yaml.safe_load((ROOT / "data" / "masken.yaml").read_text(encoding="utf-8"))
-    eintraege = yaml.safe_load((ROOT / "data" / "neu_2026.yaml").read_text(encoding="utf-8"))["eintraege"] or []
+    neu_yaml = yaml.safe_load((ROOT / "data" / "neu_2026.yaml").read_text(encoding="utf-8"))
+    eintraege = neu_yaml["eintraege"] or []
+    korrekturen = neu_yaml.get("korrekturen") or []
     meta_p = ROOT / "data" / "repo_meta.json"
     meta = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.exists() else {}
     er_p = ROOT / "data" / "erfasst.json"
@@ -145,7 +147,8 @@ def main():
         e["fehlt"] = fehlt
         e["zitat"] = zitat(e)
     tpl = (ROOT / "py" / "neu_template.html").read_text(encoding="utf-8")
-    html = (tpl.replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
+    html = (tpl.replace("/*KORR*/[]", json.dumps(korrekturen, ensure_ascii=False))
+               .replace("/*DATA*/[]", json.dumps(eintraege, ensure_ascii=False, default=str))
                .replace("/*KATS*/[]", json.dumps(KATEGORIEN, ensure_ascii=False))
                .replace("/*MASKEN*/{}", json.dumps({"felder": masken["feldkatalog"], "masken": masken["masken"],
                                                     "baum": masken["kategorien_baum"],
