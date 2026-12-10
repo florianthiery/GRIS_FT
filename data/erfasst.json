@@ -300,13 +300,10 @@
   "offen": []
  },
  "n4o2026-jcm-crossy-crosswalks": {
-  "status": "pruefen",
+  "status": "ok",
   "seit": "2026-12-10",
   "stand": "2026-12-10",
-  "offen": [
-   "Autor*innen: erwartet Gerber, Thiery, GRIS fehlen: Gerber",
-   "Autor*innen (BibTeX): erwartet Gerber, Thiery, GRIS Thiery"
-  ]
+  "offen": []
  },
  "n4o2026-jcm-code-is-data": {
   "status": "ok",

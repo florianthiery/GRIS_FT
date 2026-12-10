@@ -1,34 +1,23 @@
 {
  "datum": "2026-12-10",
- "anzahl_bestand": 315,
+ "anzahl_bestand": 332,
  "quellen": [
   {
    "datei": "gris.bib",
    "art": "bib",
    "anzahl": 332,
-   "anzahl_alt": 315,
-   "gleich": 315,
-   "neu": [
-    "2026 · — · bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data",
-    "2026 · — · chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
-    "2026 · — · Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology",
-    "2026 · — · Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowled",
-    "2026 · — · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
-    "2026 · — · Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland un",
-    "2026 · — · Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically ",
-    "2026 · — · Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem",
-    "2026 · — · From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in th",
-    "2026 · — · From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D",
-    "2026 · — · From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
-    "2026 · — · How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta To",
-    "2026 · — · Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult",
-    "2026 · — · Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geogra",
-    "2026 · — · Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
-    "2026 · — · Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated",
-    "2026 · — · Why and How: WikiKult's Living Toolkit for Open Cultural Data"
-   ],
+   "anzahl_alt": 332,
+   "gleich": 332,
+   "neu": [],
    "entfernt": [],
-   "geaendert": [],
+   "geaendert": [
+    {
+     "neu": "2026 · — · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
+     "was": [
+      "Autor*innen geändert"
+     ]
+    }
+   ],
    "teilexport": false,
    "probleme": [
     "Doppelte Cite-Keys (von GRIS vergeben, für Import ggf. relevant): Thiery2024, Thiery2022, Thiery2021, Mees2021, Thiery2026, Thiery2025, Rossenova2025, Thiery2023 …"
@@ -38,29 +27,18 @@
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
    "anzahl": 332,
-   "anzahl_alt": 315,
-   "gleich": 315,
-   "neu": [
-    "2026 · Konferenzbeitrag · Von der Hosentasche in den Wissensgraph: Smartphone-3D als FAIR Digital Object in der SquirrelBase",
-    "2026 · Konferenzbeitrag · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
-    "2026 · Konferenzbeitrag · Code is Data, Too — Nuggets, Minions and Crows in a FAIR4RS Marketplace for Computational Archaeology",
-    "2026 · Konferenzbeitrag · Orte ohne Normdatensatz? Wikidata und OpenStreetMap als interdisziplinäre Community-Hub-Alternative für Geogra",
-    "2026 · Konferenzbeitrag · Cultural Heritage als FAIR Digital Object? 3D-Erfassung und semantische Vernetzung von Kulturerbe in Irland un",
-    "2026 · Konferenzbeitrag · Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem",
-    "2026 · Konferenzbeitrag · Von OpenStreetMap zu semantisch vernetzten Wissensgraphen: Integration von Community-Geodaten in das Federated",
-    "2026 · Konferenzbeitrag · From Fragmented Objects to Federated Knowledge - FAIR Digital Objects as FDOx for 3D Models and Software in th",
-    "2026 · Konferenzbeitrag · chublets.software - Building a FAIR Software Marketplace for Cultural Heritage",
-    "2026 · Konferenzbeitrag · From Smartphone 3D to Federated Knowledge Graphs: Best Documentation Practices for Making Citizen-Generated 3D",
-    "2026 · Konferenzbeitrag · How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta To",
-    "2026 · Konferenzbeitrag · From Software to Living Data: Sustaining African Red Slip Ware Knowledge beyond the ARS3D project",
-    "2026 · Konferenzbeitrag · bb-5kbc-sites as an example for modelling archaeological site information as Linked Open Data",
-    "2026 · Konferenzbeitrag · Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically ",
-    "2026 · Konferenzbeitrag · Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowled",
-    "2026 · Konferenzbeitrag · Living Knowledge for Open Cultural Data: Community-driven Practices in WikiKult",
-    "2026 · Konferenzbeitrag · Why and How: WikiKult's Living Toolkit for Open Cultural Data"
-   ],
+   "anzahl_alt": 332,
+   "gleich": 332,
+   "neu": [],
    "entfernt": [],
-   "geaendert": [],
+   "geaendert": [
+    {
+     "neu": "2026 · Konferenzbeitrag · Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological",
+     "was": [
+      "Zitat geändert"
+     ]
+    }
+   ],
    "teilexport": false,
    "probleme": [
     "Spaltenzuordnung Research_Information_System.xlsx: jahr, typ, webanzeige, zitation"
@@ -1765,7 +1743,7 @@
    "typ": "Konferenzbeitrag",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "Titel",
    "checks": [
     {
@@ -1785,10 +1763,9 @@
     {
      "feld": "Autor*innen",
      "soll": "Gerber, Thiery",
-     "ist": "fehlen: Gerber",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
     },
     {
      "feld": "Flags",
@@ -1807,10 +1784,9 @@
     {
      "feld": "Autor*innen (BibTeX)",
      "soll": "Gerber, Thiery",
-     "ist": "Thiery",
-     "ok": false,
-     "stufe": "fehler",
-     "entscheidung": null
+     "ist": "Gerber, Thiery",
+     "ok": true,
+     "stufe": "fehler"
     }
    ],
    "gefunden": "Crossy's Crosswalks – A Chameleon's Guide for Adapting Ontologies and Metadata in the Federated Archaeological Knowledge Graph Ecosystem"
@@ -3321,8 +3297,8 @@
    "gefunden": "Federated Knowledge Graph Ecosystem"
   }
  ],
- "soll_ok": 62,
+ "soll_ok": 63,
  "soll_entschieden": 0,
- "soll_pruefen": 1,
+ "soll_pruefen": 0,
  "soll_fehlt": 0
 }
