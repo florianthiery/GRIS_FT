@@ -11,8 +11,8 @@
   "doi": "10.5281/zenodo.19877824",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
   "serie": "nfdiobjectscommons",
   "nr": 1
  },
@@ -1490,7 +1490,7 @@
  },
  {
   "typ": "Herausgeberschaft",
-  "zitation": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grand, and Florian Thiery, ed. 2026. deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1). Electronic Communications of the EASST 86. Berlin: Berlin University Publishing Journals. doi: https://doi.org/10.14279/eceasst.v86.1. Access: diamond",
+  "zitation": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, and Florian Thiery, ed. 2026. deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1). Electronic Communications of the EASST 86. Berlin: Berlin University Publishing Journals. doi: https://doi.org/10.14279/eceasst.v86.1. Access: diamond",
   "jahr": 2026,
   "webanzeige": "02",
   "jahr_aus_zitat": false,
@@ -1500,8 +1500,8 @@
   "doi": "10.14279/eceasst.v86.1",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
   "serie": "",
   "nr": 84
  },
@@ -4570,8 +4570,8 @@
   "doi": "10.14279/ECEASST.V86.1.2800",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
   "serie": "electroniccommunicationsoftheeasstdoi",
   "nr": 249
  },
@@ -4589,8 +4589,8 @@
   "doi": "10.5334/johd.427",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
   "serie": "journalofopenhumanitiesdata",
   "nr": 250
  },
@@ -4627,8 +4627,8 @@
   "doi": "10.5334/johd.425",
   "forthcoming": false,
   "gris_jahr_abweichung": false,
-  "bib_match": false,
-  "bib_titel": "",
+  "bib_match": true,
+  "bib_titel": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
   "serie": "journalofopenhumanitiesdata",
   "nr": 252
  },

@@ -1,20 +1,14 @@
 {
  "datum": "2026-12-10",
- "anzahl_bestand": 274,
+ "anzahl_bestand": 279,
  "quellen": [
   {
    "datei": "gris.bib",
    "art": "bib",
    "anzahl": 279,
-   "anzahl_alt": 274,
-   "gleich": 274,
-   "neu": [
-    "2026 · — · Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
-    "2026 · — · deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
-    "2026 · — · A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
-    "2026 · — · Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata ",
-    "2026 · — · From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
-   ],
+   "anzahl_alt": 279,
+   "gleich": 279,
+   "neu": [],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -26,17 +20,18 @@
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
    "anzahl": 279,
-   "anzahl_alt": 274,
-   "gleich": 274,
-   "neu": [
-    "2026 · Arbeits- und Diskussionspapier · Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain",
-    "2026 · Herausgeberschaft · Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grand, and Florian Thiery, ed. 202",
-    "2026 · Zeitschriftenaufsatz · A Community-Based Crosswalk Analysis of Research Software Metadata Schemas",
-    "2026 · Zeitschriftenaufsatz · Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata ",
-    "2026 · Zeitschriftenaufsatz · From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data"
-   ],
+   "anzahl_alt": 279,
+   "gleich": 278,
+   "neu": [],
    "entfernt": [],
-   "geaendert": [],
+   "geaendert": [
+    {
+     "neu": "2026 · Herausgeberschaft · Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, and Florian Thiery, ed. 2026",
+     "was": [
+      "Titel/Zitat angepasst"
+     ]
+    }
+   ],
    "teilexport": false,
    "probleme": [
     "Spaltenzuordnung Research_Information_System.xlsx: jahr, typ, webanzeige, zitation"
@@ -623,7 +618,7 @@
    "id": "goth2026-derse26-part1",
    "titel": "deRSE26 - Selected Contributions of the 6th Conference for Research Software Engineering in Germany (Part 1)",
    "typ": "Herausgeberschaft",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "DOI",
    "checks": [
     {
@@ -650,8 +645,8 @@
     {
      "feld": "Herausgeber*innen",
      "soll": "Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery",
-     "ist": "fehlen: Grad",
-     "ok": false,
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
      "stufe": "fehler"
     },
     {
@@ -669,7 +664,7 @@
      "stufe": "fehler"
     }
    ],
-   "gefunden": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grand, and Florian Thiery, ed. 2026. deRSE26 - Selected Contribu"
+   "gefunden": "Goth, Florian, Bernd Flemisch, René Caspart, Bernadette Fritzsch, Jean-Noël Grad, and Florian Thiery, ed. 2026. deRSE26 - Selected Contribut"
   },
   {
    "id": "thiery2026-3dtage-proc-pocket",
@@ -1033,7 +1028,7 @@
    "checks": []
   }
  ],
- "soll_ok": 9,
- "soll_pruefen": 1,
+ "soll_ok": 10,
+ "soll_pruefen": 0,
  "soll_fehlt": 53
 }
