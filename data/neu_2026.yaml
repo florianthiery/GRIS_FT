@@ -331,12 +331,13 @@ eintraege:
 
   - id: eide2026-vagueness-working-paper
     typ: Arbeits- und Diskussionspapier
-    autoren: [Ø. Eide, Sebastian Gampe, Chiara G. M. Girotto, J. Köster, Allard Mees, Florian Thiery, Mattis thor Straten, Karsten Tolle]   # ? Vornamen von Eide und Köster ergänzen (Quelle nennt nur Initialen)
+    autoren: [Øyvind Eide, Sebastian Gampe, Chiara G. M. Girotto, Jan Köster, Allard Mees, Florian Thiery, Mattis thor Straten, Karsten Tolle]   # Vornamen laut Zenodo-Metadaten
     titel: "Definitions of vagueness, uncertainty and their combination in the Cultural Heritage Domain"
     jahr: 2026
     verlag: Zenodo
-    doi: 10.5281/zenodo.19877824
+    doi: 10.5281/zenodo.19877824   # Concept-DOI (Version 1: 10.5281/zenodo.19877825)
     access: diamond
+    notiz: "Preprint (1st draft für die öffentliche Kommentierungsphase), Zenodo, 29.04.2026, CC BY 4.0; NFDI4Objects TWG FuzzyWobblySW."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
 # Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
