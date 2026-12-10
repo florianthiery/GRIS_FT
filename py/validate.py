@@ -230,13 +230,27 @@ def vergleiche(neu, alt):
     A = defaultdict(list)
     for a in alt:
         A[key(a)].append(a)
-    gleich, nur_neu = [], []
-    for n in neu:
-        l = A.get(key(n))
-        if l:
-            gleich.append((n, l.pop(0)))
-        else:
-            nur_neu.append(n)
+    gleich, nur_neu, rest = [], [], []
+
+    def ident(n, a):   # vollständig gleicher Eintrag
+        return n2(n["text"]) == n2(a["text"]) and n["jahr"] == a["jahr"] and n["typ"] == a["typ"] and n["doi"] == a["doi"]
+
+    def aehnlich(n, a):   # gleiches Jahr und gleicher Typ (soweit bekannt)
+        return n["jahr"] == a["jahr"] and (n["typ"] is None or a["typ"] is None or n["typ"] == a["typ"])
+    # Titelgleiche Einträge (z. B. Vortrag + Poster, Talk + Proceedings) nicht nach Zeilenreihenfolge paaren:
+    # erst identisch, dann gleiches Jahr/Typ, dann Rest der Reihe nach
+    for stufe in (ident, aehnlich, lambda n, a: True):
+        offen = []
+        for n in (rest if stufe is not ident else neu):
+            l = A.get(key(n))
+            hit = next((a for a in l if stufe(n, a)), None) if l else None
+            if hit:
+                l.remove(hit)
+                gleich.append((n, hit))
+            else:
+                offen.append(n)
+        rest = offen
+    nur_neu = [n for n in rest if not A.get(key(n))] + [n for n in rest if A.get(key(n))]
     entfernt = [a for l in A.values() for a in l]
     geaendert = []
     for n in list(nur_neu):
