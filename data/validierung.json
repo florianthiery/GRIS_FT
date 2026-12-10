@@ -261,7 +261,7 @@
    "id": "mees2026-johd-samian-wikidata",
    "titel": "Bridging Archaeological Samian Ware Data and the Knowledge Graph: Potentials and Challenges of Using Wikidata as a Linking Hub",
    "typ": "Zeitschriftenaufsatz",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "DOI",
    "checks": [
     {
@@ -295,8 +295,8 @@
     {
      "feld": "Access",
      "soll": "gold",
-     "ist": "diamond",
-     "ok": false,
+     "ist": "gold",
+     "ok": true,
      "stufe": "fehler"
     },
     {
@@ -327,7 +327,7 @@
    "id": "thiery2026-johd-stones-wells-tephra",
    "titel": "From Stones and Wells to Tephra: Leveraging Wikidata and Wikibase for Interdisciplinary Humanities Linked Data",
    "typ": "Zeitschriftenaufsatz",
-   "status": "pruefen",
+   "status": "ok",
    "wie": "DOI",
    "checks": [
     {
@@ -354,15 +354,15 @@
     {
      "feld": "Autor*innen",
      "soll": "Thiery, Schenk, Stefan, Distel, Thiery",
-     "ist": "Reihenfolge weicht ab",
-     "ok": false,
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
      "stufe": "fehler"
     },
     {
      "feld": "Access",
      "soll": "gold",
-     "ist": "diamond",
-     "ok": false,
+     "ist": "gold",
+     "ok": true,
      "stufe": "fehler"
     },
     {
@@ -648,7 +648,7 @@
      "stufe": "fehler"
     },
     {
-     "feld": "Autor*innen",
+     "feld": "Herausgeber*innen",
      "soll": "Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery",
      "ist": "fehlen: Grad",
      "ok": false,
@@ -663,9 +663,9 @@
     },
     {
      "feld": "Autor*innen (BibTeX)",
-     "soll": "Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery",
+     "soll": "Thiery, Castro, Haupt",
      "ist": "Thiery, Castro, Haupt",
-     "ok": false,
+     "ok": true,
      "stufe": "fehler"
     }
    ],
@@ -1033,7 +1033,7 @@
    "checks": []
   }
  ],
- "soll_ok": 7,
- "soll_pruefen": 3,
+ "soll_ok": 9,
+ "soll_pruefen": 1,
  "soll_fehlt": 53
 }

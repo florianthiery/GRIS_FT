@@ -28,5 +28,37 @@
   "seit": "2026-12-10",
   "stand": "2026-12-10",
   "offen": []
+ },
+ "mees2026-johd-samian-wikidata": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "thiery2026-johd-stones-wells-tephra": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "sefidbari2026-eceasst-crosswalk": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "eide2026-vagueness-working-paper": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "goth2026-derse26-part1": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Herausgeber*innen: erwartet Goth, Flemisch, Caspart, Fritzsch, Grad, Thiery, GRIS fehlen: Grad"
+  ]
  }
 }
