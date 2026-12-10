@@ -72,9 +72,97 @@
    "status": "fehlt",
    "wie": "",
    "checks": []
+  },
+  {
+   "id": "leiza2026-samian-amt",
+   "titel": "samian-amt: Potform, carrier, centre, actor: A small AMT domain model with role-chain reasoning (working draft)",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "leiza2026-caa2026-alligator",
+   "titel": "CAA2026-alligator: Alligator seriation output as RDF knowledge graph with Allen's interval algebra",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "leiza2026-caa2026-amt",
+   "titel": "CAA2026-amt: Potter Attribution @ AMT",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "leiza2026-amt-playground",
+   "titel": "Academic Meta Tool Playground: LEIZA Edition",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "leiza2026-ipsdatedsites",
+   "titel": "IPSDatedSites: findspot datings from samian potters' stamps as linked data",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-wikibase-static",
+   "titel": "wikibase-static: Static, read-only HTML demonstrators for Wikibase instances",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-oer-sparqling-archaeology",
+   "titel": "SPARQLing Archaeology: Knowledge Graphs, Wikidata, and QGIS in Practice: Examples from NFDI4Objects Task Area 2, TRAIL 2.5 and 2.8",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "n4o2026-ta2-prov-tools-services-matrix",
+   "titel": "Matrix: Tools und Services für Sammlungs- und Provenienzforschung",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "bbf2026-beaverbridge-registry",
+   "titel": "beaverbridge-registry: Registry of static Wikibase instances",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "caadd2026-fw-ontology",
+   "titel": "Fuzzy/Wobbly Ontology (fwO)",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
+  },
+  {
+   "id": "rse2026-facem2lod",
+   "titel": "facem2lod: FACEM ceramic fabrics as Linked Open Data",
+   "typ": "Daten/Software",
+   "status": "fehlt",
+   "wie": "",
+   "checks": []
   }
  ],
  "soll_ok": 0,
  "soll_pruefen": 0,
- "soll_fehlt": 4
+ "soll_fehlt": 15
 }
