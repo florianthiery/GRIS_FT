@@ -172,5 +172,111 @@
   "seit": "2026-12-10",
   "stand": "2026-12-10",
   "offen": []
+ },
+ "n4o2026-chnt31-session": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Flags: erwartet international, GRIS –"
+  ]
+ },
+ "n4o2026-cm-software-marketplace": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-retreat-no-data-without-software": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-retreat-standardisierung": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-open-archaeo-hackathon": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-cw-rse-leibniz": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-cw-rse-nfdi": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Thiery, Flemisch, Seiwirth, GRIS fehlen: Seiwirth",
+   "Autor*innen (BibTeX): erwartet Thiery, Flemisch, Seiwirth, GRIS Thiery, Flemisch, Seiwerth"
+  ]
+ },
+ "n4o2026-cw-rse-computational-humanities": {
+  "status": "ok",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": []
+ },
+ "n4o2026-caa-s35-session": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Flags: erwartet international, GRIS –"
+  ]
+ },
+ "n4o2026-caa-s1-session": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Flags: erwartet international, GRIS –"
+  ]
+ },
+ "n4o2026-caa-s2-session": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Danthine, Visser, Thiery, GRIS fehlen: Thiery",
+   "Flags: erwartet international, GRIS –",
+   "Autor*innen (BibTeX): erwartet Danthine, Visser, Thiery, GRIS Thiery, Danthine, Visser"
+  ]
+ },
+ "n4o2026-caa-s33-session": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Lien-Talks, Thiery, GRIS fehlen: Thiery",
+   "Flags: erwartet international, GRIS –",
+   "Autor*innen (BibTeX): erwartet Lien-Talks, Thiery, GRIS Thiery, Lien-Talks"
+  ]
+ },
+ "n4o2026-wikikult-netzwerktreffen": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Patterson, Fuchsgruber, Thiery, Hagel, Winkler, GRIS fehlen: Patterson, Fuchsgruber, Hagel, Winkler"
+  ]
+ },
+ "n4o2026-wikikult-barcamp": {
+  "status": "pruefen",
+  "seit": "2026-12-10",
+  "stand": "2026-12-10",
+  "offen": [
+   "Autor*innen: erwartet Gnyp, Thiery, GRIS Thiery, Gnyp",
+   "Autor*innen (BibTeX): erwartet Gnyp, Thiery, GRIS Thiery, Gnyp"
+  ]
  }
 }

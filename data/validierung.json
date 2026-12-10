@@ -5,10 +5,25 @@
   {
    "datei": "gris.bib",
    "art": "bib",
-   "anzahl": 298,
+   "anzahl": 312,
    "anzahl_alt": 298,
    "gleich": 298,
-   "neu": [],
+   "neu": [
+    "2026 · — · Back to the Roots of Open Cultural Data: Semantic Modelling, FAIR, and Community-Driven Knowledge Practices [s",
+    "2026 · — · Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen",
+    "2026 · — · Make Research Software Findable using the Software Marketplace Wikidata [Workshop]",
+    "2026 · — · No Data without Software! Research Software Engineering in NFDI4Objects",
+    "2026 · — · open-archaeo to Wikidata Editathon",
+    "2026 · — · Research Software Engineering in Computational Humanities",
+    "2026 · — · RSE in the Leibniz Association",
+    "2026 · — · RSE in the NFDI (INFRA-WG-RSE)",
+    "2026 · — · S1: Hic sunt dracones? Link 'em all! Linked Open Data, Wikidata and CIDOC CRM in Archaeology [session]",
+    "2026 · — · S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]",
+    "2026 · — · S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]",
+    "2026 · — · S35: Chronological Modelling III: a Round Table on Time in Computational Archaeology [session]",
+    "2026 · — · Standardisierung: Normdaten, Vokabulare, Metadaten",
+    "2026 · — · WikiKult Netzwerktreffen 2026"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -19,10 +34,25 @@
   {
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
-   "anzahl": 298,
+   "anzahl": 312,
    "anzahl_alt": 298,
    "gleich": 298,
-   "neu": [],
+   "neu": [
+    "2026 · Veranstaltung · Research Software Engineering in Computational Humanities",
+    "2026 · Veranstaltung · Make Research Software Findable using the Software Marketplace Wikidata [Workshop]",
+    "2026 · Veranstaltung · S35: Chronological Modelling III: a Round Table on Time in Computational Archaeology [session]",
+    "2026 · Veranstaltung · Back to the Roots of Open Cultural Data: Semantic Modelling, FAIR, and Community-Driven Knowledge Practices [s",
+    "2026 · Veranstaltung · S1: Hic sunt dracones? Link 'em all! Linked Open Data, Wikidata and CIDOC CRM in Archaeology [session]",
+    "2026 · Veranstaltung · No Data without Software! Research Software Engineering in NFDI4Objects",
+    "2026 · Veranstaltung · RSE in the Leibniz Association",
+    "2026 · Veranstaltung · S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]",
+    "2026 · Veranstaltung · RSE in the NFDI (INFRA-WG-RSE)",
+    "2026 · Veranstaltung · Standardisierung: Normdaten, Vokabulare, Metadaten",
+    "2026 · Veranstaltung · open-archaeo to Wikidata Editathon",
+    "2026 · Veranstaltung · Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen",
+    "2026 · Veranstaltung · S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]",
+    "2026 · Veranstaltung · WikiKult Netzwerktreffen 2026"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -703,9 +733,54 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Alpino, Noback",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Conference on Cultural Heritage and New Technologies (CHNT31)",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Alpino, Noback",
+     "ist": "Thiery, Alpino, Noback",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Back to the Roots of Open Cultural Data: Semantic Modelling, FAIR, and Community-Driven Knowledge Practices [session]"
   },
   {
    "id": "n4o2026-mosaic-vorlesung",
@@ -1191,9 +1266,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "NFDI4Objects Community Meeting",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Make Research Software Findable using the Software Marketplace Wikidata [Workshop]"
   },
   {
    "id": "n4o2026-retreat-no-data-without-software",
@@ -1201,9 +1313,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Tolle, Mees",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "N4O Team Retreat",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Tolle, Mees",
+     "ist": "Thiery, Tolle, Mees",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "No Data without Software! Research Software Engineering in NFDI4Objects"
   },
   {
    "id": "n4o2026-retreat-standardisierung",
@@ -1211,9 +1360,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Gerber, Mempel-Länger",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "N4O Team Retreat",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Gerber, Mempel-Länger",
+     "ist": "Thiery, Gerber, Mempel-Länger",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Standardisierung: Normdaten, Vokabulare, Metadaten"
   },
   {
    "id": "n4o2026-open-archaeo-hackathon",
@@ -1221,9 +1407,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Gey",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "open archaeo Hackathon",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Gey",
+     "ist": "Thiery, Gey",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "open-archaeo to Wikidata Editathon"
   },
   {
    "id": "n4o2026-cw-rse-leibniz",
@@ -1231,9 +1454,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Dietrich, Baumstark",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Collaborations Workshop 2026 of de-RSE",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Dietrich, Baumstark",
+     "ist": "Thiery, Dietrich, Baumstark",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "RSE in the Leibniz Association"
   },
   {
    "id": "n4o2026-cw-rse-nfdi",
@@ -1241,9 +1501,48 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Flemisch, Seiwirth",
+     "ist": "fehlen: Seiwirth",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Collaborations Workshop 2026 of de-RSE",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Flemisch, Seiwirth",
+     "ist": "Thiery, Flemisch, Seiwerth",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    }
+   ],
+   "gefunden": "RSE in the NFDI (INFRA-WG-RSE)"
   },
   {
    "id": "n4o2026-cw-rse-computational-humanities",
@@ -1251,9 +1550,46 @@
    "typ": "Veranstaltung",
    "kat": "NFDI4Objects",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Methodenentwicklung Archäoinf. › NFDI4Objects",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Collaborations Workshop 2026 of de-RSE",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Research Software Engineering in Computational Humanities"
   },
   {
    "id": "n4o2026-jcm-wikikult-toolkit",
@@ -1699,9 +2035,54 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Huet, Levy",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Huet, Levy",
+     "ist": "Thiery, Huet, Levy",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "S35: Chronological Modelling III: a Round Table on Time in Computational Archaeology [session]"
   },
   {
    "id": "n4o2026-caa-s1-session",
@@ -1709,9 +2090,54 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery, Trognitz, Stead, Stefan",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery, Trognitz, Stead, Stefan",
+     "ist": "Thiery, Trognitz, Stead, Stefan",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "S1: Hic sunt dracones? Link 'em all! Linked Open Data, Wikidata and CIDOC CRM in Archaeology [session]"
   },
   {
    "id": "n4o2026-caa-s2-session",
@@ -1719,9 +2145,56 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Danthine, Visser, Thiery",
+     "ist": "fehlen: Thiery",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Danthine, Visser, Thiery",
+     "ist": "Thiery, Danthine, Visser",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    }
+   ],
+   "gefunden": "S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]"
   },
   {
    "id": "n4o2026-caa-s33-session",
@@ -1729,9 +2202,56 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Lien-Talks, Thiery",
+     "ist": "fehlen: Thiery",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Flags",
+     "soll": "international",
+     "ist": "–",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "CAA International Conference 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Lien-Talks, Thiery",
+     "ist": "Thiery, Lien-Talks",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    }
+   ],
+   "gefunden": "S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]"
   },
   {
    "id": "n4o2026-wikikult-netzwerktreffen",
@@ -1739,9 +2259,47 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Veranstaltung",
+     "ist": "Veranstaltung",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Patterson, Fuchsgruber, Thiery, Hagel, Winkler",
+     "ist": "fehlen: Patterson, Fuchsgruber, Hagel, Winkler",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "WikiKult Netzwerktreffen 2026",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Patterson, Fuchsgruber, Thiery, Hagel, Winkler",
+     "ist": "Patterson, Fuchsgruber, Thiery, Hagel, Winkler",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen"
   },
   {
    "id": "n4o2026-wikikult-barcamp",
@@ -1749,9 +2307,34 @@
    "typ": "Veranstaltung",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "pruefen",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Gnyp, Thiery",
+     "ist": "Thiery, Gnyp",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Gnyp, Thiery",
+     "ist": "Thiery, Gnyp",
+     "ok": false,
+     "stufe": "fehler",
+     "entscheidung": null
+    }
+   ],
+   "gefunden": "Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen"
   },
   {
    "id": "n4o2026-koeln-vorlesung",
@@ -1878,8 +2461,8 @@
    "checks": []
   }
  ],
- "soll_ok": 29,
+ "soll_ok": 35,
  "soll_entschieden": 0,
- "soll_pruefen": 0,
- "soll_fehlt": 34
+ "soll_pruefen": 8,
+ "soll_fehlt": 20
 }
