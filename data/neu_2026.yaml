@@ -65,7 +65,7 @@ eintraege:
     typ: Daten/Software
     titel: "samian-amt: Potform, carrier, centre, actor"
     untertitel: "A small AMT domain model with role-chain reasoning (working draft)"
-    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    autoren: [Florian Thiery, Allard Mees]   # laut Flo
     jahr: 2026
     version: v0.24.0   # laut CHANGELOG.md; kein GitHub-Release/Tag
     url: https://github.com/leiza-scit/samian-amt
@@ -76,7 +76,7 @@ eintraege:
   - id: leiza2026-caa2026-alligator
     typ: Daten/Software
     titel: "CAA2026-alligator: Alligator seriation output as RDF knowledge graph with Allen's interval algebra"
-    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    autoren: [Florian Thiery, Allard Mees]   # laut Flo
     jahr: 2026
     url: https://github.com/leiza-scit/CAA2026-alligator
     lizenz: MIT
@@ -86,7 +86,7 @@ eintraege:
   - id: leiza2026-caa2026-amt
     typ: Daten/Software
     titel: "CAA2026-amt: Potter Attribution @ AMT"
-    autoren: [Florian Thiery]   # ? laut Git nur 1 Committer; weitere Ko-Autor*innen bestätigen
+    autoren: [Florian Thiery, Allard Mees]   # laut Flo
     jahr: 2026
     url: https://github.com/leiza-scit/CAA2026-amt
     lizenz: MIT
@@ -97,12 +97,13 @@ eintraege:
     typ: Daten/Software
     titel: "Academic Meta Tool Playground"
     untertitel: "LEIZA Edition"
-    autoren: [Florian Thiery, Martin Unold]   # ? laut (alter) CITATION.cff; Ko-Autor*innen der LEIZA Edition bestätigen
+    autoren: [Florian Thiery]   # laut Flo
     jahr: 2026
     url: https://github.com/leiza-rse/amt-playground
     lizenz: MIT
     beschreibung: "The original playground of the Academic Meta Tool (AMT) in a LEIZA edition: add persons and interests, connect them with weights and watch the fuzzy-logic reasoning in the browser (no server, no triplestore). Live: https://leiza-rse.github.io/amt-playground/"
     notiz: "? Die CITATION.cff und die DOI 10.5281/zenodo.3992515 beschreiben die alten Viewer Examples (2020), nicht die LEIZA Edition; deshalb keine DOI eingetragen. Die LEIZA Edition hat keine eigene Versionsnummer."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: leiza2026-ipsdatedsites
     typ: Daten/Software
@@ -113,6 +114,7 @@ eintraege:
     url: https://github.com/leiza-rse/IPSDatedSites
     lizenz: "MIT (Code), CC BY 4.0 (Daten)"
     beschreibung: "Exports the dating of archaeological findspots by samian potters' stamps from the Samian Research / IPS database into RDF (CIDOC CRM, OWL-Time, PROV-O) and reconstructs the published figure from that RDF by SPARQL; the round-trip reconstruction serves as the completeness test of the model."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: n4o2026-wikibase-static
     typ: Daten/Software
@@ -124,6 +126,7 @@ eintraege:
     lizenz: MIT
     beschreibung: "Archives an existing Wikibase (for example on Wikibase Cloud) through its public API, or builds a dummy Wikibase from CSV, and publishes it as a static site that looks and navigates like a Wikibase, with search, maps and an in-browser SPARQL page, deployable on GitHub Pages."
     notiz: "Keine eigene DOI/Zenodo-Version gefunden."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: n4o2026-oer-sparqling-archaeology
     typ: Daten/Software
@@ -137,6 +140,7 @@ eintraege:
     lizenz: "CC BY-SA 4.0 (Inhalt), MIT (Code)"
     beschreibung: "An Open Educational Resource (OER) introducing archaeologists to the practical use of archaeological Knowledge Graphs: querying, analysing and visualising Linked Open Data with SPARQL, Python and QGIS (Wikidata, NFDI4Objects Knowledge Graph), fuzzy reasoning with the Academic Meta Tool (AMT) and the SPARQLing Unicorn QGIS plugin."
     notiz: "Repository: https://github.com/n4o-rse/oer-001-sparqling-archaeology (Release 2026-04-19)."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: n4o2026-ta2-prov-tools-services-matrix
     typ: Daten/Software
@@ -148,6 +152,7 @@ eintraege:
     url: https://github.com/n4o-rse/ta2-prov-tools-services-matrix
     lizenz: "CC BY 4.0 (Daten), MIT (Code)"
     beschreibung: "Catalogue of services and tools for research collections and provenance research (version 2: 276 entries, eight resource types, seven contexts), compiled by the Temporary Working Group 'Services and Tools for Research Collections and Provenance Research' in NFDI4Objects."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
   - id: bbf2026-beaverbridge-registry
     typ: Daten/Software
@@ -159,6 +164,7 @@ eintraege:
     lizenz: MIT
     beschreibung: "Harvests RDF exports of static Wikibase instances (published with wikibase-static), bundles them into a DCAT catalogue anchored in CIDOC CRM and publishes a facet page and a browser SPARQL page. Prototype of BeaverBridge, a Community Hub to CIDOC CRM transformation toolkit."
     notiz: "Keine DOI. Live: https://beaverbridge-framework.github.io/beaverbridge-registry/"
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: caadd2026-fw-ontology
     typ: Daten/Software
@@ -169,6 +175,7 @@ eintraege:
     lizenz: CC0 1.0
     beschreibung: "Classes and properties for RDF modelling of uncertain, vague or fuzzy/wobbly data, generated by the NFDI4Objects TWG FuzzyWobblySW (Community Standards for modelling fuzziness and wobbliness in research data using Semantic Web technologies and formalisms)."
     notiz: "Keine DOI für die Ontologie selbst. Dokumentation: https://caa-datadragons.github.io/FW_Ontology/"
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
   - id: rse2026-facem2lod
     typ: Daten/Software
@@ -179,3 +186,4 @@ eintraege:
     url: https://github.com/Research-Squirrel-Engineers/facem2lod
     lizenz: MIT
     beschreibung: "Python pipeline that harvests the fabric descriptions of the FACEM database (facem.at) and models them as Linked Open Data with CIDOC CRM and its extensions, bridged to the geo-lod palaeoclimate model."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
