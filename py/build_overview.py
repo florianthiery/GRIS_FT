@@ -181,8 +181,68 @@ def fix_ligatures(entries, bib):
     return entries
 
 
+RESSOURCENTYP_BAUM = {
+    "Publikation": ["Monographie", "Herausgeberschaft", "Zeitschriftenaufsatz", "Beitrag im Sammelwerk",
+                    "Arbeits- und Diskussionspapier", "Bibliographie", "Sonstiger Artikel", "Daten/Software"],
+    "Vortrag": ["Konferenzbeitrag", "Beitrag nicht auf Konferenz"],
+    "Organisation / Durchführung": ["Veranstaltung"],
+    "Lehre": ["Vorlesung", "Seminar", "Übung", "Kolloquium", "Sonstiges"],
+    "Sonstiges": ["Beiträge oder Interviews in nicht-wissenschaftlichen Medien", "Sonstiges", "Posterpräsentation"],
+    "Gutachten": ["Gutachten"],
+}
+_TYP2G = {t: g for g, ts in RESSOURCENTYP_BAUM.items() for t in ts if t != "Sonstiges"}
+
+
+def _autoren_aus_zitat(c):
+    m = re.match(r"(.+?)\.\s+(?:19|20)\d{2}\b", c)
+    if not m:
+        return []
+    s = re.sub(r",?\s+ed\.?$", "", m.group(1).strip())
+    s = re.sub(r",?\s+and\s+", ", ", s)
+    t = [x.strip() for x in s.split(", ") if x.strip()]
+    if len(t) >= 2 and " " not in t[1]:
+        t = [f"{t[1]} {t[0]}"] + t[2:]
+    return t
+
+
+def _quelle_roh(e):
+    c = e["zitation"]
+    if c.count('"') < 2:
+        return ""
+    after = c.split('"')[-1].strip(" .")
+    if e["typ"] in ("Konferenzbeitrag", "Posterpräsentation", "Beitrag nicht auf Konferenz", "Veranstaltung"):
+        v = after.split(",")[0]
+    elif e["typ"] in ("Zeitschriftenaufsatz", "Beitrag im Sammelwerk", "Arbeits- und Diskussionspapier"):
+        v = after.replace("In ", "", 1).split(",")[0].split(":")[0]
+    else:
+        return ""
+    v = re.split(r"\.\s|\s(?:doi|Access|peer-reviewed|international|invited)\b", v)[0]
+    v = re.sub(r"\b(?:19|20)\d{2}\b|\b\d+[-–]\d+\b|\b\d{1,2}\b", "", v)
+    v = re.sub(r"\(\s*\)|\(\s*$", "", v)
+    v = re.sub(r"\s+", " ", v).strip(" -–|.")
+    return v[:80] if len(v) >= 3 and v.lower() != "doi" else ""
+
+
+def ansicht(entries):
+    """Zusatzfelder für die Hauptseite: gruppe, autoren, quelle (Label je Reihe)."""
+    labels = {}
+    for e in entries:
+        e["gruppe"] = _TYP2G.get(e["typ"], "Sonstiges")
+        e["autoren"] = _autoren_aus_zitat(e["zitation"])
+        r = _quelle_roh(e)
+        if e.get("serie") and r:
+            labels.setdefault(e["serie"], Counter())[r] += 1
+    for e in entries:
+        c = labels.get(e.get("serie"))
+        e["quelle"] = c.most_common(1)[0][0] if c else ""
+    return entries
+
+
 def build_html(entries):
+    entries = ansicht(entries)
     years = sorted({e["jahr"] for e in entries if e["jahr"]}, reverse=True)
+    aut = Counter(a for e in entries for a in e["autoren"])
+    quel = Counter(e["quelle"] for e in entries if e["quelle"])
     types = sorted({e["typ"] for e in entries})
     flags = ["peer-reviewed", "invited", "international", "WoS"]
     accesses = sorted({e["access"] for e in entries if e["access"]})
@@ -194,7 +254,10 @@ def build_html(entries):
                .replace("/*MATRIX*/{}", matrix_json)
                .replace("/*YEARS*/[]", json.dumps(years))
                .replace("/*TYPES*/[]", json.dumps(types, ensure_ascii=False))
-               .replace("/*ACCESS*/[]", json.dumps(accesses)))
+               .replace("/*ACCESS*/[]", json.dumps(accesses))
+               .replace("/*TYPEN*/{}", json.dumps(RESSOURCENTYP_BAUM, ensure_ascii=False))
+               .replace("/*AUTOREN*/[]", json.dumps(aut.most_common(), ensure_ascii=False))
+               .replace("/*QUELLEN*/[]", json.dumps(quel.most_common(), ensure_ascii=False)))
 
 
 def main():

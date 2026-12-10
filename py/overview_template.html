@@ -37,6 +37,15 @@
   .chip.gold { background:#fde68a; } .chip.green { background:#bbf7d0; } .chip.diamond { background:#bae6fd; } .chip.closed { background:#e5e7eb; }
   .doi a { color:#1d4ed8; text-decoration:none; }
   mark { background:#ffe58a; }
+  details.cat { margin-bottom:10px; } details.cat > summary { font-size:15px; color:var(--accent); }
+  details.sub { margin:6px 0 6px 14px; background:#fafafa; } details.sub > summary { font-size:13px; font-weight:500; }
+  details.sub.leer > summary { color:#999; }
+  .badge { font-weight:400; font-size:11px; background:#e6eaf4; border-radius:9px; padding:1px 7px; margin-left:4px; }
+  .flagbox { display:flex; gap:8px; font-size:12px; padding:5px 0; } .flagbox label { flex-direction:row; align-items:center; gap:3px; }
+  .toast { position:fixed; bottom:16px; right:16px; background:#166534; color:#fff; padding:6px 12px; border-radius:6px; opacity:0; transition:opacity .2s; }
+  .toast.show { opacity:1; }
+  button.cp { font-size:11px; padding:2px 6px; }
+  .empty { color:#888; padding:6px 10px; }
   .warn { color:#9a3412; font-size:11px; }
 </style>
 </head>
@@ -44,13 +53,19 @@
 <header style="display:flex;gap:16px;align-items:baseline"><h1>Research Information System – Florian Thiery <small id="sub"></small></h1><a href="neu.html" style="color:#cdd7ff;font-size:12px">→ noch nachzutragen (2026)</a></header>
 <main>
   <div class="bar">
-    <label>Jahr <select id="fJahr"><option value="">alle</option></select></label>
+    <label>Jahr von <select id="fVon"></select></label>
+    <label>Jahr bis <select id="fBis"></select></label>
+    <label>Gruppe <select id="fGrp"><option value="">alle</option></select></label>
     <label>Ressourcentyp <select id="fTyp"><option value="">alle</option></select></label>
-    <label>Flag <select id="fFlag"><option value="">alle</option><option>peer-reviewed</option><option>invited</option><option>international</option><option>WoS</option></select></label>
+    <label>Autor*in <select id="fAut"><option value="">alle</option></select></label>
+    <label>Veranstaltung / Zeitschrift / Reihe <select id="fQ"><option value="">alle</option></select></label>
     <label>Access <select id="fAcc"><option value="">alle</option></select></label>
     <label>Mit DOI <select id="fDoi"><option value="">egal</option><option value="1">ja</option><option value="0">nein</option></select></label>
+    <label>Flags (alle gewählten)<span class="flagbox" id="fFlags"></span></label>
     <label>Suche <input type="search" id="q" placeholder="Titel, Autor*in, Ort, DOI …"></label>
     <button id="reset">Zurücksetzen</button>
+    <button id="expAll">alles aufklappen</button>
+    <button id="colAll">alles einklappen</button>
     <button id="csv">CSV</button>
     <span class="count" id="count"></span>
   </div>
@@ -73,17 +88,8 @@
     <div style="padding:0 10px 10px;color:#666;font-size:12px">„Offen“ = in Jahr B gibt es keinen Eintrag derselben Veranstaltung/Reihe bzw. desselben (versionsbereinigten) Titels. Heuristik – bitte gegenlesen. Ein Klick auf eine Zeile übernimmt die Suche in die Tabelle unten.</div>
   </details>
 
-  <table class="list" id="tbl">
-    <thead><tr>
-      <th data-k="jahr" style="width:52px">Jahr ⇅</th>
-      <th data-k="typ" style="width:150px">Typ ⇅</th>
-      <th data-k="zitation">Zitation ⇅</th>
-      <th style="width:190px">Flags / Access</th>
-      <th style="width:130px">DOI</th>
-      <th data-k="webanzeige" style="width:44px">Web</th>
-    </tr></thead>
-    <tbody></tbody>
-  </table>
+  <div id="out"></div>
+  <div class="toast" id="toast">kopiert</div>
 </main>
 <script>
 const DATA = /*DATA*/[];
@@ -91,15 +97,35 @@ const MATRIX = /*MATRIX*/{};
 const YEARS = /*YEARS*/[];
 const TYPES = /*TYPES*/[];
 const ACCESS = /*ACCESS*/[];
+const TYPEN = /*TYPEN*/{};
+const AUTOREN = /*AUTOREN*/[];
+const QUELLEN = /*QUELLEN*/[];
+const GRUPPEN = Object.keys(TYPEN);
+const FLAGS = ["peer-reviewed","invited","international","WoS"];
 const $ = id => document.getElementById(id);
 let sortK = "jahr", sortDir = -1;
+const offen = new Set();   // aufgeklappte Gruppen/Untergruppen (Standard: alles eingeklappt)
 
-YEARS.forEach(y => $("fJahr").add(new Option(y, y)));
+[...YEARS].reverse().forEach(y => { $("fVon").add(new Option(y, y)); $("fBis").add(new Option(y, y)); });
+$("fVon").insertBefore(new Option("alle", ""), $("fVon").firstChild); $("fBis").insertBefore(new Option("alle", ""), $("fBis").firstChild);
+$("fVon").value = ""; $("fBis").value = "";
+GRUPPEN.forEach(g => $("fGrp").add(new Option(g, g)));
 TYPES.forEach(t => $("fTyp").add(new Option(t, t)));
 ACCESS.forEach(a => $("fAcc").add(new Option(a, a)));
+AUTOREN.forEach(([n, c]) => { if (n !== "Florian Thiery") $("fAut").add(new Option(n + " (" + c + ")", n)); });
+QUELLEN.forEach(([n, c]) => { if (c >= 2) $("fQ").add(new Option(n + " (" + c + ")", n)); });
+$("fFlags").innerHTML = FLAGS.map(f => "<label><input type='checkbox' value='" + f + "'> " + f + "</label>").join("");
 $("sub").textContent = " · " + DATA.length + " Einträge · Stand Export 2026-12-09";
 
 function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function copy(t){
+  const done = () => { const el = $("toast"); el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 900); };
+  const fb = () => { const a = document.createElement("textarea"); a.value = t; document.body.appendChild(a); a.select(); document.execCommand("copy"); a.remove(); done(); };
+  if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, fb); else fb();
+}
+window.__cp = [];
+window.cp = i => copy(window.__cp[i]);
+const reg = v => { window.__cp.push(v); return window.__cp.length - 1; };
 
 function buildMatrix(){
   let h = "<table class='matrix'><tr><th>Jahr</th>" + TYPES.map(t => "<th>"+esc(t)+"</th>").join("") + "<th>Σ</th></tr>";
@@ -114,22 +140,29 @@ function buildMatrix(){
   });
   $("matrixWrap").innerHTML = h + "</table>";
   $("matrixWrap").querySelectorAll("td.n").forEach(td => td.onclick = () => {
-    $("fJahr").value = td.dataset.y; $("fTyp").value = td.dataset.t; render();
+    $("fVon").value = td.dataset.y; $("fBis").value = td.dataset.y; $("fTyp").value = td.dataset.t; $("fGrp").value = "";
+    const g = GRUPPEN.find(g => TYPEN[g].includes(td.dataset.t)) || "Sonstiges";
+    offen.add(g); offen.add(g + "/" + td.dataset.t); render();
+    const el = document.querySelector("#out details.sub[data-k='" + g + "/" + td.dataset.t + "']");
+    if (el) window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 10, behavior: "smooth"});
   });
 }
 
 function filtered(){
-  const y = $("fJahr").value, t = $("fTyp").value, f = $("fFlag").value, a = $("fAcc").value, d = $("fDoi").value;
+  const von = +$("fVon").value || 0, bis = +$("fBis").value || 9999;
+  const g = $("fGrp").value, t = $("fTyp").value, au = $("fAut").value, qu = $("fQ").value, a = $("fAcc").value, d = $("fDoi").value;
+  const fl = [...document.querySelectorAll("#fFlags input:checked")].map(x => x.value);
   const q = $("q").value.trim().toLowerCase();
   let rows = DATA.filter(e =>
-    (!y || String(e.jahr) === y) && (!t || e.typ === t) &&
-    (!f || e.flags.includes(f)) && (!a || e.access === a) &&
+    e.jahr >= von && e.jahr <= bis && (!g || e.gruppe === g) && (!t || e.typ === t) &&
+    (!au || e.autoren.includes(au)) && (!qu || e.quelle === qu) &&
+    fl.every(f => e.flags.includes(f)) && (!a || e.access === a) &&
     (!d || (d === "1") === !!e.doi) &&
     (!q || (e.zitation + " " + e.typ).toLowerCase().includes(q)));
   rows.sort((p, r) => {
     const A = p[sortK] ?? "", B = r[sortK] ?? "";
     const c = (typeof A === "number" && typeof B === "number") ? A - B : String(A).localeCompare(String(B), "de");
-    return (c || (r.jahr - p.jahr) || (p.nr - r.nr)) * (typeof A === "number" ? sortDir : sortDir);
+    return (c || (r.jahr - p.jahr) || (p.nr - r.nr)) * sortDir;
   });
   return rows;
 }
@@ -141,29 +174,53 @@ function hl(text, q){
   return s.replace(re, "<mark>$1</mark>");
 }
 
-function render(){
-  const rows = filtered();
-  const q = $("q").value.trim();
-  $("count").textContent = rows.length + " von " + DATA.length;
-  $("tbl").tBodies[0].innerHTML = rows.map(e => {
+function table(list, q){
+  return "<table class='list'><thead><tr><th data-k='jahr' style='width:52px'>Jahr ⇅</th><th data-k='zitation'>Zitation ⇅</th><th style='width:190px'>Flags / Access</th><th style='width:130px'>DOI</th><th data-k='webanzeige' style='width:44px'>Web</th><th style='width:70px'></th></tr></thead><tbody>" +
+  list.map(e => {
     const chips = e.flags.map(f => "<span class='chip'>"+f+"</span>").join("") +
       (e.access ? "<span class='chip "+e.access.split(" ")[0]+"'>"+esc(e.access)+"</span>" : "") +
       (e.forthcoming ? "<span class='chip'>forthcoming</span>" : "");
     const doi = e.doi ? "<a href='https://doi.org/"+esc(e.doi)+"' target='_blank'>"+esc(e.doi)+"</a>" : "";
     const warn = e.titel_korrigiert ? "<div class='warn'>PDF-Titel weicht ab (Ligatur): " + esc(e.titel_korrigiert) + "</div>" : "";
-    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td class='typ'>"+esc(e.typ)+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td><td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td></tr>";
-  }).join("");
+    return "<tr class='" + (e.jahr===2026?"y2026":"") + "'><td>"+e.jahr+"</td><td>"+hl(e.zitation,q)+warn+"</td><td>"+chips+"</td><td class='doi'>"+doi+"</td><td>"+esc(e.webanzeige)+"</td><td><button class='cp' onclick='cp(" + reg(e.zitation) + ")'>Zitat ⧉</button></td></tr>";
+  }).join("") + "</tbody></table>";
 }
 
-["fJahr","fTyp","fFlag","fAcc","fDoi"].forEach(id => $(id).onchange = render);
+function render(){
+  window.__cp = [];
+  const rows = filtered(), q = $("q").value.trim();
+  $("count").textContent = rows.length + " von " + DATA.length;
+  const badge = (n, tot) => "<span class='badge'>" + (n === tot ? tot : n + " / " + tot) + "</span>";
+  let html = "";
+  GRUPPEN.forEach(g => {
+    const allG = DATA.filter(e => e.gruppe === g), rg = rows.filter(e => e.gruppe === g);
+    const typen = TYPEN[g].concat([...new Set(allG.map(e => e.typ))].filter(x => !TYPEN[g].includes(x)));
+    html += "<details class='cat' data-k='" + esc(g) + "'" + (offen.has(g) ? " open" : "") + "><summary>" + esc(g) + badge(rg.length, allG.length) + "</summary>";
+    typen.forEach(typ => {
+      const sa = allG.filter(e => e.typ === typ), sl = rg.filter(e => e.typ === typ), key = g + "/" + typ;
+      html += "<details class='sub" + (sl.length ? "" : " leer") + "' data-k='" + esc(key) + "'" + (offen.has(key) ? " open" : "") + "><summary>" + esc(typ) + badge(sl.length, sa.length) + "</summary>" +
+        (sl.length ? table(sl, q) : "<div class='empty'>" + (sa.length ? "nichts passend zum Filter" : "—") + "</div>") + "</details>";
+    });
+    html += "</details>";
+  });
+  $("out").innerHTML = html;
+  $("out").querySelectorAll("details.cat, details.sub").forEach(d => d.addEventListener("toggle", ev => {
+    ev.stopPropagation(); d.open ? offen.add(d.dataset.k) : offen.delete(d.dataset.k);
+  }));
+  $("out").querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
+    const k = th.dataset.k; sortDir = (sortK === k) ? -sortDir : 1; sortK = k; render();
+  });
+}
+
+["fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).onchange = render);
+$("fFlags").onchange = render;
 $("q").oninput = render;
-$("reset").onclick = () => { ["fJahr","fTyp","fFlag","fAcc","fDoi"].forEach(id => $(id).value=""); $("q").value=""; render(); };
-document.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
-  const k = th.dataset.k; sortDir = (sortK === k) ? -sortDir : 1; sortK = k; render();
-});
+$("reset").onclick = () => { ["fVon","fBis","fGrp","fTyp","fAut","fQ","fAcc","fDoi"].forEach(id => $(id).value=""); document.querySelectorAll("#fFlags input").forEach(c => c.checked = false); $("q").value=""; render(); };
+$("expAll").onclick = () => { GRUPPEN.forEach(g => { offen.add(g); TYPEN[g].forEach(t => offen.add(g + "/" + t)); }); render(); };
+$("colAll").onclick = () => { offen.clear(); render(); };
 $("csv").onclick = () => {
   const rows = filtered();
-  const cols = ["jahr","typ","zitation","access","doi","webanzeige"];
+  const cols = ["jahr","gruppe","typ","zitation","access","doi","webanzeige"];
   const csv = [cols.join(";")].concat(rows.map(e => cols.map(c => '"' + String(e[c] ?? "").replace(/"/g,'""') + '"').join(";"))).join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob(["﻿" + csv], {type:"text/csv"}));
@@ -195,7 +252,7 @@ function renderCmp(){
   });
   $("cmpWrap").innerHTML = html || "<div style='color:#666'>keine Einträge in Jahr A</div>";
   $("cCount").textContent = open + " von " + total + " offen";
-  document.querySelectorAll(".cmpRow").forEach(tr => tr.onclick = () => { $("q").value = tr.dataset.q; $("fJahr").value = ""; render(); window.scrollTo({top: $("tbl").offsetTop - 10, behavior: "smooth"}); });
+  document.querySelectorAll(".cmpRow").forEach(tr => tr.onclick = () => { $("q").value = tr.dataset.q; $("fVon").value = ""; $("fBis").value = ""; GRUPPEN.forEach(g => offen.add(g)); render(); window.scrollTo({top: $("out").offsetTop - 10, behavior: "smooth"}); });
 }
 ["cA","cB","cT","cS"].forEach(id => $(id).onchange = renderCmp);
 buildMatrix(); render(); renderCmp();
