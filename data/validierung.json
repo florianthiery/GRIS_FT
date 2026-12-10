@@ -5,10 +5,14 @@
   {
    "datei": "gris.bib",
    "art": "bib",
-   "anzahl": 312,
+   "anzahl": 315,
    "anzahl_alt": 312,
    "gleich": 312,
-   "neu": [],
+   "neu": [
+    "2026 · — · Federated Knowledge Graph Ecosystem",
+    "2026 · — · Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
+    "2026 · — · Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -19,10 +23,14 @@
   {
    "datei": "Research_Information_System.xlsx",
    "art": "xlsx",
-   "anzahl": 312,
+   "anzahl": 315,
    "anzahl_alt": 312,
    "gleich": 312,
-   "neu": [],
+   "neu": [
+    "2026 · Beitrag nicht auf Konferenz · Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase",
+    "2026 · Beitrag nicht auf Konferenz · Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis",
+    "2026 · Beitrag nicht auf Konferenz · Federated Knowledge Graph Ecosystem"
+   ],
    "entfernt": [],
    "geaendert": [],
    "teilexport": false,
@@ -2350,9 +2358,60 @@
    "typ": "Beitrag nicht auf Konferenz",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Beitrag nicht auf Konferenz",
+     "ist": "Beitrag nicht auf Konferenz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.20069662",
+     "ist": "10.5281/zenodo.20069662",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "invited",
+     "ist": "international, invited",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Text+. Show and Tell: Tools, Dienste, Projekte. #24",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis"
   },
   {
    "id": "n4o2026-ag3d",
@@ -2360,9 +2419,60 @@
    "typ": "Beitrag nicht auf Konferenz",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "DOI",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Beitrag nicht auf Konferenz",
+     "ist": "Beitrag nicht auf Konferenz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "DOI",
+     "soll": "10.5281/zenodo.20816959",
+     "ist": "10.5281/zenodo.20816959",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "invited",
+     "ist": "invited",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "AG3D",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase"
   },
   {
    "id": "n4o2026-textplus-27",
@@ -2370,13 +2480,57 @@
    "typ": "Beitrag nicht auf Konferenz",
    "kat": "Semantische Modellierung und Knowledge Graphs",
    "kat_pfad": "Forschung › DaFG 1 Explorative Forschung und Methodenentwicklung › Semantische Modellierung und Knowledge Graphs",
-   "status": "fehlt",
-   "wie": "",
-   "checks": []
+   "status": "ok",
+   "wie": "Titel",
+   "checks": [
+    {
+     "feld": "Jahr",
+     "soll": 2026,
+     "ist": 2026,
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Typ",
+     "soll": "Beitrag nicht auf Konferenz",
+     "ist": "Beitrag nicht auf Konferenz",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Autor*innen",
+     "soll": "Thiery",
+     "ist": "alle in Zitation, Reihenfolge passt",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Flags",
+     "soll": "invited",
+     "ist": "invited",
+     "ok": true,
+     "stufe": "fehler"
+    },
+    {
+     "feld": "Veranstaltung/Quelle",
+     "soll": "Text+. Show and Tell: Tools, Dienste, Projekte. #27",
+     "ist": "im Zitat gefunden",
+     "ok": true,
+     "stufe": "hinweis"
+    },
+    {
+     "feld": "Autor*innen (BibTeX)",
+     "soll": "Thiery",
+     "ist": "Thiery",
+     "ok": true,
+     "stufe": "fehler"
+    }
+   ],
+   "gefunden": "Federated Knowledge Graph Ecosystem"
   }
  ],
- "soll_ok": 43,
+ "soll_ok": 46,
  "soll_entschieden": 0,
  "soll_pruefen": 0,
- "soll_fehlt": 20
+ "soll_fehlt": 17
 }
