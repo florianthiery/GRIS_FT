@@ -299,24 +299,27 @@ def kandidaten(s, items):
     doi = clean_doi(s.get("doi", ""))
     tn, kopf = n2(soll_titel(s)), n2(s.get("titel", "").split(":")[0])
     jahr = s.get("jahr")
+    # Typ je Titel aus allen Quellen dieses Laufs (xlsx/pdf tragen Typen, bib nicht) + zuletzt übernommener Bestand
+    typ_je_titel = {n2(x["titel"]): x["typ"] for x in items if x["typ"] and x["titel"]}
     out = []
     for i, it in enumerate(items):
         tx = n2(it["text"])
         ti = n2(it["titel"])
         ok_jahr = it["jahr"] in (None, jahr)
+        it_typ = it["typ"] or typ_je_titel.get(ti) or typ_im_bestand(it["titel"])
+        typ_passt = not (s.get("typ") and it_typ and it_typ != s["typ"])
         sc, h = 0, ""
         if doi and (doi == it["doi"] or doi in it["text"].lower()):
             sc, h = 1.0, "DOI"
         elif tn and tn in tx:
             # gleicher Titel, aber anderes Jahr UND anderer Ressourcentyp (ohne DOI-Treffer): anderer Beitrag
             # (z. B. Vortrag 2025 vs. Tagungsband-Beitrag 2026, oder Poster einer anderen Veranstaltung) -> kein Treffer
-            it_typ = it["typ"] or typ_im_bestand(it["titel"])
-            if not ok_jahr and s.get("typ") and it_typ and it_typ != s["typ"]:
+            if not ok_jahr and not typ_passt:
                 continue
             sc, h = 0.98, "Titel"
-        elif ok_jahr and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
+        elif ok_jahr and typ_passt and len(kopf) >= 8 and (ti.startswith(kopf) if ti else kopf in tx):
             sc, h = 0.9, "Titelkopf"
-        elif ok_jahr and tn and len(tn) >= 12:
+        elif ok_jahr and typ_passt and tn and len(tn) >= 12 and (not ti or len(ti) <= 1.6 * len(tn)):
             sm = SequenceMatcher(None, tx, tn, autojunk=False)
             cover = sum(b.size for b in sm.get_matching_blocks() if b.size >= 4) / len(tn)
             if cover >= 0.85:
