@@ -502,6 +502,200 @@ eintraege:
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Methodenentwicklung Archäoinf.","NFDI4Objects"]]
 
 # Bestehende GRIS-Einträge, die ergänzt werden müssen (erscheint in neu.html)
+
+  # ---- Q2 (N4O-Quartalsbericht) ----
+
+  - id: n4o2026-caa-s35-session
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Thomas Huet, Eythan Levy]
+    titel: "S35: Chronological Modelling III: a Round Table on Time in Computational Archaeology [session]"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    flags: [international]
+    url: https://2026.caaconference.org/round-tables/
+    notiz: "Chairs der Session. N4O-Quartalsbericht, Kategorie Semantik; TRAIL 2.5, TRAIL 2.8, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-s1-session
+    typ: Veranstaltung
+    autoren: [Florian Thiery, Martina Trognitz, Stephen Stead, Daria Stefan]
+    titel: "S1: Hic sunt dracones? Link 'em all! Linked Open Data, Wikidata and CIDOC CRM in Archaeology [session]"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    flags: [international]
+    url: https://2026.caaconference.org/conference-sessions/
+    notiz: "Chairs der Session. N4O-Quartalsbericht, Kategorie Semantik; TRAIL 2.8, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-s2-session
+    typ: Veranstaltung
+    autoren: [Brigit Danthine, Ronald Visser, Florian Thiery]
+    titel: "S2: Our Little Minions pt. VII: Small Tools with Major Impact [session]"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-01"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    flags: [international]
+    url: https://2026.caaconference.org/conference-sessions/
+    notiz: "Chairs der Session. N4O-Quartalsbericht, Kategorie Semantik; CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-s33-session
+    typ: Veranstaltung
+    autoren: [Alphaeus Lien-Talks, Florian Thiery]
+    titel: "S33: Generative AI, Text Mining, and Semantic Modelling: Using Big Models for Big Problems, FAIRly! [session]"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-03"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    flags: [international]
+    url: https://2026.caaconference.org/conference-sessions/
+    notiz: "Chairs der Session. N4O-Quartalsbericht, Kategorie Semantik; TRAIL 2.5, CC LOD, CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-wikikult-netzwerktreffen
+    typ: Veranstaltung
+    autoren: [Lucy Patterson, Lukas Fuchsgruber, Florian Thiery, Frank von Hagel, Alexander Winkler]
+    titel: "WikiKult Netzwerktreffen 2026"
+    jahr: 2026
+    veranstaltung: "WikiKult Netzwerktreffen 2026"
+    ort: "Wikimedia Deutschland HQ, Berlin"
+    datum: "2026-06-11 bis 2026-06-12"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://meta.wikimedia.org/wiki/WikiKult_Netzwerktreffen_2026
+    notiz: "Organisiert von WM-DE (Patterson/Fuchsgruber) mit Thiery, von Hagel, Winkler; Teilnehmende des Treffens. N4O-Quartalsbericht, Kategorie LOD / Wikidata / GLAM; TRAIL 2.5, KPI 2.10, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-wikikult-barcamp
+    typ: Veranstaltung
+    autoren: [Anny Gnyp, Florian Thiery]
+    titel: "Challenge-Barcamp: Wikidata Minimaldatensatz für Sammlungen"
+    jahr: 2026
+    veranstaltung: "WikiKult Netzwerktreffen 2026"
+    ort: "Wikimedia Deutschland HQ, Berlin"
+    datum: "2026-06-12"
+    veranstaltungstyp: Tagung   # ? vorläufig; Dropdown-Werte noch unbekannt
+    anzahl: 1
+    url: https://meta.wikimedia.org/wiki/WikiKult_Netzwerktreffen_2026/Challenge-Barcamp
+    notiz: "Workshop; Teilnehmende des Treffens. N4O-Quartalsbericht, Kategorie LOD / Wikidata / GLAM; TRAIL 2.5, KPI 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-koeln-vorlesung
+    typ: Vorlesung
+    autoren: [Florian Thiery]
+    titel: "Data Islands & Bridges - How to integrate collection research data into the Federated Cultural Heritage Knowledge Graph Ecosystem?"
+    jahr: 2026
+    veranstaltung: "Modelling in Theory and Practice: Negotiating Object Description Between Standards and Local Features - Perspectives from NFDI4Objects"
+    ort: "Universität zu Köln, Köln"
+    datum: "2026-04-21"
+    notiz: "Lehrveranstaltung Universität zu Köln mit Prof. Dr. Øyvind Eide und Lukas Lammers M.Sc. (Gastvortrag). N4O-Quartalsbericht. Maske Vorlesung noch nicht gesehen, Felder vorläufig."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-federating
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Fiona Schenk, Daria Stefan, Megan Nichole Kasten, Andreas Noback, Peter A. Thiery]
+    titel: "Federating the Dragons: Connecting Semantic and Digital Objects in the Federated Knowledge Graph Ecosystem"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    art_beitrag: Vortrag
+    flags: [international]
+    notiz: "Vortrag in Session S1; TRAIL 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-crosswalking
+    typ: Konferenzbeitrag
+    autoren: [Anja Gerber, Florian Thiery, Sarah Wagner, Mattis thor Straten, Steffen Strohm, Fiona Schenk, Daria Stefan, Andreas Noback, Peter Thiery]
+    titel: "Crosswalking the Dragons: Ontologies and Metadata within the interoperable federated Cultural Heritage Knowledge Graph Ecosystem"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    art_beitrag: Vortrag
+    flags: [international]
+    notiz: "Vortrag in Session S1; TRAIL 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-dating-conquest
+    typ: Konferenzbeitrag
+    autoren: [Allard Mees, Florian Thiery, Barbara Pferdehirt]
+    titel: "Dating the Roman conquest of Germania with Samian? Open and FAIR approaches when ordering the chronologically sensitive Arretine terra sigillata Services I-II"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    art_beitrag: Vortrag
+    flags: [international]
+    notiz: "Vortrag in Session S1; TRAIL 2.8, CC LOD, CC RSE."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-caa-how-sure
+    typ: Konferenzbeitrag
+    autoren: [Florian Thiery, Allard Mees]
+    titel: "How Sure Is a 60% Potter? Reasoning about Uncertainty in Archaeological Attribution using the Academic Meta Tool"
+    jahr: 2026
+    veranstaltung: "CAA International Conference 2026"
+    ort: "Universität Wien, Wien"
+    datum: "2026-04-02"
+    art_beitrag: Vortrag
+    flags: [international]
+    notiz: "Lightning Talk in Session S33; TRAIL 2.8, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-textplus-24
+    typ: Beitrag nicht auf Konferenz
+    autoren: [Florian Thiery]
+    titel: "Fuzzyness / Wobbliness - Linked Open Data und Wikibase in der Praxis"
+    jahr: 2026
+    veranstaltung: "Text+. Show and Tell: Tools, Dienste, Projekte. #24"
+    datum: "2026-05-07"
+    art_beitrag: Vortrag
+    flags: [invited]
+    doi: 10.5281/zenodo.20069662
+    notiz: "TRAIL 2.8, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-ag3d
+    typ: Beitrag nicht auf Konferenz
+    autoren: [Florian Thiery]
+    titel: "Von der Hosentasche in den Wissensgraph? FAIRification-Workflow: Smartphone - 3D Modell - FDO - SquirrelBase"
+    jahr: 2026
+    veranstaltung: "AG3D"
+    datum: "2026-05-27"
+    art_beitrag: Vortrag
+    flags: [invited]
+    doi: 10.5281/zenodo.20816959
+    notiz: "TRAIL 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: n4o2026-textplus-27
+    typ: Beitrag nicht auf Konferenz
+    autoren: [Florian Thiery]
+    titel: "Federated Knowledge Graph Ecosystem"
+    jahr: 2026
+    veranstaltung: "Text+. Show and Tell: Tools, Dienste, Projekte. #27"
+    datum: "2026-06-25"
+    art_beitrag: Vortrag
+    flags: [invited]
+    url: https://events.gwdg.de/event/1488/
+    notiz: "TRAIL 2.5, CC LOD."
+    kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+
 korrekturen:
   - eintrag: "Don't flatten the doubt: Modelling Vagueness, Uncertainty … (CHNT31, 2026-11-11)"
     feld: "DOI"
