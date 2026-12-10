@@ -256,31 +256,36 @@ def hauptperson():
 def _eintrag_key(e):
     m = re.search(r'"(.+?)"', e["zitation"])
     t = norm(m.group(1)) if m else norm(e["zitation"])[:100]
-    return (t, e.get("jahr"))
+    return (t, e.get("jahr"), e.get("typ"))
 
 
 def zusammenfuehren(entries):
     """Hauptperson-Einträge + Einträge der übrigen Personen (data/personen/<id>.json);
-    gleicher Titel + Jahr = derselbe Eintrag (laut GRIS-Export identisch) -> ein Eintrag mit mehreren Personen."""
+    gleicher Titel + Jahr + Typ = derselbe Eintrag (laut GRIS-Export identisch) -> ein Eintrag mit mehreren Personen.
+    Innerhalb einer Person werden gleiche Schlüssel nicht verschmolzen (z. B. Vortrag + Poster mit gleichem Titel)."""
     haupt = hauptperson()
+    index = {}
     for e in entries:
         e["personen"] = [haupt]
-    index = {_eintrag_key(e): e for e in entries}
+        index.setdefault(_eintrag_key(e), []).append(e)
     nr = max([e.get("nr", 0) for e in entries] + [0])
     for pr in lade_personen():
         f = PERSONEN_DIR / (pr["id"] + ".json")
         if pr["id"] == haupt or not f.exists():
             continue
+        benutzt = set()
         for e in json.loads(f.read_text(encoding="utf-8")):
             k = _eintrag_key(e)
-            if k in index:
-                if pr["id"] not in index[k]["personen"]:
-                    index[k]["personen"].append(pr["id"])
+            frei = [x for x in index.get(k, []) if id(x) not in benutzt and pr["id"] not in x["personen"]]
+            if frei:
+                frei[0]["personen"].append(pr["id"])
+                benutzt.add(id(frei[0]))
             else:
                 nr += 1
                 e["nr"], e["personen"] = nr, [pr["id"]]
                 entries.append(e)
-                index[k] = e
+                index.setdefault(k, []).append(e)
+                benutzt.add(id(e))
     return entries
 
 
