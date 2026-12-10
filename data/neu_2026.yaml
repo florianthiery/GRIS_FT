@@ -69,7 +69,7 @@ eintraege:
     jahr: 2026
     version: v0.24.0   # laut CHANGELOG.md; kein GitHub-Release/Tag
     url: https://github.com/leiza-scit/samian-amt
-    lizenz: "?"   # keine LICENSE-Datei im Repo
+    lizenz: MIT   # laut Flo (keine LICENSE-Datei im Repo)
     beschreibung: "A deliberately small AMT domain model for the chain Potform - InformationCarrier - ProductionCentre - Actor and the role-chain reasoning on top of it, with the weight rule of the source paper and three real chains from the Samian Research data. Documented as GitHub Pages."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
 
@@ -92,3 +92,24 @@ eintraege:
     lizenz: MIT
     beschreibung: "Jupyter notebook and web demo (README leer, Beschreibung aus Seitentitel und Dateien abgeleitet / bitte prüfen) for potter attribution with the Academic Meta Tool (AMT), accompanying a CAA 2026 contribution."
     kategorien: [["Forschung","DaFG 1 Explorative Forschung und Methodenentwicklung","Semantische Modellierung und Knowledge Graphs"]]
+
+  - id: leiza2026-amt-playground
+    typ: Daten/Software
+    titel: "Academic Meta Tool Playground"
+    untertitel: "LEIZA Edition"
+    autoren: [Florian Thiery, Martin Unold]   # ? laut (alter) CITATION.cff; Ko-Autor*innen der LEIZA Edition bestätigen
+    jahr: 2026
+    url: https://github.com/leiza-rse/amt-playground
+    lizenz: MIT
+    beschreibung: "The original playground of the Academic Meta Tool (AMT) in a LEIZA edition: add persons and interests, connect them with weights and watch the fuzzy-logic reasoning in the browser (no server, no triplestore). Live: https://leiza-rse.github.io/amt-playground/"
+    notiz: "? Die CITATION.cff und die DOI 10.5281/zenodo.3992515 beschreiben die alten Viewer Examples (2020), nicht die LEIZA Edition; deshalb keine DOI eingetragen. Die LEIZA Edition hat keine eigene Versionsnummer."
+
+  - id: leiza2026-ipsdatedsites
+    typ: Daten/Software
+    titel: "IPSDatedSites: findspot datings from samian potters' stamps as linked data"
+    autoren: [Florian Thiery, Allard Mees]
+    jahr: 2026
+    version: v1.0.0   # laut CITATION.cff (Release-Datum dort noch "TODO: confirm")
+    url: https://github.com/leiza-rse/IPSDatedSites
+    lizenz: "MIT (Code), CC BY 4.0 (Daten)"
+    beschreibung: "Exports the dating of archaeological findspots by samian potters' stamps from the Samian Research / IPS database into RDF (CIDOC CRM, OWL-Time, PROV-O) and reconstructs the published figure from that RDF by SPARQL; the round-trip reconstruction serves as the completeness test of the model."
