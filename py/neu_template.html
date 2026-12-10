@@ -16,7 +16,9 @@
   button { padding:5px 10px; border:1px solid #b9c0cf; background:#fff; border-radius:4px; cursor:pointer; font-size:12px; }
   button:hover { background:#eef1f8; } button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
   .sum { margin-left:auto; font-weight:600; }
-  section.cat { margin-bottom:18px; }
+  details.cat { margin-bottom:10px; }
+  details.cat > summary { cursor:pointer; font-size:15px; color:var(--accent); padding:2px 0; }
+  details.cat[open] > summary { margin-bottom:8px; }
   section.cat > h2 { font-size:15px; margin:0 0 6px; color:var(--accent); display:flex; gap:8px; align-items:center; }
   .badge { font-size:11px; background:#e6eaf4; border-radius:9px; padding:1px 8px; font-weight:500; color:#333; }
   .empty { color:#777; background:#fff; border:1px dashed var(--line); border-radius:6px; padding:10px; }
@@ -49,13 +51,14 @@
 <header><h1>GRIS 2026 – noch nachzutragen</h1><a href="index.html">→ Gesamtübersicht aller Einträge</a></header>
 <main>
   <div class="bar">
-    <button id="vTile" class="on">Kacheln</button><button id="vTab">Tabelle</button>
+    <button id="vTile">Kacheln</button><button id="vTab" class="on">Tabelle</button>
+    <button id="expAll">alles aufklappen</button><button id="colAll">alles einklappen</button>
     <button id="onlyOpen">nur mit offenen Feldern</button>
     <span class="sum" id="sum"></span>
   </div>
 
 
-  <details open id="korr" style="display:none"><summary>Bestehende GRIS-Einträge ergänzen</summary><div id="korrbody"></div></details>
+  <details id="korr" style="display:none"><summary>Bestehende GRIS-Einträge ergänzen</summary><div id="korrbody"></div></details>
 
   <details><summary>Kategorien-Baum aus der GRIS-Maske (Referenz)</summary><div id="baum" style="font-size:12px"></div></details>
   <div id="out"></div>
@@ -68,7 +71,8 @@ const KATS = /*KATS*/[];
 const MASKEN = /*MASKEN*/{};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let view = "tile", onlyOpen = false;
+let view = "tab", onlyOpen = false;
+const offen = new Set();   // aufgeklappte Kategorien (Standard: alles eingeklappt)
 
 function copy(t){
   const done = () => { const el = $("toast"); el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 900); };
@@ -121,16 +125,21 @@ function render(){
     const list = rows.filter(e => e.kategorie === k);
     const all = DATA.filter(e => e.kategorie === k);
     const open = all.filter(e => e.fehlt.length).length;
-    html += "<section class='cat'><h2>" + esc(k) + " <span class='badge'>" + all.length + " Eintr." + (open ? " · " + open + " mit offenen Feldern" : "") + "</span></h2>";
+    html += "<details class='cat' data-k='" + esc(k) + "'" + (offen.has(k) ? " open" : "") + "><summary><b>" + esc(k) + "</b> <span class='badge'>" + all.length + " Eintr." + (open ? " · " + open + " mit offenen Feldern" : "") + "</span></summary>";
     html += list.length ? (view === "tile" ? "<div class='tiles'>" + list.map(tile).join("") + "</div>" : table(list))
                         : "<div class='empty'>" + (all.length ? "nichts mit offenen Feldern" : "noch nichts erfasst – bitte nennen, was 2026 hier fehlt") + "</div>";
-    html += "</section>";
+    html += "</details>";
   });
   $("out").innerHTML = html;
+  document.querySelectorAll("#out details.cat").forEach(d => d.addEventListener("toggle", () => {
+    d.open ? offen.add(d.dataset.k) : offen.delete(d.dataset.k);
+  }));
   $("sum").textContent = DATA.length + " neue Einträge · " + DATA.filter(e => e.fehlt.length).length + " mit offenen Feldern";
 }
 $("vTile").onclick = () => { view = "tile"; $("vTile").classList.add("on"); $("vTab").classList.remove("on"); render(); };
 $("vTab").onclick = () => { view = "tab"; $("vTab").classList.add("on"); $("vTile").classList.remove("on"); render(); };
+$("expAll").onclick = () => { KATS.forEach(k => offen.add(k)); render(); };
+$("colAll").onclick = () => { offen.clear(); render(); };
 $("onlyOpen").onclick = () => { onlyOpen = !onlyOpen; $("onlyOpen").classList.toggle("on", onlyOpen); render(); };
 function baum(n, d){ if (Array.isArray(n)) return n.map(x => typeof x === "string" ? "<div style='margin-left:"+d*14+"px'>▫ "+esc(x)+"</div>" : baum(x, d)).join("");
   return Object.entries(n).map(([k, v]) => "<div style='margin-left:"+d*14+"px'><b>"+esc(k)+"</b></div>" + baum(v, d+1)).join(""); }
